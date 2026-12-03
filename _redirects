@@ -1,0 +1,17 @@
+# Cloudflare Pages redirect rules
+# Forces .html URLs to permanently (301) redirect to clean URLs.
+# Fixes GSC "Redirect error" caused by default 307 Temporary redirect.
+
+# Nested directories
+/blog/:page.html      /blog/:page       301
+/tools/:tool.html     /tools/:tool      301
+/author/:name.html    /author/:name     301
+
+# Root-level pages
+/about.html           /about            301
+/contact.html         /contact          301
+/disclaimer.html      /disclaimer       301
+/privacy.html         /privacy          301
+/terms.html           /terms            301
+/404.html             /404              301
+/index.html           /                 301

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fancy Text Generator: Stylish Fonts for Instagram and Bio</title>
+<meta name="description" content="Free fancy text generator. Turn plain text into stylish Unicode fonts for Instagram bio, TikTok, Facebook and WhatsApp. Copy any style with one click.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/fancy-text-generator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fancy Text Generator: Stylish Fonts for Instagram and Bio">
+<meta property="og:description" content="Turn plain text into stylish Unicode fonts. Free, copy any style with one click.">
+<meta property="og:url" content="https://toolfrnd.com/tools/fancy-text-generator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Fancy Text Generator","url":"https://toolfrnd.com/tools/fancy-text-generator","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Fancy Text Generator","item":"https://toolfrnd.com/tools/fancy-text-generator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Create Fancy Text","description":"Step by step guide to turn plain text into stylish Unicode fonts for Instagram bio, TikTok and WhatsApp.","totalTime":"PT10S","step":[{"@type":"HowToStep","position":1,"name":"Type your text","text":"Enter the text you want to style (name, bio line, caption, etc.) in the input box."},{"@type":"HowToStep","position":2,"name":"Browse styled variations","text":"Scroll through all generated variations: bold, italic, script, gothic, bubble, circled, strikethrough and more."},{"@type":"HowToStep","position":3,"name":"Click to copy","text":"Click any style to copy it to clipboard instantly. No login needed."},{"@type":"HowToStep","position":4,"name":"Paste anywhere","text":"Paste into Instagram bio, TikTok display name, WhatsApp status, Discord nickname or any social platform."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these actually fonts?","acceptedAnswer":{"@type":"Answer","text":"No. They are Unicode characters that happen to look like decorated letters. Because they are text, not images, they paste anywhere that accepts text without needing a font installation."}},{"@type":"Question","name":"Will every phone and browser display them correctly?","acceptedAnswer":{"@type":"Answer","text":"Modern Android, iOS, Windows, macOS and Linux devices show all the common decorative Unicode ranges. Very old devices may show empty boxes for the rarer styles, but users with up-to-date systems see everything."}},{"@type":"Question","name":"Does using fancy text help or hurt SEO?","acceptedAnswer":{"@type":"Answer","text":"It usually hurts. Search engines treat decorative Unicode as separate characters, so a styled word is not matched against the plain-text version. Avoid fancy text in page titles, meta descriptions and body content you want ranked."}},{"@type":"Question","name":"Is fancy text accessible to screen readers?","acceptedAnswer":{"@type":"Answer","text":"Not really. Screen readers may announce each decorative character by name or skip them entirely. If accessibility matters, keep regular letters for the important parts of your profile or post."}},{"@type":"Question","name":"Are there copyright concerns with these styles?","acceptedAnswer":{"@type":"Answer","text":"No. These are standard Unicode code points published by the Unicode Consortium, free to use anywhere. There is no licence restriction."}},{"@type":"Question","name":"Is there a character limit on Instagram bio?","acceptedAnswer":{"@type":"Answer","text":"Instagram bios are capped at 150 characters. Some decorative Unicode characters count as two due to UTF-16 encoding, so fancy styles can fill up your bio faster than plain text."}},{"@type":"Question","name":"Does this tool store or send my text anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. All conversion happens inside your browser with no network calls. Your typed text is never transmitted or logged."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<style>
+  .style-list { display: flex; flex-direction: column; gap: 10px; margin-top: 18px; }
+  .style-item { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .style-item .preview { font-size: 17px; color: var(--text); word-break: break-word; flex: 1; min-width: 0; }
+  .style-item .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .style-item .content { flex: 1; min-width: 0; }
+  .style-item button { flex-shrink: 0; padding: 8px 14px; border: 1px solid var(--border); background: var(--surface); color: var(--primary); font-weight: 600; font-size: 13px; border-radius: var(--radius-sm); cursor: pointer; font-family: inherit; transition: all 0.15s; }
+  .style-item button:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+</style>
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Fancy Text Generator</div>
+    <div class="tool-header">
+      <h1>Fancy Text Generator</h1>
+      <p>Turn plain text into stylish Unicode fonts. Perfect for Instagram bio, TikTok captions, WhatsApp, Discord and Facebook. Type once and copy any style.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 3 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Text Tools</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label for="input">Your Text</label>
+          <textarea id="input" placeholder="Type or paste text here..." rows="4">Hello World</textarea>
+        </div>
+        <div class="style-list" id="styleList"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h3>Where to Use</h3>
+          <ul>
+            <li>Instagram bio and captions</li>
+            <li>TikTok display name</li>
+            <li>WhatsApp and Discord chats</li>
+            <li>Facebook posts</li>
+            <li>Twitter and X bios</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Styles use Unicode decorative letter ranges, not images or fonts, so the text pastes everywhere.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p><strong>Accessibility heads-up:</strong> these styles work in Instagram bios, TikTok names, Discord servers and Twitter handles. They use Unicode decorative letter ranges, so no download needed. Skip them for anything a screen reader might encounter.</p>
+
+      <h2>What a Fancy Text Generator Does</h2>
+      <p>A fancy text generator transforms plain Latin letters into visually styled characters by mapping each input letter to a lookalike Unicode code point. The output is not a font in the traditional sense (there is no font file involved) but a sequence of real characters that happen to be drawn with bold, italic, script, bubble or other decorative glyphs. Because the output is pure text, you can paste it into almost any app that accepts text input, including Instagram bio, TikTok display name, WhatsApp status, Facebook posts, Discord channels and Twitter.</p>
+      <p>This matters because most platforms do not let you change fonts. Instagram does not offer a "pick a bold cursive" option, and WhatsApp bios allow nothing beyond plain text. Yet users want their profile to stand out. Fancy text generators offer a workaround by piggybacking on Unicode ranges that already exist for mathematical and stylistic purposes, allowing decorated-looking words to flow through standard text pipelines unchanged.</p>
+
+      <h2>How It Works Under the Hood</h2>
+      <p>Unicode is the international standard that assigns a unique numeric code point to every character in every writing system, from Latin to Cyrillic to Devanagari to emoji. Within Unicode there are specific blocks designed for mathematical typesetting: Mathematical Alphanumeric Symbols at U+1D400 through U+1D7FF. These blocks contain bold, italic, bold-italic, script, bold-script, fraktur, double-struck, sans-serif, sans bold, sans italic and monospace renderings of A-Z, a-z and 0-9. Further blocks (Enclosed Alphanumerics at U+2460, Fullwidth at U+FF00) provide bubble letters, square letters and wide-form Latin. This tool scans your input character by character, and for each A-Z or a-z letter looks up the equivalent code point in the chosen style block using simple arithmetic offsets. Non-letter characters (punctuation, emoji, numbers in certain styles) pass through unchanged.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Type or paste your text into the input box at the top of the page.</li>
+        <li>Scroll through the styles list (Bold, Italic, Script, Fraktur, Double Struck and more).</li>
+        <li>Pick the style that matches your vibe or brand.</li>
+        <li>Click the Copy button next to that style to put it on your clipboard.</li>
+        <li>Paste the styled text into Instagram bio, TikTok caption, WhatsApp status or wherever you want it.</li>
+        <li>Mix and match (for example bold name + script tagline) for extra visual interest.</li>
+      </ol>
+
+      <h2>Common Use Cases</h2>
+      <ul>
+        <li><strong>Instagram bio:</strong> Make your name or role stand out against the standard text of other profiles.</li>
+        <li><strong>TikTok display name:</strong> Use bold or script letters to stand out in the For You feed.</li>
+        <li><strong>WhatsApp status:</strong> Add flair to a short status update without needing an image.</li>
+        <li><strong>Discord channels:</strong> Style usernames or channel topics with distinctive glyphs.</li>
+        <li><strong>Twitter and X bios:</strong> Emphasise a tagline or location field with bold, italic or script.</li>
+        <li><strong>Gaming handles:</strong> Build unique usernames for PUBG, Free Fire, Valorant and other games that accept Unicode.</li>
+      </ul>
+
+      <h2>Common Mistakes</h2>
+      <ul>
+        <li>Using fancy text for the body of a post or an article. Readability drops sharply after a few words.</li>
+        <li>Assuming every character converts. Numbers, punctuation and accented letters often stay plain.</li>
+        <li>Ignoring accessibility. Screen readers struggle with decorative Unicode and may announce each character incorrectly.</li>
+        <li>Expecting SEO benefit. Google treats stylised Unicode as separate characters, so decorative titles hurt search visibility.</li>
+        <li>Posting spammy repeated patterns of fancy text, which some platforms flag as abusive or bot-like.</li>
+      </ul>
+
+      <h2>Readability, Accessibility and Platform Behaviour</h2>
+      <p>Decorative Unicode works because modern operating systems ship with fonts (Noto Sans Math, Cambria Math, Arial Unicode MS) that render those exotic ranges. Phones manufactured in the last few years handle all common ranges. Older devices or browsers on cheap hardware may show empty boxes (tofu) where they cannot render a glyph. That makes fancy text a bit of a gamble when your audience is unknown. Readability is also lower: a bold-script "Hello" is around twice as slow to read as plain "Hello" because readers have to decode unfamiliar shapes. For important content such as business bios, blog titles or landing pages, plain text wins every time.</p>
+      <p>Accessibility is a real concern. Screen readers (VoiceOver, TalkBack, NVDA) may read decorative Unicode as "mathematical bold capital H, mathematical bold small e..." which is useless for blind users. If you care about reach to every audience, limit fancy styling to decorative accents and keep the core information in regular letters.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        Instagram occasionally limits or filters spammy-looking Unicode. If a username or bio is rejected, switch to plain text for that field. Also note that fancy text cannot be used for hashtags because Instagram only matches regular letters inside the # symbol.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>The generator runs completely offline inside your browser. Your text is transformed locally and never sent to any server. Safe for drafting personal messages, work content or anything confidential.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Are these actually fonts?</h3>
+      <p>No. They are Unicode characters that happen to look like decorated letters. Because they are text, not images, they paste anywhere that accepts text without needing a font installation.</p>
+      <h3>Will every phone and browser display them correctly?</h3>
+      <p>Modern Android, iOS, Windows, macOS and Linux devices show all the common decorative Unicode ranges. Very old devices may show empty boxes for the rarer styles, but users with up-to-date systems see everything.</p>
+      <h3>Does using fancy text help or hurt SEO?</h3>
+      <p>It usually hurts. Search engines treat decorative Unicode as separate characters, so a styled word is not matched against the plain-text version. Avoid fancy text in page titles, meta descriptions and body content you want ranked.</p>
+      <h3>Is fancy text accessible to screen readers?</h3>
+      <p>Not really. Screen readers may announce each decorative character by name or skip them entirely. If accessibility matters, keep regular letters for the important parts of your profile or post.</p>
+      <h3>Are there copyright concerns with these styles?</h3>
+      <p>No. These are standard Unicode code points published by the Unicode Consortium, free to use anywhere. There is no licence restriction.</p>
+      <h3>Is there a character limit on Instagram bio?</h3>
+      <p>Instagram bios are capped at 150 characters. Some decorative Unicode characters count as two due to UTF-16 encoding, so fancy styles can fill up your bio faster than plain text.</p>
+      <h3>Does this tool store or send my text anywhere?</h3>
+      <p>No. All conversion happens inside your browser with no network calls. Your typed text is never transmitted or logged.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="case-converter">Case Converter</a> - clean casing</li>
+        <li><a href="word-counter">Word Counter</a> - check length</li>
+        <li><a href="lorem-ipsum">Lorem Ipsum</a> - placeholder content</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const styles = {
+    'Bold': { A: 0x1D400, a: 0x1D41A, digit: 0x1D7CE },
+    'Italic': { A: 0x1D434, a: 0x1D44E, override: { h: 0x210E } },
+    'Bold Italic': { A: 0x1D468, a: 0x1D482 },
+    'Script': { A: 0x1D49C, a: 0x1D4B6, override: {
+      B: 0x212C, E: 0x2130, F: 0x2131, H: 0x210B, I: 0x2110,
+      L: 0x2112, M: 0x2133, R: 0x211B,
+      e: 0x212F, g: 0x210A, o: 0x2134
+    }},
+    'Bold Script': { A: 0x1D4D0, a: 0x1D4EA },
+    'Fraktur': { A: 0x1D504, a: 0x1D51E, override: {
+      C: 0x212D, H: 0x210C, I: 0x2111, R: 0x211C, Z: 0x2128
+    }},
+    'Double Struck': { A: 0x1D538, a: 0x1D552, digit: 0x1D7D8, override: {
+      C: 0x2102, H: 0x210D, N: 0x2115, P: 0x2119, Q: 0x211A, R: 0x211D, Z: 0x2124
+    }},
+    'Sans Bold': { A: 0x1D5D4, a: 0x1D5EE, digit: 0x1D7EC },
+    'Sans Italic': { A: 0x1D608, a: 0x1D622 },
+    'Monospace': { A: 0x1D670, a: 0x1D68A, digit: 0x1D7F6 },
+    'Circled': { A: 0x24B6, a: 0x24D0 },
+    'Squared': { A: 0x1F130, a: 0x1F130 },
+    'Fullwidth': { A: 0xFF21, a: 0xFF41, digit: 0xFF10 }
+  };
+
+  const upsideDownMap = {
+    a:'ɐ', b:'q', c:'ɔ', d:'p', e:'ə', f:'ɟ', g:'ƃ', h:'ɥ',
+    i:'ᴉ', j:'ɾ', k:'ʞ', l:'l', m:'ɯ', n:'u', o:'o', p:'d', q:'b',
+    r:'ɹ', s:'s', t:'ʇ', u:'n', v:'ʌ', w:'ʍ', x:'x', y:'ʎ', z:'z',
+    A:'∀', B:'၁2', C:'Ɔ', D:'ᗡ', E:'Ǝ', F:'Ⅎ', G:'⅁',
+    H:'H', I:'I', J:'ſ', K:'⋊', L:'⅂', M:'W', N:'N', O:'O', P:'Ԁ',
+    Q:'Ό', R:'ᴚ', S:'S', T:'⊥', U:'∩', V:'Λ', W:'M', X:'X',
+    Y:'⅄', Z:'Z',
+    '1':'Ɩ','2':'ᄅ','3':'Ɛ','4':'ㄣ','5':'ϛ','6':'9','7':'L',
+    '8':'8','9':'6','0':'0', '.':'˙', ',':"'", '?':'¿', '!':'¡'
+  };
+
+  const strikeChar = '̶';
+  const underlineChar = '̲';
+
+  function convertUnicode(text, style) {
+    let out = '';
+    for (const ch of text) {
+      if (style.override && style.override[ch] !== undefined) {
+        out += String.fromCodePoint(style.override[ch]);
+        continue;
+      }
+      const code = ch.charCodeAt(0);
+      if (ch >= 'A' && ch <= 'Z') {
+        out += String.fromCodePoint(style.A + (code - 65));
+      } else if (ch >= 'a' && ch <= 'z') {
+        out += String.fromCodePoint(style.a + (code - 97));
+      } else if (style.digit && ch >= '0' && ch <= '9') {
+        out += String.fromCodePoint(style.digit + (code - 48));
+      } else {
+        out += ch;
+      }
+    }
+    return out;
+  }
+
+  function convertUpsideDown(text) {
+    return text.split('').reverse().map(c => upsideDownMap[c] || c).join('');
+  }
+
+  function convertWithCombining(text, mark) {
+    return text.split('').map(c => c + mark).join('');
+  }
+
+  function render() {
+    const text = document.getElementById('input').value || 'Hello World';
+    const list = document.getElementById('styleList');
+    const items = [];
+    for (const [name, spec] of Object.entries(styles)) {
+      items.push({ name, output: convertUnicode(text, spec) });
+    }
+    items.push({ name: 'Upside Down', output: convertUpsideDown(text) });
+    items.push({ name: 'Strikethrough', output: convertWithCombining(text, strikeChar) });
+    items.push({ name: 'Underline', output: convertWithCombining(text, underlineChar) });
+    items.push({ name: 'Spaced', output: text.split('').join(' ') });
+
+    list.innerHTML = '';
+    items.forEach(item => {
+      const el = document.createElement('div');
+      el.className = 'style-item';
+      el.innerHTML = '<div class="content"><div class="label">' + item.name + '</div><div class="preview"></div></div><button>Copy</button>';
+      el.querySelector('.preview').textContent = item.output;
+      el.querySelector('button').addEventListener('click', (e) => copyText(item.output, e.currentTarget));
+      list.appendChild(el);
+    });
+  }
+
+  function copyText(text, btn) {
+    if (!text) return;
+    const original = btn.textContent;
+    const done = () => {
+      btn.textContent = 'Copied';
+      btn.style.background = 'var(--accent)';
+      btn.style.color = '#fff';
+      btn.style.borderColor = 'var(--accent)';
+      setTimeout(() => { btn.textContent = original; btn.style.background = ''; btn.style.color = ''; btn.style.borderColor = ''; }, 1500);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallback(text, done));
+    } else { fallback(text, done); }
+  }
+  function fallback(text, cb) {
+    const t = document.createElement('textarea');
+    t.value = text; t.style.position = 'fixed'; t.style.left = '-9999px';
+    document.body.appendChild(t); t.select();
+    try { document.execCommand('copy'); cb(); } catch (e) {}
+    document.body.removeChild(t);
+  }
+
+  document.getElementById('input').addEventListener('input', render);
+  render();
+</script>
+
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

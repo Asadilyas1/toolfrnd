@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tip Calculator with Bill Split: Fair Share in Seconds (Free)</title>
+<meta name="description" content="Free tip calculator and bill splitter. Enter the bill, pick a tip percent and the number of people. Supports US, UK and EU tipping customs. Runs in your browser, no sign up.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/tip-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tip Calculator with Bill Split: Fair Share in Seconds (Free)">
+<meta property="og:description" content="Free tip calculator and bill splitter. Supports US, UK and EU tipping customs. Runs in your browser, no sign up.">
+<meta property="og:url" content="https://toolfrnd.com/tools/tip-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Tip Calculator with Bill Split","url":"https://toolfrnd.com/tools/tip-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Tip Calculator","item":"https://toolfrnd.com/tools/tip-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Calculate Tip and Bill Split","description":"Step by step guide to figure out tip amount, total and per-person split for any bill.","totalTime":"PT15S","step":[{"@type":"HowToStep","position":1,"name":"Enter bill amount","text":"Type the pre-tip bill total (before adding gratuity)."},{"@type":"HowToStep","position":2,"name":"Choose tip percentage","text":"Pick a tip: US standard 18-20%, UK 10-12.5%, Europe 5-10%, or enter custom percentage."},{"@type":"HowToStep","position":3,"name":"Enter number of people","text":"Type how many people are sharing the bill."},{"@type":"HowToStep","position":4,"name":"View total and per-person amount","text":"The tool shows tip amount, total bill with tip, and each person's share."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much should I tip in the United States?","acceptedAnswer":{"@type":"Answer","text":"Standard US tipping is 18 to 20 percent of the pre-tax bill at sit-down restaurants, 15 to 18 percent for counter service and delivery, and 15 to 20 percent for taxi and rideshare drivers. Hair stylists and barbers typically receive 15 to 20 percent. For exceptional service, 25 percent is generous but not expected."}},{"@type":"Question","name":"How much should I tip in the United Kingdom?","acceptedAnswer":{"@type":"Answer","text":"Tipping in the UK is more modest. Restaurants: 10 to 12.5 percent is standard if a service charge is not already added to the bill. Always check the bill first because many sit-down restaurants include an optional service charge. Pubs and takeaways do not expect tips. Taxis get rounded up to the nearest pound."}},{"@type":"Question","name":"How much should I tip in Europe?","acceptedAnswer":{"@type":"Answer","text":"Tipping in continental Europe is lower than the US. France, Germany, Italy and Spain typically see 5 to 10 percent at restaurants, often by rounding up. Many European restaurants already include service (service compris in France, servizio in Italy). Scandinavian countries rarely tip at all because service wages are higher."}},{"@type":"Question","name":"Should I tip on the pre-tax or post-tax amount?","acceptedAnswer":{"@type":"Answer","text":"Etiquette experts recommend tipping on the pre-tax amount because sales tax is not a service you are paying for. In practice most US diners tip on the post-tax total for simplicity. This calculator lets you pick either method. The difference on a 100 dollar bill with 8 percent tax and 20 percent tip is only about 1.60 dollars."}},{"@type":"Question","name":"How does the OBBBA 2026 no tax on tips rule affect me?","acceptedAnswer":{"@type":"Answer","text":"The One Big Beautiful Bill Act (OBBBA) signed in 2025 created a federal income tax deduction for qualified tip income for US workers in traditionally tipped occupations, effective through 2028. This affects servers, not customers. Customers still pay the same amount, but a larger share of the tip stays with the worker because they will owe less federal income tax on it."}},{"@type":"Question","name":"Is it rude to split a bill unevenly?","acceptedAnswer":{"@type":"Answer","text":"No, especially for parties with very different orders. The easiest way is to split evenly if the orders are similar in price. For big differences, each person pays their own item plus a proportional share of tax and tip. This calculator supports the simple even split; for item-by-item splits, add each person's subtotal and run the calc separately."}},{"@type":"Question","name":"Are my inputs stored anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. The bill amount, tip percent and other inputs stay in your browser. All math runs in client-side JavaScript. Nothing is sent to a server."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col"><h4>Calculators</h4><a href="age-calculator">Age Calculator</a><a href="bmi-calculator">BMI Calculator</a><a href="loan-calculator">Loan EMI</a><a href="sip-calculator">SIP Calculator</a><a href="compound-interest">Compound Interest</a><a href="percentage-calculator">Percentage</a><a href="discount-calculator">Discount</a><a href="date-difference">Date Difference</a><a href="tip-calculator">Tip Calculator</a><a href="calorie-calculator">Calorie Calculator</a><a href="water-intake">Water Intake</a></div>
+          <div class="mega-col"><h4>Developer Tools</h4><a href="base64-encoder">Base64 Encoder</a><a href="jwt-decoder">JWT Decoder</a><a href="uuid-generator">UUID Generator</a><a href="hash-generator">Hash Generator</a><a href="timestamp-converter">Timestamp Converter</a><a href="regex-tester">Regex Tester</a><a href="json-formatter">JSON Formatter</a><a href="css-gradient">CSS Gradient</a></div>
+          <div class="mega-col"><h4>Converters &amp; More</h4><a href="cm-to-inches">cm to inches</a><a href="kg-to-lbs">kg to lbs</a><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a><a href="feet-to-meters">Feet to Meters</a><a href="jpg-to-pdf">JPG to PDF</a><a href="pdf-to-jpg">PDF to JPG</a><a href="image-compressor">Image Compressor</a><a href="image-resizer">Image Resizer</a><a href="word-counter">Word Counter</a><a href="case-converter">Case Converter</a><a href="lorem-ipsum">Lorem Ipsum</a><a href="fancy-text-generator">Fancy Text</a><a href="password-generator">Password Generator</a><a href="qr-generator">QR Code Generator</a><a href="unit-converter">Unit Converter</a><a href="youtube-thumbnail">YouTube Thumbnail</a></div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; Tip Calculator</div>
+
+    <div class="tool-header">
+      <h1>Tip Calculator with Bill Split</h1>
+      <p>Figure out the tip, total bill and each person's share in seconds. Supports US, UK and EU tipping standards.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 20 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 5 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Finance</span>
+    </div>
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label>Currency</label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" data-cur="$" id="curUsd">USD $</button>
+            <button type="button" class="btn btn-secondary" data-cur="&pound;" id="curGbp">GBP &pound;</button>
+            <button type="button" class="btn btn-secondary" data-cur="&euro;" id="curEur">EUR &euro;</button>
+            <button type="button" class="btn btn-secondary" data-cur="Rs " id="curPkr">PKR Rs</button>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="billInput">Bill amount (pre-tip)</label>
+            <input type="number" id="billInput" placeholder="e.g. 48.50" min="0" step="0.01" inputmode="decimal" value="50">
+          </div>
+          <div class="field">
+            <label for="taxInput">Tax already in bill? (%)</label>
+            <input type="number" id="taxInput" placeholder="0" min="0" max="25" step="0.1" inputmode="decimal" value="0">
+          </div>
+        </div>
+
+        <div class="field">
+          <label>Tip percent</label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary" data-tip="10" id="tip10">10%</button>
+            <button type="button" class="btn btn-secondary" data-tip="15" id="tip15">15%</button>
+            <button type="button" class="btn btn-secondary" data-tip="18" id="tip18">18%</button>
+            <button type="button" class="btn btn-secondary" data-tip="20" id="tip20">20%</button>
+            <button type="button" class="btn btn-secondary" data-tip="25" id="tip25">25%</button>
+          </div>
+          <input type="number" id="tipInput" placeholder="Custom %" min="0" max="100" step="0.5" inputmode="decimal" value="18" style="margin-top:10px;">
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="peopleInput">Number of people</label>
+            <input type="number" id="peopleInput" placeholder="1" min="1" max="100" step="1" inputmode="numeric" value="1">
+          </div>
+          <div class="field">
+            <label>Tip based on</label>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary" data-base="pretax" id="basePretax">Pre-tax</button>
+              <button type="button" class="btn btn-secondary" data-base="posttax" id="basePosttax">Post-tax</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label><input type="checkbox" id="roundUp"> Round up per-person amount to the nearest whole</label>
+        </div>
+
+        <div class="btn-row print-hide" style="margin-bottom:12px;">
+          <button class="btn btn-secondary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div class="result print-area">
+          <h3>Total to pay</h3>
+          <div class="value" id="totalOut">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Tip amount</div><div class="num" id="tipOut">-</div></div>
+            <div class="cell"><div class="label">Each person pays</div><div class="num" id="perPersonOut">-</div></div>
+            <div class="cell"><div class="label">Bill (with tax)</div><div class="num" id="subtotalOut">-</div></div>
+            <div class="cell"><div class="label">Effective tip</div><div class="num" id="effTipOut">-</div></div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h3>Regional Tipping Standards</h3>
+          <ul>
+            <li><strong>US:</strong> 18 to 22 percent at restaurants</li>
+            <li><strong>Canada:</strong> 15 to 20 percent at restaurants</li>
+            <li><strong>UK:</strong> 10 to 12.5 percent, check if included</li>
+            <li><strong>France/Italy/Spain:</strong> 5 to 10 percent or round up</li>
+            <li><strong>Germany:</strong> 5 to 10 percent, round up</li>
+            <li><strong>Japan:</strong> No tip (considered rude)</li>
+            <li><strong>Scandinavia:</strong> Not expected</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Service workers in the US rely on tips for a large share of their income. In many EU countries service is included in the price.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>I built this after splitting one too many restaurant bills on the back of a napkin. The US tips a lot, the UK tips a little, Japan does not tip at all, and nobody on the table ever remembers the exact convention. This runs in your browser, handles the split and shows the pre-tax vs post-tax tip difference clearly.</p>
+
+      <h2>How This Calculator Works</h2>
+      <p>The math is simple but worth laying out so there are no surprises when the bill comes.</p>
+      <ol class="steps">
+        <li>Enter the bill amount (the pre-tip, pre-tax number from the menu if you prefer).</li>
+        <li>If the bill already includes sales tax, enter the tax percentage so the tip can be computed cleanly.</li>
+        <li>Pick a tip percent from the quick buttons or type a custom value.</li>
+        <li>Enter the number of people to split with.</li>
+        <li>Choose whether the tip is based on the pre-tax bill (US etiquette) or the post-tax total (simpler math most people use).</li>
+        <li>Toggle Round up if you want each person to pay a clean whole number.</li>
+      </ol>
+      <p>Results update as you type. The headline number is the total to pay. The breakdown shows the tip, the per-person share and the effective tip percent on the final bill.</p>
+
+      <h2>Tipping Culture by Region</h2>
+      <h3>United States</h3>
+      <p>Tipping is deeply embedded because federal law allows tipped employees a lower minimum wage than non-tipped workers (2.13 US dollars in some states as of 2026, versus the standard 7.25). Servers depend on tips for roughly 60 to 70 percent of their income. The social norm:</p>
+      <ul>
+        <li>Sit-down restaurant: 18 to 22 percent</li>
+        <li>Counter service: 15 to 18 percent (growing debate here)</li>
+        <li>Delivery drivers: 15 to 20 percent, with a 5 dollar minimum for small orders</li>
+        <li>Taxi and rideshare: 15 to 20 percent</li>
+        <li>Hair stylist and barber: 15 to 20 percent</li>
+        <li>Hotel housekeeping: 2 to 5 dollars per night, left in the room</li>
+        <li>Valet parking: 2 to 5 dollars on pickup</li>
+      </ul>
+
+      <h3>United Kingdom</h3>
+      <p>The UK is noticeably lighter. Many sit-down restaurants add a discretionary service charge of 10 to 12.5 percent directly to the bill, so no additional tip is expected. Pubs, cafes and takeaways do not expect tips. If service was outstanding, round up or add about 10 percent.</p>
+
+      <h3>Continental Europe</h3>
+      <p>France, Italy, Spain and much of mainland Europe include service in the price by law. Diners round the bill up or leave a few extra euros for very good service. In Germany, Austria and the Netherlands you tell the server the total including a small tip when handing over the card, usually 5 to 10 percent.</p>
+
+      <h3>Asia</h3>
+      <p>Japan, South Korea and China do not have tipping cultures. In Japan leaving money on the table can be seen as insulting. Hong Kong and Singapore include a 10 percent service charge on bills. India and Pakistan are developing a tipping culture at upscale restaurants where 5 to 10 percent is appreciated but not required; street food and casual eateries do not expect tips.</p>
+
+      <h2>Pre-Tax Versus Post-Tax Tip</h2>
+      <p>An often-argued detail. Technically a tip is a reward for service, not for tax paid. Etiquette experts and finance advisors suggest tipping on the pre-tax amount. In reality most US diners tip on the post-tax total because it is simpler to calculate at the table.</p>
+      <p>For a 100 dollar bill with 8 percent sales tax and a 20 percent tip:</p>
+      <ul>
+        <li>Pre-tax tip: 20 dollars (tip of 20 percent of 100)</li>
+        <li>Post-tax tip: 21.60 dollars (tip of 20 percent of 108)</li>
+      </ul>
+      <p>Difference: 1.60 dollars. Not huge per bill, but it adds up across thousands of transactions.</p>
+
+      <h2>Splitting the Bill</h2>
+      <p>Two common ways groups split:</p>
+      <ul>
+        <li><strong>Even split:</strong> Each person pays the same share regardless of what they ordered. Best when everyone had similar items and drinks. This calculator does the even split.</li>
+        <li><strong>Itemised split:</strong> Each person pays for their own items plus a proportional share of tax and tip. Fairer for groups with very different orders. For this, run the calculator once per person with their own subtotal.</li>
+      </ul>
+      <p>A healthy middle ground: the big party eats and drinks roughly together, then everyone throws in their share plus a few dollars extra to cover the heavy drinkers. Social and mathematical.</p>
+
+      <h2>OBBBA 2026 "No Tax on Tips"</h2>
+      <p>The One Big Beautiful Bill Act, passed in 2025 and effective through 2028, created a federal income tax deduction on qualified tip income for US workers in traditionally tipped occupations. This affects servers and other tipped workers, not customers. Customers still pay the same tip. The worker keeps more of it because they owe less federal tax on the tipped portion of their income.</p>
+      <p>For patrons this is a non-event mathematically. For the industry it has shifted the social expectation slightly upward because workers now effectively benefit more from each dollar tipped. Expect the US norm to drift toward 20 percent as the floor in 2026 and 2027.</p>
+
+      <h2>A Few Rules of Thumb at the Table</h2>
+      <ul>
+        <li>Check the bill for an included service charge before adding a tip. 10 to 15 percent is already in there in many UK and EU restaurants.</li>
+        <li>If you get a 20 percent discount or voucher, tip on the original (pre-discount) amount if you can. The server did the same work.</li>
+        <li>For bad service, 15 percent in the US (not zero) and a polite word with the manager tells the real story. A zero tip is often misread as an oversight.</li>
+        <li>Large groups: many US restaurants auto-add an 18 to 20 percent gratuity for parties of 6 or more. Do not double tip.</li>
+        <li>Cash versus card: tipping in cash gets a bigger share to the server after processing fees and reporting.</li>
+      </ul>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - any percent of any value</li>
+        <li><a href="discount-calculator">Discount Calculator</a> - sale price math</li>
+        <li><a href="unit-converter">Unit Converter</a> - handy for travel</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How much should I tip in the United States?</h3>
+      <p>Standard US tipping is 18 to 20 percent of the pre-tax bill at sit-down restaurants, 15 to 18 percent for counter service and delivery, and 15 to 20 percent for taxi and rideshare drivers. Hair stylists and barbers typically receive 15 to 20 percent. For exceptional service, 25 percent is generous but not expected.</p>
+      <h3>How much should I tip in the United Kingdom?</h3>
+      <p>Tipping in the UK is more modest. Restaurants: 10 to 12.5 percent is standard if a service charge is not already added to the bill. Always check the bill first because many sit-down restaurants include an optional service charge. Pubs and takeaways do not expect tips. Taxis get rounded up to the nearest pound.</p>
+      <h3>How much should I tip in Europe?</h3>
+      <p>Tipping in continental Europe is lower than the US. France, Germany, Italy and Spain typically see 5 to 10 percent at restaurants, often by rounding up. Many European restaurants already include service (service compris in France, servizio in Italy). Scandinavian countries rarely tip at all.</p>
+      <h3>Should I tip on the pre-tax or post-tax amount?</h3>
+      <p>Etiquette experts recommend tipping on the pre-tax amount because sales tax is not a service you are paying for. Most US diners tip on the post-tax total for simplicity. This calculator lets you pick either method. On a 100 dollar bill with 8 percent tax and 20 percent tip the difference is only about 1.60 dollars.</p>
+      <h3>How does the OBBBA 2026 no tax on tips rule affect me?</h3>
+      <p>The One Big Beautiful Bill Act created a federal income tax deduction for qualified tip income for US workers in traditionally tipped occupations, effective through 2028. This affects servers, not customers. You still pay the same tip. Servers keep more of it because they owe less federal tax on tipped income.</p>
+      <h3>Is it rude to split a bill unevenly?</h3>
+      <p>No, especially for parties with very different orders. The easiest way is to split evenly if orders are similar in price. For big differences, each person pays their own item plus a proportional share of tax and tip. This calculator supports the simple even split; for itemised splits, add each person's subtotal and run the calc separately.</p>
+      <h3>Are my inputs stored anywhere?</h3>
+      <p>No. The bill amount, tip percent and other inputs stay in your browser. All math runs in client-side JavaScript. Nothing is sent to a server.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  let currency = '$';
+  let tipBase = 'pretax';
+
+  const bill = document.getElementById('billInput');
+  const tax = document.getElementById('taxInput');
+  const tipPct = document.getElementById('tipInput');
+  const people = document.getElementById('peopleInput');
+  const roundUp = document.getElementById('roundUp');
+
+  const fmt = (n) => currency + n.toLocaleString(undefined, {minimumFractionDigits:2, maximumFractionDigits:2});
+
+  function setCurrency(c, btnId) {
+    currency = c;
+    ['curUsd','curGbp','curEur','curPkr'].forEach(id => {
+      const b = document.getElementById(id);
+      b.style.background = id === btnId ? 'var(--primary)' : '';
+      b.style.color = id === btnId ? '#fff' : '';
+    });
+    calc();
+  }
+  document.getElementById('curUsd').addEventListener('click', () => setCurrency('$', 'curUsd'));
+  document.getElementById('curGbp').addEventListener('click', () => setCurrency('£', 'curGbp'));
+  document.getElementById('curEur').addEventListener('click', () => setCurrency('€', 'curEur'));
+  document.getElementById('curPkr').addEventListener('click', () => setCurrency('Rs ', 'curPkr'));
+  setCurrency('$', 'curUsd');
+
+  function setBase(b, btnId) {
+    tipBase = b;
+    ['basePretax','basePosttax'].forEach(id => {
+      const btn = document.getElementById(id);
+      btn.style.background = id === btnId ? 'var(--primary)' : '';
+      btn.style.color = id === btnId ? '#fff' : '';
+    });
+    calc();
+  }
+  document.getElementById('basePretax').addEventListener('click', () => setBase('pretax', 'basePretax'));
+  document.getElementById('basePosttax').addEventListener('click', () => setBase('posttax', 'basePosttax'));
+  setBase('pretax', 'basePretax');
+
+  ['tip10','tip15','tip18','tip20','tip25'].forEach(id => {
+    document.getElementById(id).addEventListener('click', () => {
+      tipPct.value = document.getElementById(id).dataset.tip;
+      calc();
+    });
+  });
+
+  function calc() {
+    const b = parseFloat(bill.value);
+    const t = parseFloat(tax.value) || 0;
+    const tp = parseFloat(tipPct.value);
+    const p = parseInt(people.value);
+    if (!b || b <= 0 || isNaN(tp) || tp < 0 || !p || p < 1) {
+      ['totalOut','tipOut','perPersonOut','subtotalOut','effTipOut'].forEach(id => document.getElementById(id).textContent = '-');
+      return;
+    }
+    const subtotalWithTax = b * (1 + t/100);
+    const tipBaseAmount = tipBase === 'pretax' ? b : subtotalWithTax;
+    const tipAmount = tipBaseAmount * (tp/100);
+    const total = subtotalWithTax + tipAmount;
+    let perPerson = total / p;
+    if (roundUp.checked) perPerson = Math.ceil(perPerson);
+    const effTip = (tipAmount / subtotalWithTax) * 100;
+
+    document.getElementById('totalOut').textContent = fmt(total);
+    document.getElementById('tipOut').textContent = fmt(tipAmount);
+    document.getElementById('perPersonOut').textContent = fmt(perPerson);
+    document.getElementById('subtotalOut').textContent = fmt(subtotalWithTax);
+    document.getElementById('effTipOut').textContent = effTip.toFixed(1) + '%';
+
+    const curName = { '$': 'USD', '&pound;': 'GBP', '&euro;': 'EUR', 'Rs ': 'PKR' }[currency] || currency;
+    const items = [
+      'Currency: ' + curName,
+      'Bill (pre-tip): ' + fmt(b),
+      'Tax in bill: ' + t + '%',
+      'Tip percent: ' + tp + '%',
+      'Tip based on: ' + (tipBase === 'pretax' ? 'Pre-tax' : 'Post-tax'),
+      'Number of people: ' + p,
+      'Round up per person: ' + (roundUp.checked ? 'Yes' : 'No')
+    ];
+    document.getElementById('printInputsList').innerHTML = items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    const now = new Date();
+    document.getElementById('printCalcDate').textContent = 'Calculated: ' + now.toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  }
+
+  [bill, tax, tipPct, people, roundUp].forEach(el => el.addEventListener('input', calc));
+  roundUp.addEventListener('change', calc);
+  calc();
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

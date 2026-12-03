@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Percentage Calculator: All Common Percent Problems</title>
+<meta name="description" content="Free percentage calculator. Find X percent of Y, what percent one number is of another, and percent increase or decrease. Fast, simple and free.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/percentage-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Percentage Calculator: All Common Percent Problems">
+<meta property="og:description" content="Free percentage calculator. Find X percent of Y, what percent one number is of another, and percent increase or decrease. Fast, simple and free.">
+<meta property="og:url" content="https://toolfrnd.com/tools/percentage-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Percentage Calculator","url":"https://toolfrnd.com/tools/percentage-calculator","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Percentage Calculator","item":"https://toolfrnd.com/tools/percentage-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Calculate a Percentage","description":"Step by step guide to solve every common percentage question online.","totalTime":"PT15S","step":[{"@type":"HowToStep","position":1,"name":"Choose calculation type","text":"Pick the mode: What is X percent of Y, X is what percent of Y, or percentage increase/decrease."},{"@type":"HowToStep","position":2,"name":"Enter the numbers","text":"Type your values into the input boxes. The calculator handles whole numbers, decimals and negative values."},{"@type":"HowToStep","position":3,"name":"Read the result","text":"The answer appears instantly, along with the formula used so you can learn the math."},{"@type":"HowToStep","position":4,"name":"Switch modes if needed","text":"Change calculation type to solve related percentage problems with the same numbers."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate a percentage of a number?","acceptedAnswer":{"@type":"Answer","text":"Multiply the number by the percentage expressed as a decimal. For example, 15 percent of 200 equals 200 x 0.15 = 30. Use the 'What is X percent of Y' mode of the calculator for an instant answer."}},{"@type":"Question","name":"How do I do a reverse percentage?","acceptedAnswer":{"@type":"Answer","text":"If you know the result after a percentage change, divide by (1 + percent/100) to go back to the original. If a price rose by 20 percent to 120, the original was 120 / 1.20 = 100. For percent-of problems, divide the part by the percentage to find the whole."}},{"@type":"Question","name":"Can I chain or compound percentage changes?","acceptedAnswer":{"@type":"Answer","text":"Percentage changes do not simply add. A 10 percent rise followed by a 10 percent fall does not return you to the start: 100 becomes 110, then 99. Multiply the factors instead: 1.10 x 0.90 = 0.99, a net 1 percent loss."}},{"@type":"Question","name":"What are typical tipping percentages around the world?","acceptedAnswer":{"@type":"Answer","text":"Norms vary. In the United States restaurant tips are typically 18 to 22 percent, in the United Kingdom 10 to 12.5 percent is common and often added as a service charge, in much of Europe rounding up or 5 to 10 percent is enough, and in Japan tipping is not expected."}},{"@type":"Question","name":"How do I convert a grade to a percentage?","acceptedAnswer":{"@type":"Answer","text":"Divide the marks obtained by the maximum marks possible and multiply by 100. For example, 72 out of 90 is 72 / 90 x 100 = 80 percent. Use the 'X is what percent of Y' mode of the calculator."}},{"@type":"Question","name":"What is the difference between percent and percentage point?","acceptedAnswer":{"@type":"Answer","text":"A percentage point is an absolute arithmetic difference between two percentages. An interest rate rising from 4 percent to 6 percent has risen by 2 percentage points, but by 50 percent in relative terms."}},{"@type":"Question","name":"Are my inputs saved?","acceptedAnswer":{"@type":"Answer","text":"No. Calculations happen entirely in your browser. Numbers are never sent to a server or saved."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Percentage Calculator</div>
+    <div class="tool-header">
+      <h1>Percentage Calculator</h1>
+      <p>All the common percent problems in one place. Pick the mode you need, enter your numbers and get the answer.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 4 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Math</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label>Mode</label>
+          <select id="mode">
+            <option value="of">What is X% of Y</option>
+            <option value="isof">X is what percent of Y</option>
+            <option value="change">Percent change from X to Y</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label id="lblX" for="x">X</label>
+            <input type="number" id="x" min="-1000000000" max="1000000000" step="any" placeholder="First number" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label id="lblY" for="y">Y</label>
+            <input type="number" id="y" min="-1000000000" max="1000000000" step="any" placeholder="Second number" inputmode="decimal">
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="calcBtn">Calculate</button>
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+        </div>
+        <div id="result" class="result hidden">
+          <h3>Result</h3>
+          <div class="value" id="resultValue">-</div>
+        </div>
+        <div id="error" class="notice hidden"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <div class="author-byline">
+            <div class="avatar">AI</div>
+            <div class="meta">
+              <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
+              <span class="role">Founder, Toolfrnd</span>
+            </div>
+          </div>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Handles every common percentage question with explicit math, not hidden shortcuts.</p>
+        </div>
+        <div class="side-card">
+          <h3>Quick Examples</h3>
+          <ul>
+            <li>What is 15% of 200? Answer 30.</li>
+            <li>50 is what percent of 200? Answer 25%.</li>
+            <li>Percent change 200 to 250? Answer 25%.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>Three percentage questions people actually ask, all on one page: what is X percent of Y, X is what percent of Y, percent change from X to Y. With worked examples because the labels get confusing fast when you switch between them.</p>
+
+      <h2>What a Percentage Is</h2>
+      <p>A percentage is a way of writing a fraction with a fixed denominator of one hundred. The word comes from the Latin <em>per centum</em>, meaning "by the hundred", and the symbol % evolved in Italian merchant manuscripts of the 15th century. Saying that something is 25 percent is the same as saying it is 25 out of every 100, or the fraction 25/100, or the decimal 0.25. Percentages are universal in daily life because they make unlike quantities comparable: a 20 percent raise, a 20 percent exam score, and a 20 percent tip all share the same relative meaning.</p>
+      <p>To convert in either direction, divide a percent by 100 to get the decimal (so 7.5% becomes 0.075), and multiply a decimal by 100 to get the percent (so 0.42 becomes 42%). Fractions behave the same way: 3/4 = 0.75 = 75%.</p>
+
+      <h2>The Four Common Problems</h2>
+      <p><strong>Find X% of Y:</strong> <code>result = Y x (X / 100)</code>. Example: 15% of 200 = 200 x 0.15 = 30.</p>
+      <p><strong>X is what percent of Y:</strong> <code>result = (X / Y) x 100</code>. Example: 50 is (50 / 200) x 100 = 25% of 200.</p>
+      <p><strong>Percent increase or decrease from X to Y:</strong> <code>result = ((Y - X) / X) x 100</code>. Example: 200 to 250 is a (50 / 200) x 100 = 25% increase. 250 to 200 is a (-50 / 250) x 100 = -20% change, i.e. a 20% decrease.</p>
+      <p><strong>Reverse percentage:</strong> if a value after a p% rise is V, the original was <code>V / (1 + p/100)</code>. If a price with VAT at 20% is 120, the pre-tax price is 120 / 1.20 = 100.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Pick a mode from the Mode dropdown.</li>
+        <li>The two labelled fields change meaning depending on the mode you pick. Read them carefully.</li>
+        <li>Type the first value into the X field.</li>
+        <li>Type the second value into the Y field.</li>
+        <li>Click Calculate.</li>
+        <li>Read the result sentence, which spells out the arithmetic as well as the answer.</li>
+      </ol>
+
+      <h2>Common Use Cases</h2>
+      <ul>
+        <li><strong>Shopping discounts:</strong> work out the sale price when an item is "20% off".</li>
+        <li><strong>Tip calculation:</strong> compute a 15 or 18 percent tip on a restaurant bill.</li>
+        <li><strong>Exam grades:</strong> convert raw marks to a percentage score.</li>
+        <li><strong>Growth metrics:</strong> measure month-over-month or year-over-year change in revenue or users.</li>
+        <li><strong>Tax addition:</strong> add sales tax, VAT, or GST to a pre-tax price.</li>
+        <li><strong>Reverse VAT:</strong> extract the pre-tax amount from a tax-inclusive total.</li>
+      </ul>
+
+      <h2>Common Mistakes to Avoid</h2>
+      <ul>
+        <li>Thinking two percent changes add. A 10% rise then a 10% fall is a 1% net loss, not zero.</li>
+        <li>Confusing percent with percentage points. An interest rate going from 4% to 6% is a 2 percentage point rise but a 50% relative rise.</li>
+        <li>Dividing by the new value instead of the old when computing percent change. Always divide by the original.</li>
+        <li>Forgetting that percentage of a negative number is still a percentage of that magnitude; signs matter.</li>
+        <li>Mixing up "X percent more" (multiply by 1.X) with "X percent of" (multiply by 0.X).</li>
+      </ul>
+
+      <h2>Compound Percentages and Everyday Pitfalls</h2>
+      <p>Compound percentages come up more often than people expect. A salary that rises 5% a year for three years ends at <code>1.05 x 1.05 x 1.05 = 1.1576</code> times the starting figure, a 15.76% gain, not 15%. The same is true of stacked investment returns, compound inflation, and successive price hikes. Whenever changes stack, multiply the growth factors instead of adding the percentages.</p>
+      <p>In retail, stacked discounts are the mirror image. A sign that says "extra 10% off already reduced prices" where items were already 20% off yields <code>0.80 x 0.90 = 0.72</code>, a 28% total discount, not 30%. Shoppers who do the math quickly can judge whether a two-stage offer is as generous as it sounds.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        For financial decisions involving interest, taxes, or investment returns, remember that percentages compound over time. A simple percentage calculation may not reflect the true outcome over multiple periods. Use a dedicated compound interest tool for long horizons.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>Your numbers never leave the browser. All arithmetic runs client-side in JavaScript. Nothing is transmitted, stored, or shared.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How do I calculate a percentage of a number?</h3>
+      <p>Multiply the number by the percentage expressed as a decimal. For example, 15 percent of 200 equals 200 x 0.15 = 30. Use the "What is X percent of Y" mode of the calculator for an instant answer.</p>
+      <h3>How do I do a reverse percentage?</h3>
+      <p>If you know the result after a percentage change, divide by (1 + percent/100) to go back to the original. If a price rose by 20 percent to 120, the original was 120 / 1.20 = 100. For percent-of problems, divide the part by the percentage to find the whole.</p>
+      <h3>Can I chain or compound percentage changes?</h3>
+      <p>Percentage changes do not simply add. A 10 percent rise followed by a 10 percent fall does not return you to the start: 100 becomes 110, then 99. Multiply the factors instead: 1.10 x 0.90 = 0.99, a net 1 percent loss.</p>
+      <h3>What are typical tipping percentages around the world?</h3>
+      <p>Norms vary. In the United States restaurant tips are typically 18 to 22 percent, in the United Kingdom 10 to 12.5 percent is common and often added as a service charge, in much of Europe rounding up or 5 to 10 percent is enough, and in Japan tipping is not expected.</p>
+      <h3>How do I convert a grade to a percentage?</h3>
+      <p>Divide the marks obtained by the maximum marks possible and multiply by 100. For example, 72 out of 90 is 72 / 90 x 100 = 80 percent. Use the "X is what percent of Y" mode of the calculator.</p>
+      <h3>What is the difference between percent and percentage point?</h3>
+      <p>A percentage point is an absolute arithmetic difference between two percentages. An interest rate rising from 4 percent to 6 percent has risen by 2 percentage points, but by 50 percent in relative terms.</p>
+      <h3>Are my inputs saved?</h3>
+      <p>No. Calculations happen entirely in your browser. Numbers are never sent to a server or saved.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="discount-calculator">Discount Calculator</a> - sale price math</li>
+        <li><a href="compound-interest">Compound Interest</a> - growth math</li>
+        <li><a href="loan-calculator">Loan Calculator</a> - interest math</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const mode = document.getElementById('mode');
+  const lblX = document.getElementById('lblX');
+  const lblY = document.getElementById('lblY');
+  const x = document.getElementById('x');
+  const y = document.getElementById('y');
+
+  function updateLabels() {
+    if (mode.value === 'of') { lblX.textContent = 'Percent (X %)'; lblY.textContent = 'Of value (Y)'; }
+    else if (mode.value === 'isof') { lblX.textContent = 'Value (X)'; lblY.textContent = 'Total (Y)'; }
+    else { lblX.textContent = 'Start (X)'; lblY.textContent = 'End (Y)'; }
+  }
+  mode.addEventListener('change', updateLabels);
+  updateLabels();
+
+  function calc() {
+    const err = document.getElementById('error');
+    const result = document.getElementById('result');
+    err.classList.add('hidden');
+    const a = parseFloat(x.value);
+    const b = parseFloat(y.value);
+    if (isNaN(a) || isNaN(b)) {
+      err.textContent = 'Please enter both numbers.';
+      err.classList.remove('hidden');
+      result.classList.add('hidden');
+      return;
+    }
+    let out;
+    if (mode.value === 'of') {
+      out = (a / 100) * b;
+      document.getElementById('resultValue').textContent = a + '% of ' + b + ' = ' + out.toLocaleString(undefined, { maximumFractionDigits: 4 });
+    } else if (mode.value === 'isof') {
+      if (b === 0) { err.textContent = 'Second value cannot be zero.'; err.classList.remove('hidden'); result.classList.add('hidden'); return; }
+      out = (a / b) * 100;
+      document.getElementById('resultValue').textContent = a + ' is ' + out.toLocaleString(undefined, { maximumFractionDigits: 4 }) + '% of ' + b;
+    } else {
+      if (a === 0) { err.textContent = 'Starting value cannot be zero for percent change.'; err.classList.remove('hidden'); result.classList.add('hidden'); return; }
+      out = ((b - a) / a) * 100;
+      const label = out >= 0 ? 'increase' : 'decrease';
+      document.getElementById('resultValue').textContent = Math.abs(out).toLocaleString(undefined, { maximumFractionDigits: 4 }) + '% ' + label;
+    }
+    result.classList.remove('hidden');
+  }
+
+  document.getElementById('calcBtn').addEventListener('click', calc);
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    x.value = ''; y.value = '';
+    document.getElementById('result').classList.add('hidden');
+    document.getElementById('error').classList.add('hidden');
+  });
+</script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>$(function(){$('select').select2({minimumResultsForSearch:6,width:'100%',dropdownAutoWidth:true});});</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

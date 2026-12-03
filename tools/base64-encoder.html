@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base64 Encoder and Decoder: Free Online Tool (2026)</title>
+<meta name="description" content="Free Base64 encoder and decoder. Convert text to Base64 or decode Base64 strings back to text instantly in your browser. Supports UTF-8 and URL-safe encoding.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/base64-encoder">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Base64 Encoder and Decoder: Free Online Tool">
+<meta property="og:description" content="Encode text to Base64 or decode Base64 back to text. Supports UTF-8 and URL-safe variants. Private and instant.">
+<meta property="og:url" content="https://toolfrnd.com/tools/base64-encoder">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Base64 Encoder and Decoder","url":"https://toolfrnd.com/tools/base64-encoder","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Base64 Encoder and Decoder","item":"https://toolfrnd.com/tools/base64-encoder"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Encode or Decode Base64","description":"Step by step guide to convert text to Base64 and back in your browser.","totalTime":"PT15S","step":[{"@type":"HowToStep","position":1,"name":"Paste your text","text":"Type or paste the text you want to encode (or Base64 string you want to decode) into the input area."},{"@type":"HowToStep","position":2,"name":"Choose Encode or Decode","text":"Click Encode to convert plain text to Base64, or Decode to convert Base64 back to readable text."},{"@type":"HowToStep","position":3,"name":"Pick URL-safe variant (optional)","text":"Toggle URL-safe Base64 if you need the output to work in URLs or filenames (uses - and _ instead of + and /)."},{"@type":"HowToStep","position":4,"name":"View the result","text":"The converted output appears instantly in the result box."},{"@type":"HowToStep","position":5,"name":"Copy to clipboard","text":"Click Copy to grab the result and paste it anywhere you need."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Base64 encoding used for?","acceptedAnswer":{"@type":"Answer","text":"Base64 is used to send binary data through text-only channels. Common uses include embedding images inside HTML or CSS as data URIs, encoding email attachments, passing credentials in HTTP Basic Auth headers and placing binary content inside JSON or XML payloads."}},
+{"@type":"Question","name":"Is Base64 encryption?","acceptedAnswer":{"@type":"Answer","text":"No. Base64 is not encryption. It is a reversible encoding that anyone can decode. Do not use Base64 to hide passwords or sensitive data. Use proper encryption such as AES or RSA for secrecy."}},
+{"@type":"Question","name":"What is URL-safe Base64?","acceptedAnswer":{"@type":"Answer","text":"Standard Base64 uses the characters + and / which have special meaning in URLs. URL-safe Base64 replaces + with - and / with _ so the encoded string can be placed in a URL or filename without extra escaping."}},
+{"@type":"Question","name":"Why does the Base64 output end with = or ==?","acceptedAnswer":{"@type":"Answer","text":"Base64 processes data in 3 byte groups and produces 4 characters per group. When the input is not a multiple of 3 bytes, the output is padded with one or two = characters so the total length stays a multiple of 4."}},
+{"@type":"Question","name":"Does this tool support Unicode and emoji?","acceptedAnswer":{"@type":"Answer","text":"Yes. The encoder first converts text to UTF-8 bytes and then Base64 encodes those bytes, so emoji, Arabic, Chinese, Devanagari and all other scripts are handled correctly."}},
+{"@type":"Question","name":"How large a string can I encode here?","acceptedAnswer":{"@type":"Answer","text":"The tool runs in your browser so the practical limit is your device memory. Several megabytes of text work smoothly on most modern phones and laptops."}},
+{"@type":"Question","name":"Is my data sent to a server?","acceptedAnswer":{"@type":"Answer","text":"No. Every conversion happens locally in your browser. Nothing is uploaded, logged or stored anywhere."}}
+]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; Base64 Encoder and Decoder</div>
+
+    <div class="tool-header">
+      <h1>Base64 Encoder and Decoder</h1>
+      <p>Encode any text to Base64 or decode a Base64 string back to readable text. Supports standard and URL-safe variants plus full UTF-8 and emoji input. Everything runs in your browser.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 5 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Developer Tools</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs offline after first load</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-mode="encode" role="tab">Encode</button>
+          <button class="tab" data-mode="decode" role="tab">Decode</button>
+        </div>
+
+        <div class="check-row">
+          <label><input type="checkbox" id="urlSafe"> URL-safe variant</label>
+          <label><input type="checkbox" id="noPadding"> Strip padding (=)</label>
+          <label><input type="checkbox" id="lineWrap"> Wrap output at 76 chars</label>
+        </div>
+
+        <div class="field">
+          <label for="inputArea" id="inputLabel">Text to encode</label>
+          <textarea id="inputArea" placeholder="Paste your text here..."></textarea>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" id="runBtn">Encode</button>
+          <button class="btn btn-secondary" id="swapBtn">Swap Input and Output</button>
+          <button class="btn btn-secondary" id="clearBtn">Clear</button>
+        </div>
+
+        <div class="output-box" id="outputWrap" style="margin-top:20px;">
+          <textarea id="outputArea" placeholder="Result appears here..." readonly></textarea>
+          <button class="copy-corner" id="copyBtn">Copy</button>
+        </div>
+
+        <div id="error" class="notice hidden"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h3>Quick Facts</h3>
+          <ul>
+            <li><strong>Standard:</strong> RFC 4648</li>
+            <li><strong>Alphabet:</strong> A-Z, a-z, 0-9, +, / (standard) or -, _ (URL-safe)</li>
+            <li><strong>Padding:</strong> = used to make length a multiple of 4</li>
+            <li><strong>Overhead:</strong> About 33 percent larger than input</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Built and tested against RFC 4648. I use this tool myself to verify tokens, embed assets and debug APIs.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>Built this because the <code>base64</code> command on macOS, Linux and Node each handle padding slightly differently, and guessing the right flag gets old fast. URL-safe and standard alphabets both covered here, running entirely in your browser.</p>
+
+      <h2>What is Base64 Encoding</h2>
+      <p>Base64 is an encoding scheme that converts binary data into a string of 64 printable ASCII characters. It was designed to carry binary payloads across systems that only expect text, such as email bodies, JSON fields, HTTP headers and URLs. The algorithm groups the input into chunks of three bytes (24 bits) and splits each chunk into four groups of six bits. Each six bit value then maps to one of 64 characters: A to Z, a to z, 0 to 9 and the two symbols + and /. The output is padded with = characters when needed so the length is always a multiple of four.</p>
+      <p>The end result is a text form that is safe to transmit anywhere but is about 33 percent larger than the original binary. Decoding reverses the process: the tool reads four characters at a time, maps them back to the 24 bit chunk and splits that back into three bytes.</p>
+
+      <h2>When Developers Use Base64</h2>
+      <ul>
+        <li><strong>Data URIs:</strong> embedding small images or fonts directly inside HTML, CSS or a JSON API response instead of a separate network request.</li>
+        <li><strong>Email attachments:</strong> MIME wraps any binary attachment in Base64 so SMTP servers can forward it as plain text.</li>
+        <li><strong>HTTP Basic Auth:</strong> the Authorization header encodes a username and password as Base64 after a single colon.</li>
+        <li><strong>JWT tokens:</strong> the three parts of a JSON Web Token are each Base64URL encoded JSON or signatures.</li>
+        <li><strong>Configuration secrets:</strong> Kubernetes Secrets, for example, store values as Base64 so YAML can carry arbitrary binary payloads.</li>
+        <li><strong>SSH keys and certificates:</strong> PEM files wrap the DER binary key in Base64 between BEGIN and END markers.</li>
+      </ul>
+
+      <div class="callout warn">
+        <strong>Not encryption</strong>
+        Base64 hides nothing. Anyone can decode a Base64 string in one click, including from this page. If you want secrecy, use real encryption such as AES-GCM or RSA on top of Base64.
+      </div>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Pick a mode at the top: Encode to convert text to Base64, or Decode to turn a Base64 string back into text.</li>
+        <li>Optionally enable URL-safe variant if your output will be placed inside a URL, cookie or filename.</li>
+        <li>Paste your input in the text area. Any characters are allowed: letters, numbers, symbols, emoji and non-Latin scripts.</li>
+        <li>Press the action button. The result appears in the dark output box below with a Copy shortcut.</li>
+        <li>Use Swap to move the output into the input and reverse the operation, which is handy when round-tripping to verify a value.</li>
+      </ol>
+
+      <h2>Standard vs URL-safe Base64</h2>
+      <p>Standard Base64 uses + and /. Both characters have reserved meaning in URLs: + represents a space and / separates path segments. Sending a raw Base64 token inside a query string without escaping will often corrupt it. The URL-safe variant defined in RFC 4648 Section 5 replaces + with a hyphen (-) and / with an underscore (_). Padding is sometimes also stripped. Enable the URL-safe option in this tool if your target is a URL path, a filename, a cookie value or a JWT.</p>
+
+      <h2>Worked Example</h2>
+      <p>The text <strong>Hello</strong> is five bytes: 72, 101, 108, 108, 111. Split into 6 bit groups that becomes 010010 000110 010101 101100 011011 000110 1111. Padded with trailing zeros to the next multiple of 6 and mapped to the alphabet, the output is <strong>SGVsbG8=</strong>. The single = at the end signals that the final group contained only one real byte, so one byte of padding was added during decoding.</p>
+
+      <h2>Common Mistakes</h2>
+      <ul>
+        <li>Pasting a Base64 string with newlines or extra whitespace and seeing a decode error. Most decoders tolerate this, including ours, but strict parsers will reject it.</li>
+        <li>Forgetting to switch to URL-safe mode when the token is meant for a URL, which can produce decode failures on the receiving service.</li>
+        <li>Using Base64 to hide secrets inside a public JavaScript bundle. The value is visible to anyone who opens DevTools.</li>
+        <li>Confusing Base64 with Base32 or Base58. The alphabets and group sizes are different and the encodings are not interchangeable.</li>
+      </ul>
+
+      <h2>Privacy and Offline Use</h2>
+      <p>The encode and decode functions in this page use the native browser JavaScript APIs <code>TextEncoder</code>, <code>TextDecoder</code>, <code>btoa</code> and <code>atob</code>. No input ever leaves your device. After the first load the page is cached by the browser, so you can even disconnect from the internet and keep using the tool.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is Base64 encoding used for?</h3>
+      <p>Carrying binary data through text-only channels such as email, JSON APIs, HTTP headers and URLs without corruption.</p>
+      <h3>Is Base64 encryption?</h3>
+      <p>No. It is a public, reversible encoding. Anyone can decode a Base64 string in seconds. Use real cryptography for secrecy.</p>
+      <h3>What is URL-safe Base64?</h3>
+      <p>A variant that replaces + and / with - and _ so the encoded string can appear in URLs, cookies and filenames without extra escaping.</p>
+      <h3>Why does the output end with = or ==?</h3>
+      <p>Base64 processes three bytes at a time. When the input is not a multiple of three, one or two padding characters are added to keep the output length a multiple of four.</p>
+      <h3>Does this tool support Unicode and emoji?</h3>
+      <p>Yes. Input is encoded to UTF-8 first, which handles emoji, Arabic, Chinese, Hindi and every other script correctly.</p>
+      <h3>How large a string can I encode here?</h3>
+      <p>Only your device memory limits it. Several megabytes work smoothly on modern phones and laptops.</p>
+      <h3>Is my data sent to a server?</h3>
+      <p>No. Every conversion happens inside your browser. Nothing is uploaded, logged or stored.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="jwt-decoder">JWT Decoder</a> - decode auth tokens</li>
+        <li><a href="uuid-generator">UUID Generator</a> - generate IDs</li>
+        <li><a href="hash-generator">Hash Generator</a> - compute checksums</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const tabs = document.querySelectorAll('.tabs .tab');
+  const inputArea = document.getElementById('inputArea');
+  const outputArea = document.getElementById('outputArea');
+  const inputLabel = document.getElementById('inputLabel');
+  const runBtn = document.getElementById('runBtn');
+  const swapBtn = document.getElementById('swapBtn');
+  const clearBtn = document.getElementById('clearBtn');
+  const copyBtn = document.getElementById('copyBtn');
+  const urlSafeChk = document.getElementById('urlSafe');
+  const noPadChk = document.getElementById('noPadding');
+  const lineWrapChk = document.getElementById('lineWrap');
+  const errBox = document.getElementById('error');
+  let mode = 'encode';
+
+  tabs.forEach(t => t.addEventListener('click', () => {
+    tabs.forEach(x => x.classList.remove('active'));
+    t.classList.add('active');
+    mode = t.dataset.mode;
+    inputLabel.textContent = mode === 'encode' ? 'Text to encode' : 'Base64 to decode';
+    runBtn.textContent = mode === 'encode' ? 'Encode' : 'Decode';
+    outputArea.placeholder = mode === 'encode' ? 'Base64 result appears here...' : 'Decoded text appears here...';
+  }));
+
+  function showError(msg) {
+    errBox.textContent = msg;
+    errBox.classList.remove('hidden');
+  }
+  function clearError() { errBox.classList.add('hidden'); }
+
+  function toBase64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let bin = '';
+    for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+    return btoa(bin);
+  }
+  function fromBase64(b64) {
+    const bin = atob(b64);
+    const bytes = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    return new TextDecoder().decode(bytes);
+  }
+
+  runBtn.addEventListener('click', () => {
+    clearError();
+    const input = inputArea.value;
+    if (!input) { outputArea.value = ''; return; }
+    try {
+      if (mode === 'encode') {
+        let out = toBase64(input);
+        if (urlSafeChk.checked) out = out.replace(/\+/g, '-').replace(/\//g, '_');
+        if (noPadChk.checked) out = out.replace(/=+$/, '');
+        if (lineWrapChk.checked) out = out.match(/.{1,76}/g).join('\n');
+        outputArea.value = out;
+      } else {
+        let cleaned = input.replace(/\s+/g, '');
+        if (urlSafeChk.checked) cleaned = cleaned.replace(/-/g, '+').replace(/_/g, '/');
+        while (cleaned.length % 4) cleaned += '=';
+        outputArea.value = fromBase64(cleaned);
+      }
+    } catch (e) {
+      showError('Could not process input. Check the string is valid Base64 for decoding.');
+    }
+  });
+
+  swapBtn.addEventListener('click', () => {
+    const o = outputArea.value;
+    outputArea.value = '';
+    inputArea.value = o;
+    tabs.forEach(x => x.classList.remove('active'));
+    const other = mode === 'encode' ? 'decode' : 'encode';
+    document.querySelector('.tabs .tab[data-mode="' + other + '"]').classList.add('active');
+    mode = other;
+    inputLabel.textContent = mode === 'encode' ? 'Text to encode' : 'Base64 to decode';
+    runBtn.textContent = mode === 'encode' ? 'Encode' : 'Decode';
+  });
+
+  clearBtn.addEventListener('click', () => {
+    inputArea.value = '';
+    outputArea.value = '';
+    clearError();
+  });
+
+  copyBtn.addEventListener('click', async () => {
+    if (!outputArea.value) return;
+    try {
+      await navigator.clipboard.writeText(outputArea.value);
+      copyBtn.textContent = 'Copied';
+      copyBtn.classList.add('copied');
+      setTimeout(() => {
+        copyBtn.textContent = 'Copy';
+        copyBtn.classList.remove('copied');
+      }, 1500);
+    } catch (e) {
+      outputArea.select();
+      document.execCommand('copy');
+      copyBtn.textContent = 'Copied';
+      setTimeout(() => copyBtn.textContent = 'Copy', 1500);
+    }
+  });
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

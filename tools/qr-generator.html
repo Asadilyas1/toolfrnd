@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR Code Generator 2026: Free Online QR Codes for Text and URLs</title>
+<meta name="description" content="Free QR code generator. Turn any text, URL, email or phone number into a scannable QR code. Download as PNG. No sign up required.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/qr-generator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="QR Code Generator 2026: Free Online QR Codes for Text and URLs">
+<meta property="og:description" content="Free QR code generator. Turn any text, URL, email or phone number into a scannable QR code. Download as PNG. No sign up required.">
+<meta property="og:url" content="https://toolfrnd.com/tools/qr-generator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"QR Code Generator","url":"https://toolfrnd.com/tools/qr-generator","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"QR Code Generator","item":"https://toolfrnd.com/tools/qr-generator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Generate a QR Code","description":"Step by step guide to generate and download a QR code from any URL or text.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Enter text or URL","text":"Type or paste your URL or any text into the input box."},{"@type":"HowToStep","position":2,"name":"Pick output size","text":"Choose output size in pixels: 200, 300, 400 or 600."},{"@type":"HowToStep","position":3,"name":"Choose error correction","text":"Select an error correction level. Medium is standard unless you need a logo overlay."},{"@type":"HowToStep","position":4,"name":"Generate","text":"Click Generate QR to render the code in the preview."},{"@type":"HowToStep","position":5,"name":"Verify by scanning","text":"Scan with your phone camera to verify the code opens the correct destination."},{"@type":"HowToStep","position":6,"name":"Download","text":"Click Download PNG to save the image for print or digital embed."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the maximum amount of data a QR code can hold?","acceptedAnswer":{"@type":"Answer","text":"A QR code can hold up to 7089 numeric digits, 4296 alphanumeric characters, 2953 bytes or 1817 Kanji characters at the highest version 40 with low error correction. Practical limits are much smaller for reliable scanning."}},{"@type":"Question","name":"What do the error correction levels mean?","acceptedAnswer":{"@type":"Answer","text":"L recovers 7 percent of damaged data, M recovers 15 percent, Q recovers 25 percent and H recovers 30 percent. Higher levels mean a denser code but better recovery from scratches or a logo overlay."}},{"@type":"Question","name":"Can a QR code be hacked?","acceptedAnswer":{"@type":"Answer","text":"QR codes themselves are static data. The risk is the destination they point to. Attackers can replace a printed QR with a sticker pointing to a phishing site. Always verify the preview URL in your scanner before tapping."}},{"@type":"Question","name":"What is the difference between static and dynamic QR codes?","acceptedAnswer":{"@type":"Answer","text":"Static QR codes encode the final destination directly. Dynamic QR codes encode a short redirect URL on a third party service, which lets the owner change the destination later or track scans but requires that service to remain online."}},{"@type":"Question","name":"What size should I print a QR code?","acceptedAnswer":{"@type":"Answer","text":"The standard rule is the code should be at least 1 tenth the scanning distance. For a distance of 1 metre, print at 10 centimetres. For posters seen from across a room, go bigger."}},{"@type":"Question","name":"Do QR codes expire?","acceptedAnswer":{"@type":"Answer","text":"Static QR codes do not expire. Dynamic QR codes rely on a redirect service and will break if that service shuts down or the subscription lapses. Prefer static for permanent prints."}},{"@type":"Question","name":"Is the generator private?","acceptedAnswer":{"@type":"Answer","text":"Yes. The QR code is produced in your browser by a small open source library. Your content is not uploaded or logged."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<style>
+  #qrOut { display: flex; justify-content: center; align-items: center; padding: 20px; background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius-sm); min-height: 260px; }
+  #qrOut img, #qrOut canvas { max-width: 100%; height: auto; }
+</style>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; QR Code Generator</div>
+    <div class="tool-header">
+      <h1>QR Code Generator</h1>
+      <p><strong>A QR code is a two-dimensional barcode that stores up to 4,296 alphanumeric characters and is readable by every modern phone camera.</strong> Paste any URL, Wi-Fi string, email address or plain text below to generate a scannable QR image you can download as PNG or SVG. Free, unlimited and runs entirely in your browser.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 22 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 4 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Generators</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label for="input">Text or URL</label>
+          <textarea id="input" placeholder="https://toolfrnd.com or any text..." style="min-height:100px;"></textarea>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="size">Size (px)</label>
+            <select id="size">
+              <option value="200">200</option>
+              <option value="300" selected>300</option>
+              <option value="400">400</option>
+              <option value="600">600</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ecl">Error Correction</label>
+            <select id="ecl">
+              <option value="L">Low</option>
+              <option value="M" selected>Medium</option>
+              <option value="Q">Quartile</option>
+              <option value="H">High</option>
+            </select>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="genBtn">Generate QR</button>
+          <button class="btn btn-secondary" id="downloadBtn">Download PNG</button>
+        </div>
+
+        <div style="margin-top:20px;">
+          <div id="qrOut"><p style="color:var(--text-muted);">QR code will appear here.</p></div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h3>Popular Uses</h3>
+          <ul>
+            <li>Menu links for restaurants.</li>
+            <li>Business card contact links.</li>
+            <li>Wi-Fi sharing at events.</li>
+            <li>Product info on packaging.</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Generates QR codes locally using a small open-source library loaded once from a CDN. No scan is logged.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>I use this for Wi-Fi codes at events and quick link sharing in print. It loads qrcode.js once from a CDN, then everything runs locally in your browser. Download the PNG, drop into your design.</p>
+
+      <h2>What a QR Code Is</h2>
+      <p>A QR code, short for Quick Response code, is a two dimensional matrix bar code invented in 1994 by Masahiro Hara at the Japanese automotive supplier Denso Wave. It was designed to be scanned from any angle and to carry far more data than the one dimensional bar codes used in supermarkets. Since smartphone cameras added native QR support in the late 2010s, the format has spread from factory floors to restaurant menus, payment systems and public health check-ins.</p>
+      <p>QR codes can hold up to 7089 numeric digits, 4296 alphanumeric characters or 2953 bytes in the largest version 40 size with low error correction. In practice most QR codes encode a short URL of 20 to 60 characters, which fits comfortably in a small version 3 to 6 code that still scans at phone range.</p>
+
+      <h2>How It Works</h2>
+      <p>A QR code is built from a grid of modules (the little squares). Three large corner squares are called finder patterns and tell the scanner the orientation. Smaller alignment and timing patterns help cameras correct for perspective and distortion. The remaining data cells are grouped using Reed-Solomon error correction, which is how the code can still be read when up to 30 percent is damaged.</p>
+      <p>Four error correction levels are defined. Level L recovers up to 7 percent of damage, M 15 percent, Q 25 percent and H 30 percent. Higher levels add parity cells, which make the code denser for the same amount of content. If you plan to overlay a logo in the middle of the code, use Q or H so the scanner can rebuild the obscured region.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Type or paste your URL or text into the input box.</li>
+        <li>Pick an output size in pixels: 200, 300, 400 or 600.</li>
+        <li>Choose an error correction level. Use Medium unless you need a logo overlay.</li>
+        <li>Click Generate QR to render the code.</li>
+        <li>Scan with your phone to verify it opens the correct destination.</li>
+        <li>Click Download PNG to save the image for print or embed.</li>
+      </ol>
+
+      <h2>Common Use Cases</h2>
+      <ul>
+        <li><strong>URL sharing:</strong> Point a phone at a code and open a web page without typing.</li>
+        <li><strong>Wi-Fi sharing:</strong> Encode the WIFI:T:WPA;S:MyNetwork;P:password; string so guests join without asking.</li>
+        <li><strong>vCard contacts:</strong> Share a business card as a scannable code that saves name, phone and email.</li>
+        <li><strong>Payments:</strong> Alipay, UPI, Paytm and many bank apps use QR for merchant payments.</li>
+        <li><strong>Product info:</strong> Print on packaging to link to manuals, recipes or recycling guidance.</li>
+        <li><strong>Menus and ordering:</strong> Restaurants pin a code to each table that opens the live menu.</li>
+      </ul>
+
+      <h2>Common Mistakes</h2>
+      <ul>
+        <li>Low contrast colours. Dark modules must be clearly darker than light modules.</li>
+        <li>Printing the code too small for the scanning distance. A 1 metre scan needs about a 10 cm code.</li>
+        <li>Forgetting the quiet zone. Leave at least 4 modules of white space around the outside.</li>
+        <li>Relying on URL shorteners that might expire, breaking the code permanently.</li>
+        <li>Placing the code on a curved or reflective surface that distorts the pattern.</li>
+      </ul>
+
+      <h2>Static vs Dynamic QR Codes</h2>
+      <p>A static QR code encodes the destination directly. Once printed it cannot be changed, but it also cannot be revoked if the owner forgets to renew a subscription. A dynamic QR code encodes a short redirect URL on a third party service, which forwards to the real destination. Dynamic codes let the owner update the target later and often provide scan analytics, but they rely on the redirect service staying online and often require a paid plan.</p>
+      <p>For permanent prints such as a plaque or a monument marker, prefer static. For a marketing campaign where the destination may change, dynamic makes sense, provided the service is from a reputable provider with a clear long term plan.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        QR codes can be hijacked by placing a sticker over a printed code. Always preview the URL in your scanner before tapping it, especially on public kiosks, parking meters and restaurant menus. If the preview does not match the posted brand, do not open it.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>This tool generates the QR code in your browser using a small open source JavaScript library. The content you enter is never uploaded, logged or tracked.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is the maximum amount of data a QR code can hold?</h3>
+      <p>A QR code can hold up to 7089 numeric digits, 4296 alphanumeric characters, 2953 bytes or 1817 Kanji characters at the highest version 40 with low error correction. Practical limits are much smaller for reliable scanning.</p>
+      <h3>What do the error correction levels mean?</h3>
+      <p>L recovers 7 percent of damaged data, M recovers 15 percent, Q recovers 25 percent and H recovers 30 percent. Higher levels mean a denser code but better recovery from scratches or a logo overlay.</p>
+      <h3>Can a QR code be hacked?</h3>
+      <p>QR codes themselves are static data. The risk is the destination they point to. Attackers can replace a printed QR with a sticker pointing to a phishing site. Always verify the preview URL in your scanner before tapping.</p>
+      <h3>What is the difference between static and dynamic QR codes?</h3>
+      <p>Static QR codes encode the final destination directly. Dynamic QR codes encode a short redirect URL on a third party service, which lets the owner change the destination later or track scans but requires that service to remain online.</p>
+      <h3>What size should I print a QR code?</h3>
+      <p>The standard rule is the code should be at least 1 tenth the scanning distance. For a distance of 1 metre, print at 10 centimetres. For posters seen from across a room, go bigger.</p>
+      <h3>Do QR codes expire?</h3>
+      <p>Static QR codes do not expire. Dynamic QR codes rely on a redirect service and will break if that service shuts down or the subscription lapses. Prefer static for permanent prints.</p>
+      <h3>Is the generator private?</h3>
+      <p>Yes. The QR code is produced in your browser by a small open source library. Your content is not uploaded or logged.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="image-compressor">Image Compressor</a> - shrink output PNG</li>
+        <li><a href="image-resizer">Image Resizer</a> - resize QR for print</li>
+        <li><a href="youtube-thumbnail">YouTube Thumbnail</a> - grab video thumbnails for QR overlays</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const out = document.getElementById('qrOut');
+  let qrObj = null;
+
+  function generate() {
+    const text = document.getElementById('input').value.trim();
+    if (!text) {
+      out.innerHTML = '<p style="color:var(--text-muted);">Please enter text or URL first.</p>';
+      return;
+    }
+    const size = parseInt(document.getElementById('size').value, 10);
+    const eclMap = { L: QRCode.CorrectLevel.L, M: QRCode.CorrectLevel.M, Q: QRCode.CorrectLevel.Q, H: QRCode.CorrectLevel.H };
+    const ecl = eclMap[document.getElementById('ecl').value];
+    out.innerHTML = '';
+    qrObj = new QRCode(out, {
+      text: text,
+      width: size,
+      height: size,
+      correctLevel: ecl
+    });
+  }
+
+  function download() {
+    const img = out.querySelector('img') || out.querySelector('canvas');
+    if (!img) return;
+    let dataUrl;
+    if (img.tagName === 'CANVAS') {
+      dataUrl = img.toDataURL('image/png');
+    } else {
+      dataUrl = img.src;
+    }
+    const a = document.createElement('a');
+    a.href = dataUrl;
+    a.download = 'qrcode.png';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  document.getElementById('genBtn').addEventListener('click', generate);
+  document.getElementById('downloadBtn').addEventListener('click', download);
+</script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>$(function(){$('select').select2({minimumResultsForSearch:6,width:'100%',dropdownAutoWidth:true});});</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

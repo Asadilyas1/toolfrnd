@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan EMI Calculator: Monthly Payment, Interest and Schedule</title>
+<meta name="description" content="Free loan EMI calculator. Enter loan amount, interest rate and tenure to see monthly EMI, total interest, total payment and a full amortization schedule.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/loan-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loan EMI Calculator: Monthly Payment, Interest and Schedule">
+<meta property="og:description" content="Free loan EMI calculator. Enter loan amount, interest rate and tenure to see monthly EMI, total interest, total payment and a full amortization schedule.">
+<meta property="og:url" content="https://toolfrnd.com/tools/loan-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Loan EMI Calculator","url":"https://toolfrnd.com/tools/loan-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Loan EMI Calculator","item":"https://toolfrnd.com/tools/loan-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the Loan EMI Calculator","description":"Step by step guide to calculate monthly loan payments, total interest and full repayment schedule.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Enter loan amount","text":"Type the principal amount you plan to borrow (home loan, car loan, personal loan or any other)."},{"@type":"HowToStep","position":2,"name":"Set annual interest rate","text":"Enter the annual reducing balance interest rate quoted by your lender (typically 7-15 percent depending on loan type)."},{"@type":"HowToStep","position":3,"name":"Choose loan tenure","text":"Select the loan duration in years (home loans 5-30 years, car loans 3-7 years, personal loans 1-5 years)."},{"@type":"HowToStep","position":4,"name":"Click Calculate","text":"The tool instantly shows monthly EMI, total interest paid and total amount (principal plus interest)."},{"@type":"HowToStep","position":5,"name":"View amortization schedule","text":"Review the month-by-month breakdown showing how much of each EMI goes toward principal vs interest."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What interest rate should I enter?","acceptedAnswer":{"@type":"Answer","text":"Enter the quoted annual (nominal) interest rate from your lender, often called APR or reducing balance rate. If your lender quotes a flat rate, convert it first because flat rates produce a higher effective cost than reducing balance."}},{"@type":"Question","name":"What is the difference between EMI and simple interest?","acceptedAnswer":{"@type":"Answer","text":"Simple interest is calculated only on the original principal. EMI uses reducing balance: interest is charged on the outstanding balance each month, which shrinks as you pay. EMI is the industry standard for retail loans."}},{"@type":"Question","name":"Does prepayment really help?","acceptedAnswer":{"@type":"Answer","text":"Yes, significantly. A prepayment reduces the principal immediately, which cuts the interest charged on every remaining month. Even a single extra EMI per year can shave multiple years off a long tenure home loan."}},{"@type":"Question","name":"Why are home loan rates lower than car or personal loan rates?","acceptedAnswer":{"@type":"Answer","text":"Home loans are secured against the property itself, which lowers lender risk. Car loans are secured by a depreciating asset, so they cost more. Personal loans are unsecured and carry the highest rates."}},{"@type":"Question","name":"How does tenure affect total interest?","acceptedAnswer":{"@type":"Answer","text":"A longer tenure lowers the EMI but raises total interest because interest accrues over more months. Shorter tenure is cheaper overall if you can afford the higher monthly outflow."}},{"@type":"Question","name":"Is EMI calculated on pre-tax or post-tax income?","acceptedAnswer":{"@type":"Answer","text":"EMI is a loan repayment, not an income tax calculation. Lenders typically assess affordability by comparing your EMI obligations to post-tax monthly income, often capping the ratio around 40 to 50 percent."}},{"@type":"Question","name":"Is my loan data saved?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations happen in your browser. Loan amount, rate, and tenure are never sent anywhere."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<style>
+  table.schedule { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+  table.schedule th, table.schedule td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.schedule th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; position: sticky; top: 0; z-index: 1; }
+  table.schedule th:first-child, table.schedule td:first-child { text-align: left; width: 70px; }
+  table.schedule tbody tr:hover { background: var(--primary-light); }
+  .schedule-wrap { max-height: 400px; overflow-y: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+</style>
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Loan EMI Calculator</div>
+    <div class="tool-header">
+      <h1>Loan EMI Calculator</h1>
+      <p>Estimate your monthly payment (EMI), total interest and full repayment schedule for any fixed rate loan. Works for home loans, car loans and personal loans.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 4 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Finance</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label for="amount">Loan Amount</label>
+          <input type="number" id="amount" placeholder="e.g. 500000" min="1" max="100000000" step="1" inputmode="decimal">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="rate">Annual Interest Rate (%)</label>
+            <input type="number" id="rate" placeholder="e.g. 8.5" min="0" max="100" step="0.01" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label for="term">Tenure (Years)</label>
+            <input type="number" id="term" placeholder="e.g. 15" min="0.5" max="50" step="0.5" inputmode="decimal">
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="calcBtn">Calculate</button>
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+          <button class="btn btn-secondary print-hide" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div id="result" class="result print-area hidden">
+          <h3>Monthly EMI</h3>
+          <div class="value" id="emi">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Total Interest</div><div class="num" id="totalInterest">-</div></div>
+            <div class="cell"><div class="label">Total Payment</div><div class="num" id="totalPay">-</div></div>
+            <div class="cell"><div class="label">Principal</div><div class="num" id="principalOut">-</div></div>
+          </div>
+          <div style="margin-top:24px; display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:center;">
+            <svg id="loanPie" width="180" height="180" viewBox="0 0 180 180" aria-label="Principal vs interest pie chart">
+              <circle cx="90" cy="90" r="80" fill="#f1f5f9"></circle>
+              <path id="pieInterest" d="" fill="#f59e0b"></path>
+              <path id="piePrincipal" d="" fill="#6366f1"></path>
+              <circle cx="90" cy="90" r="42" fill="#fff"></circle>
+              <text x="90" y="86" text-anchor="middle" font-size="11" fill="#64748b">Principal</text>
+              <text x="90" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" id="pieCenterPct">-</text>
+            </svg>
+            <div style="display:flex; flex-direction:column; gap:10px; min-width:160px;">
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="display:inline-block; width:14px; height:14px; background:#6366f1; border-radius:3px;"></span>
+                <span style="font-size:13px;">Principal: <strong id="piePrincipalPct">-</strong></span>
+              </div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="display:inline-block; width:14px; height:14px; background:#f59e0b; border-radius:3px;"></span>
+                <span style="font-size:13px;">Interest: <strong id="pieInterestPct">-</strong></span>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:20px;">
+            <h3 style="font-size:14px; font-weight:700; color:var(--primary-dark); text-transform:uppercase; letter-spacing:0.5px;">Amortization Schedule</h3>
+            <div class="schedule-wrap">
+              <table class="schedule">
+                <thead><tr><th>Month</th><th>EMI</th><th>Principal</th><th>Interest</th><th>Balance</th></tr></thead>
+                <tbody id="scheduleBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+        <div id="error" class="notice hidden"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <div class="author-byline">
+            <div class="avatar">AI</div>
+            <div class="meta">
+              <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
+              <span class="role">Founder, Toolfrnd</span>
+            </div>
+          </div>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Uses the standard EMI formula P x r x (1+r)^n / ((1+r)^n - 1). Cross-checked against bank-published calculators.</p>
+        </div>
+        <div class="side-card">
+          <h3>How EMI Works</h3>
+          <p>EMI is a fixed monthly payment that covers both interest and principal. In the early months more of your payment goes to interest. Later months pay down the principal faster.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>I use this when comparing lender quotes side by side. EMI is easy to compute; the real value is the amortization table below the result, showing exactly how much of each monthly payment is principal versus interest. Numbers never leave your browser.</p>
+
+      <h2>What EMI Is</h2>
+      <p>EMI stands for Equated Monthly Installment. It is a fixed amount paid every month until the loan is fully repaid. Every EMI is split between interest, charged on the outstanding balance, and principal, which reduces the balance. Because the balance shrinks each month, the interest portion shrinks and the principal portion grows, even though the headline EMI stays the same. This mechanism is called amortization and is the standard structure for home loans, car loans, personal loans, and most other retail credit worldwide.</p>
+      <p>The concept dates back to medieval banking and matured during the 19th-century growth of building societies in Britain and savings and loan associations in the United States, where fixed monthly repayment of a mortgage became the dominant structure. Today the reducing balance EMI is codified by central banks and regulators as the fair benchmark against which to measure loan cost, because it reflects the time-value of money and penalises interest-only or flat-rate structures that overstate the real cost of borrowing.</p>
+
+      <h2>The EMI Formula</h2>
+      <p>The EMI formula is <code>EMI = P x r x (1 + r)^n / ((1 + r)^n - 1)</code>, where <code>P</code> is the loan amount (principal), <code>r</code> is the monthly interest rate expressed as a decimal (annual rate divided by 12 and by 100), and <code>n</code> is the total number of monthly instalments. The derivation comes from the standard present value of an annuity: the loan is treated as the present value of a series of equal future payments discounted at the monthly rate.</p>
+      <p>Worked example: a home loan of Rs 10,00,000 (10 lakh) at 9% per annum for 10 years. Monthly rate <code>r = 9 / 12 / 100 = 0.0075</code>. Number of instalments <code>n = 120</code>. <code>(1.0075)^120</code> is approximately 2.4514. So <code>EMI = 1,000,000 x 0.0075 x 2.4514 / (2.4514 - 1) = 18,385.57 / 1.4514 = 12,668</code>. The borrower pays about Rs 12,668 every month for 120 months, total outflow Rs 15,20,109, of which Rs 5,20,109 is interest. The principal repaid in the first EMI is only about Rs 5,168 while interest alone is Rs 7,500. In the final EMI, principal is around Rs 12,574 and interest just Rs 94.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Enter the Loan Amount in your currency of choice.</li>
+        <li>Enter the Annual Interest Rate as a percentage, for example 8.5 for 8.5% per annum.</li>
+        <li>Enter the Tenure in years. Use decimals for part years, so 7.5 means 90 months.</li>
+        <li>Click Calculate.</li>
+        <li>Review the EMI, total interest, and total payment cards.</li>
+        <li>Scroll the amortization schedule to see every month's split between principal and interest, along with the remaining balance.</li>
+      </ol>
+
+      <h2>Common Use Cases</h2>
+      <ul>
+        <li><strong>Home loan planning:</strong> compare rates and tenures from multiple banks before choosing a lender.</li>
+        <li><strong>Car financing:</strong> decide between a shorter loan with higher EMI and a longer one with lower monthly outflow.</li>
+        <li><strong>Personal loans:</strong> work out whether consolidating credit card debt into an EMI-based loan lowers your overall cost.</li>
+        <li><strong>Education loans:</strong> model repayment that begins after a grace period.</li>
+        <li><strong>Prepayment analysis:</strong> see exactly how much interest you save by paying an extra lump sum in a given month.</li>
+        <li><strong>Affordability check:</strong> confirm the EMI leaves enough headroom in your monthly budget.</li>
+      </ul>
+
+      <h2>Common Mistakes to Avoid</h2>
+      <ul>
+        <li>Confusing flat rate with reducing balance rate. A 5% flat rate is roughly equivalent to a 9 to 10% reducing balance rate.</li>
+        <li>Forgetting processing fees, insurance premia, stamp duty, and GST, which raise the effective cost of the loan.</li>
+        <li>Choosing a long tenure solely because the EMI looks small. Total interest can double.</li>
+        <li>Not reading the prepayment clause. Some loans charge a penalty of 2 to 4 percent for early closure.</li>
+        <li>Mixing up annual and monthly rates. The formula requires the monthly rate.</li>
+      </ul>
+
+      <h2>Fixed, Floating, and Prepayment</h2>
+      <p>A fixed rate stays the same for the full tenure, giving certainty but usually at a slightly higher starting cost than floating rates. A floating rate is pegged to a benchmark such as the lender's prime rate or the central bank repo rate and resets periodically. In a rising rate environment, floating borrowers see their EMI or tenure rise; in a falling environment, they benefit automatically. Most regulated retail loans now allow borrowers to prepay part or all of a floating rate loan without penalty.</p>
+      <p>Prepayment is powerful because it shortens the compounding tail. On the Rs 10 lakh 9% 10-year loan above, a one-time prepayment of Rs 1,00,000 after 24 months, with the EMI held constant, closes the loan roughly 20 months sooner and saves about Rs 1,45,000 in interest. The arithmetic works because every rupee of principal repaid early avoids interest on itself for every remaining month of the tenure.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        This calculator is a planning tool. It does not include processing fees, taxes, insurance, GST on interest, or lender-specific charges. Always request a Schedule of Charges and the APR or annualised effective cost from your lender before signing.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>Your loan amount, rate, and tenure are processed entirely in your browser. Nothing is transmitted to a server and no cookies are set by this tool.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What interest rate should I enter?</h3>
+      <p>Enter the quoted annual (nominal) interest rate from your lender, often called APR or reducing balance rate. If your lender quotes a flat rate, convert it first because flat rates produce a higher effective cost than reducing balance.</p>
+      <h3>What is the difference between EMI and simple interest?</h3>
+      <p>Simple interest is calculated only on the original principal. EMI uses reducing balance: interest is charged on the outstanding balance each month, which shrinks as you pay. EMI is the industry standard for retail loans.</p>
+      <h3>Does prepayment really help?</h3>
+      <p>Yes, significantly. A prepayment reduces the principal immediately, which cuts the interest charged on every remaining month. Even a single extra EMI per year can shave multiple years off a long tenure home loan.</p>
+      <h3>Why are home loan rates lower than car or personal loan rates?</h3>
+      <p>Home loans are secured against the property itself, which lowers lender risk. Car loans are secured by a depreciating asset, so they cost more. Personal loans are unsecured and carry the highest rates.</p>
+      <h3>How does tenure affect total interest?</h3>
+      <p>A longer tenure lowers the EMI but raises total interest because interest accrues over more months. Shorter tenure is cheaper overall if you can afford the higher monthly outflow.</p>
+      <h3>Is EMI calculated on pre-tax or post-tax income?</h3>
+      <p>EMI is a loan repayment, not an income tax calculation. Lenders typically assess affordability by comparing your EMI obligations to post-tax monthly income, often capping the ratio around 40 to 50 percent.</p>
+      <h3>Is my loan data saved?</h3>
+      <p>No. All calculations happen in your browser. Loan amount, rate, and tenure are never sent anywhere.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="sip-calculator">SIP Calculator</a> - SIP planning</li>
+        <li><a href="compound-interest">Compound Interest</a> - growth projection</li>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - rate math</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function fmt(n) {
+    return n.toLocaleString(undefined, { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+  }
+
+  function calc() {
+    const err = document.getElementById('error');
+    const result = document.getElementById('result');
+    err.classList.add('hidden');
+    const P = parseFloat(document.getElementById('amount').value);
+    const annualRate = parseFloat(document.getElementById('rate').value);
+    const years = parseFloat(document.getElementById('term').value);
+    if (!P || P <= 0 || isNaN(annualRate) || annualRate < 0 || !years || years <= 0) {
+      err.textContent = 'Please enter a valid amount, rate and tenure.';
+      err.classList.remove('hidden');
+      result.classList.add('hidden');
+      return;
+    }
+    const n = Math.round(years * 12);
+    const r = (annualRate / 12) / 100;
+    let emi;
+    if (r === 0) {
+      emi = P / n;
+    } else {
+      emi = P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+    }
+    const totalPay = emi * n;
+    const totalInterest = totalPay - P;
+
+    document.getElementById('emi').textContent = fmt(emi);
+    document.getElementById('totalInterest').textContent = fmt(totalInterest);
+    document.getElementById('totalPay').textContent = fmt(totalPay);
+    document.getElementById('principalOut').textContent = fmt(P);
+
+    const principalPct = (P / totalPay) * 100;
+    const interestPct = 100 - principalPct;
+    document.getElementById('piePrincipalPct').textContent = principalPct.toFixed(1) + '%';
+    document.getElementById('pieInterestPct').textContent = interestPct.toFixed(1) + '%';
+    document.getElementById('pieCenterPct').textContent = principalPct.toFixed(0) + '%';
+    const cx = 90, cy = 90, rr = 80;
+    const angle = (principalPct / 100) * 2 * Math.PI;
+    const startX = cx, startY = cy - rr;
+    const endX = cx + rr * Math.sin(angle);
+    const endY = cy - rr * Math.cos(angle);
+    const largeArc = principalPct > 50 ? 1 : 0;
+    const principalPath = principalPct === 0 ? '' : (principalPct >= 100 ? 'M ' + cx + ' ' + (cy - rr) + ' A ' + rr + ' ' + rr + ' 0 1 1 ' + (cx - 0.01) + ' ' + (cy - rr) + ' Z' : 'M ' + cx + ' ' + cy + ' L ' + startX + ' ' + startY + ' A ' + rr + ' ' + rr + ' 0 ' + largeArc + ' 1 ' + endX + ' ' + endY + ' Z');
+    const interestPath = interestPct === 0 ? '' : (interestPct >= 100 ? 'M ' + cx + ' ' + (cy - rr) + ' A ' + rr + ' ' + rr + ' 0 1 1 ' + (cx - 0.01) + ' ' + (cy - rr) + ' Z' : 'M ' + cx + ' ' + cy + ' L ' + endX + ' ' + endY + ' A ' + rr + ' ' + rr + ' 0 ' + (1 - largeArc) + ' 1 ' + startX + ' ' + startY + ' Z');
+    document.getElementById('piePrincipal').setAttribute('d', principalPath);
+    document.getElementById('pieInterest').setAttribute('d', interestPath);
+
+    const body = document.getElementById('scheduleBody');
+    body.innerHTML = '';
+    let balance = P;
+    for (let i = 1; i <= n; i++) {
+      const interest = balance * r;
+      const principal = emi - interest;
+      balance -= principal;
+      if (balance < 0.01) balance = 0;
+      const row = '<tr><td>' + i + '</td><td>' + fmt(emi) + '</td><td>' + fmt(principal) + '</td><td>' + fmt(interest) + '</td><td>' + fmt(balance) + '</td></tr>';
+      body.insertAdjacentHTML('beforeend', row);
+    }
+
+    const items = [
+      'Loan amount: ' + fmt(P),
+      'Annual interest rate: ' + annualRate + '%',
+      'Tenure: ' + years + ' years (' + n + ' months)'
+    ];
+    document.getElementById('printInputsList').innerHTML = items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    const now = new Date();
+    document.getElementById('printCalcDate').textContent = 'Calculated: ' + now.toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+
+    result.classList.remove('hidden');
+  }
+
+  document.getElementById('calcBtn').addEventListener('click', calc);
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    ['amount','rate','term'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('result').classList.add('hidden');
+    document.getElementById('error').classList.add('hidden');
+  });
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

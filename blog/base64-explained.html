@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base64 Explained: Why Developers Use It Everywhere (2026)</title>
+<meta name="description" content="Where Base64 came from, how the 33 percent overhead works, URL-safe vs standard, and why you should never use it as encryption.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/blog/base64-explained">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Base64 Explained: Why Developers Use It Everywhere">
+<meta property="og:description" content="History, mechanics, variants and common mistakes.">
+<meta property="og:url" content="https://toolfrnd.com/blog/base64-explained">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Base64 Explained: Why Developers Use It Everywhere","description":"History, mechanics, variants and common mistakes.","image":"https://toolfrnd.com/assets/images/og-image.png","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","logo":{"@type":"ImageObject","url":"https://toolfrnd.com/assets/images/logo.svg"}},"datePublished":"2026-11-11T09:00:00+05:00","dateModified":"2026-11-16T12:00:00+05:00","mainEntityOfPage":"https://toolfrnd.com/blog/base64-explained"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1","article h2","article h3","article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://toolfrnd.com/blog/"},{"@type":"ListItem","position":3,"name":"Base64 Explained","item":"https://toolfrnd.com/blog/base64-explained"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is Base64 encoding?","acceptedAnswer":{"@type":"Answer","text":"Base64 is an encoding scheme defined in RFC 4648 that converts binary data into 64 printable ASCII characters. It allows binary content such as images or files to be safely carried through text-only channels like email, JSON APIs, and HTTP headers."}},{"@type":"Question","name":"Is Base64 a form of encryption?","acceptedAnswer":{"@type":"Answer","text":"No. Base64 is encoding, not encryption. Anyone can decode a Base64 string in milliseconds. Never use Base64 to hide passwords or API keys. Use real cryptography like AES or RSA for secrecy."}},{"@type":"Question","name":"Why is Base64 output 33 percent larger than the input?","acceptedAnswer":{"@type":"Answer","text":"Base64 takes 3 bytes of input and produces 4 ASCII characters of output. That expansion ratio of 4 to 3 is exactly 33 percent overhead."}},{"@type":"Question","name":"What is the difference between standard and URL-safe Base64?","acceptedAnswer":{"@type":"Answer","text":"Standard Base64 uses + and / which are reserved characters in URLs. URL-safe Base64 (RFC 4648 Section 5) replaces them with - and _ so the string can be embedded in URLs without escaping. JWT tokens always use URL-safe Base64."}},{"@type":"Question","name":"Why do some Base64 strings end with equals signs?","acceptedAnswer":{"@type":"Answer","text":"The equals signs are padding. Base64 processes input in groups of 3 bytes. If the final group has only 1 or 2 bytes, padding is added so the output length stays a multiple of 4."}},{"@type":"Question","name":"Can Base64 corrupt my data?","acceptedAnswer":{"@type":"Answer","text":"No. Base64 is a reversible one-to-one mapping. Encoding and then decoding produces the original bytes exactly. The only way to corrupt Base64 is to lose characters, change characters, or mix standard and URL-safe alphabets."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <a href="../tools/base64-encoder">Base64 Tool</a>
+      <a href="./">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="./">Blog</a> &rsaquo; Base64 Explained</div>
+
+    <div class="tool-header">
+      <h1>Base64 Explained: Why Developers Use It Everywhere</h1>
+      <p>Where Base64 came from, how it stretches 3 bytes into 4 characters, the URL-safe variant and why it is not encryption.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Published:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 5 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Standard: RFC 4648</span>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <article class="article">
+      <p>The first time I used Base64 I thought it was encryption. I was 19, building a side project, and I "secured" user avatars by Base64 encoding the raw image bytes before storing them in a text column. A friend took one look at the database and decoded it in his browser console. Base64 is not encryption. It is the plumbing that lets binary data travel through text only channels. This post is the explainer I wish my 19 year old self had read.</p>
+
+      <h2>Where Base64 Came From</h2>
+      <p>In the 1980s email was text only. SMTP mail servers routed messages as 7 bit ASCII and happily corrupted or stripped anything else. That was a problem for anyone who wanted to attach a photo or a spreadsheet to an email. The solution, specified in RFC 989 in 1987 and refined into Privacy-Enhanced Mail and later MIME, was to encode binary content as a safe subset of printable ASCII characters. The scheme picked 64 characters (A to Z, a to z, 0 to 9, plus / and +), hence Base64.</p>
+      <p>The algorithm has not changed meaningfully in forty years. It is still specified by RFC 4648 and used in email, JSON APIs, HTTP headers, URLs, JWT tokens, data URIs, Kubernetes Secrets, SSH keys and PEM certificates. Anywhere a text-only channel needs to carry binary, Base64 is the default.</p>
+
+      <h2>How It Works</h2>
+      <p>Base64 takes input three bytes at a time. Three bytes is 24 bits. Those 24 bits are split into four groups of six. Each six-bit value is a number between 0 and 63, which maps to one of 64 characters. The output is therefore always 4 characters for every 3 bytes of input, which is where the 33 percent overhead comes from.</p>
+      <p>When the input length is not divisible by three, the last group is padded with <code>=</code> characters so the output length stays a multiple of four. One leftover byte produces <code>XX==</code>, two leftover bytes produce <code>XXX=</code> and exactly divisible inputs produce no padding. The padding is purely for length alignment and is stripped in some URL-safe contexts.</p>
+
+      <h2>Worked Example</h2>
+      <p>Take the three characters <strong>Man</strong>, which is three bytes: 77, 97, 110. In binary: 01001101 01100001 01101110. Regrouped into four 6-bit chunks: 010011 010110 000101 101110, which are 19, 22, 5 and 46. Those map to <strong>T</strong>, <strong>W</strong>, <strong>F</strong> and <strong>u</strong>. So <code>Man</code> encodes to <code>TWFu</code>.</p>
+      <p>Now encode <strong>Hello</strong>: five bytes. The first three (<code>Hel</code>) become <code>SGVs</code>. The remaining two bytes (<code>lo</code>) have only 16 bits so the final 6-bit chunk is zero padded and the output ends with a single <code>=</code>. Full result: <code>SGVsbG8=</code>.</p>
+
+      <h2>URL-safe Base64</h2>
+      <p>The classic alphabet uses <code>+</code> and <code>/</code>. Both are reserved characters in URLs. A Base64 string pasted straight into a query string breaks because <code>+</code> becomes a space and <code>/</code> is a path separator. RFC 4648 Section 5 defines a URL-safe variant that swaps these two for <code>-</code> and <code>_</code>. Padding is also commonly stripped since the resulting length is always a multiple of four plus zero, one or two.</p>
+      <p>JWTs always use the URL-safe variant without padding. If you paste a JWT segment into a standard decoder it fails. If you paste a standard Base64 string into a JWT library it fails. Always know which variant your target expects.</p>
+
+      <h2>What Base64 Is Not</h2>
+      <p>Base64 is not encryption. The encoding is reversible by anyone. Running <code>atob</code> in a browser console undoes it in milliseconds. Yet year after year security audits find apps that Base64 encode an API key and ship it in client JavaScript, as if that hid anything. It does not. If you need secrecy, use real cryptography on top: encrypt with AES or RSA, then Base64 encode the ciphertext for transport.</p>
+
+      <div class="callout warn">
+        <strong>Base64 hides nothing</strong>
+        Treat Base64 strings as readable text. Do not use the encoding to protect secrets.
+      </div>
+
+      <p>Every six months I still see a Stack Overflow question asking "how do I encrypt a password in JavaScript", with the top-voted answer being Base64. It is wrong every single time. If you only remember one thing from this article: Base64 is a transport encoding, not a security layer.</p>
+
+      <h2>When to Reach for Base64</h2>
+      <ul>
+        <li><strong>Data URIs:</strong> inline a small image or font directly in HTML, CSS or a JSON API response to avoid an extra network hop.</li>
+        <li><strong>HTTP Basic Auth:</strong> the <code>Authorization</code> header encodes <code>username:password</code> as Base64.</li>
+        <li><strong>Email attachments:</strong> every MIME attachment is Base64 by default.</li>
+        <li><strong>JWT:</strong> the header and payload of every JSON Web Token are URL-safe Base64.</li>
+        <li><strong>SSH and TLS keys:</strong> PEM wrapping is just Base64 between BEGIN and END lines.</li>
+      </ul>
+
+      <h2>When Not To</h2>
+      <p>The 33 percent size penalty adds up. A large image embedded as a data URI inflates HTML and hurts caching. A large payload Base64 encoded in a JSON field means a full parse before you can even see the binary. Prefer separate binary channels like multipart/form-data, binary WebSocket frames or signed upload URLs when the payload is more than a few kilobytes.</p>
+
+      <h2>Try It</h2>
+      <p>Encode and decode anything in the <a href="../tools/base64-encoder">Toolfrnd Base64 Encoder</a>, which supports URL-safe mode, padding stripping and line wrapping. If you are debugging JWTs, use the <a href="../tools/jwt-decoder">JWT Decoder</a> which handles the Base64URL work for you.</p>
+
+      <h2>Takeaway</h2>
+      <p>Base64 is a four decade old trick that turned binary into safe text. It is almost always the right answer when a system can only carry text. Just remember two things: it is not encryption, and the URL-safe variant is different from the standard one.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is Base64 encoding?</h3>
+      <p>Base64 is an encoding scheme defined in RFC 4648 that converts binary data into 64 printable ASCII characters (A to Z, a to z, 0 to 9, plus + and /). It allows binary content such as images, files, or special characters to be safely carried through text-only channels like email, JSON APIs, and HTTP headers.</p>
+      <h3>Is Base64 a form of encryption?</h3>
+      <p>No. Base64 is encoding, not encryption. Anyone can decode a Base64 string in milliseconds using any standard decoder or the browser's built-in atob function. Never use Base64 to hide passwords, API keys, or other sensitive data. Use proper cryptography like AES or RSA for secrecy.</p>
+      <h3>Why is Base64 output 33 percent larger than the input?</h3>
+      <p>Base64 takes 3 bytes (24 bits) of input and produces 4 ASCII characters of output. That expansion ratio of 4 to 3 is exactly 33 percent overhead. For small payloads this is fine. For large binary blobs, a direct binary channel like multipart upload is more efficient.</p>
+      <h3>What is the difference between standard and URL-safe Base64?</h3>
+      <p>Standard Base64 uses + and / which are reserved characters in URLs and query strings. URL-safe Base64 (RFC 4648 Section 5) replaces + with - and / with _ so the string can be embedded in URLs without escaping. JWT tokens always use URL-safe Base64 without padding.</p>
+      <h3>Why do some Base64 strings end with equals signs?</h3>
+      <p>The equals signs are padding characters. Base64 processes input in groups of 3 bytes. If the final group has only 1 or 2 bytes, padding is added so the output length stays a multiple of 4. One leftover byte produces XX==, two leftover bytes produce XXX=, and exactly divisible inputs produce no padding.</p>
+      <h3>Can Base64 corrupt my data?</h3>
+      <p>No. Base64 is a reversible one-to-one mapping. Encoding and then decoding produces the original bytes exactly. The only ways to corrupt Base64 are to lose characters, change characters, or mix standard and URL-safe alphabets.</p>
+
+      <h2>Related Tools</h2>
+      <ul>
+        <li><a href="../tools/base64-encoder">Base64 Encoder and Decoder</a>: encode text or decode Base64 strings instantly in your browser with URL-safe mode support.</li>
+        <li><a href="../tools/jwt-decoder">JWT Decoder</a>: paste any JSON Web Token to see its Base64URL-decoded header, payload, and signature.</li>
+        <li><a href="../tools/hash-generator">Hash Generator</a>: compute MD5, SHA-1, SHA-256, and SHA-512 hashes client-side when Base64 encoding alone is not enough.</li>
+        <li><a href="../tools/json-formatter">JSON Formatter</a>: validate and pretty-print JSON payloads after decoding a Base64 string.</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="../tools/age-calculator">Age Calculator</a></li>
+          <li><a href="../tools/bmi-calculator">BMI Calculator</a></li>
+          <li><a href="../tools/calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="../tools/water-intake">Water Intake</a></li>
+          <li><a href="../tools/loan-calculator">Loan EMI</a></li>
+          <li><a href="../tools/sip-calculator">SIP Calculator</a></li>
+          <li><a href="../tools/compound-interest">Compound Interest</a></li>
+          <li><a href="../tools/percentage-calculator">Percentage</a></li>
+          <li><a href="../tools/discount-calculator">Discount</a></li>
+          <li><a href="../tools/date-difference">Date Difference</a></li>
+          <li><a href="../tools/tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="../tools/base64-encoder">Base64 Encoder</a></li>
+          <li><a href="../tools/jwt-decoder">JWT Decoder</a></li>
+          <li><a href="../tools/uuid-generator">UUID Generator</a></li>
+          <li><a href="../tools/hash-generator">Hash Generator</a></li>
+          <li><a href="../tools/timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="../tools/regex-tester">Regex Tester</a></li>
+          <li><a href="../tools/json-formatter">JSON Formatter</a></li>
+          <li><a href="../tools/css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="../tools/cm-to-inches">cm to inches</a></li>
+          <li><a href="../tools/kg-to-lbs">kg to lbs</a></li>
+          <li><a href="../tools/celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="../tools/feet-to-meters">Feet to Meters</a></li>
+          <li><a href="../tools/jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="../tools/pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="../tools/image-compressor">Image Compressor</a></li>
+          <li><a href="../tools/image-resizer">Image Resizer</a></li>
+          <li><a href="../tools/word-counter">Word Counter</a></li>
+          <li><a href="../tools/case-converter">Case Converter</a></li>
+          <li><a href="../tools/lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="../tools/fancy-text-generator">Fancy Text</a></li>
+          <li><a href="../tools/password-generator">Password Generator</a></li>
+          <li><a href="../tools/qr-generator">QR Code</a></li>
+          <li><a href="../tools/unit-converter">Unit Converter</a></li>
+          <li><a href="../tools/youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="./">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

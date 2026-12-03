@@ -1,0 +1,61 @@
+# Claude Code local settings (private)
+.claude/
+
+# Internal strategy and planning documents (not for public repo)
+PLAN.md
+PLAN-*.md
+TRAFFIC-STRATEGY.md
+USER-ACTION-PLAN.md
+NOTES.md
+TODO.md
+
+# Search engine verification files (keep private)
+61c982e698d9495c8a20a513fbf3061d.txt
+google*.html
+BingSiteAuth.xml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Build outputs (if ever added)
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.cache/
+
+# Backup files
+*.bak
+*.tmp
+*.old
+
+# OS folder metadata
+$RECYCLE.BIN/
+System Volume Information/

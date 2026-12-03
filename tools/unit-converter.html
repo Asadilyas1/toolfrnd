@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter: Length, Weight, Temperature and More</title>
+<meta name="description" content="Free unit converter for length, weight, temperature, volume, area, speed and time. Instant results, no sign up required.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/unit-converter">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Unit Converter: Length, Weight, Temperature and More">
+<meta property="og:description" content="Free unit converter for length, weight, temperature, volume, area, speed and time. Instant results, no sign up required.">
+<meta property="og:url" content="https://toolfrnd.com/tools/unit-converter">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Unit Converter","url":"https://toolfrnd.com/tools/unit-converter","applicationCategory":"UtilityApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Unit Converter","item":"https://toolfrnd.com/tools/unit-converter"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Convert Units","description":"Step by step guide to convert length, weight, temperature, volume, area, speed and time units online.","totalTime":"PT10S","step":[{"@type":"HowToStep","position":1,"name":"Pick category","text":"Choose the type of conversion: Length, Weight, Temperature, Volume, Area, Speed or Time."},{"@type":"HowToStep","position":2,"name":"Select source unit","text":"Pick the unit you are converting FROM (e.g., meters, kilograms, Celsius)."},{"@type":"HowToStep","position":3,"name":"Select target unit","text":"Pick the unit you are converting TO (e.g., feet, pounds, Fahrenheit)."},{"@type":"HowToStep","position":4,"name":"Enter value","text":"Type the number you want to convert. Result appears instantly in the output field."},{"@type":"HowToStep","position":5,"name":"Copy result","text":"Click Copy to grab the converted value for use anywhere."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which units are part of the SI base?","acceptedAnswer":{"@type":"Answer","text":"The seven SI base units are the metre for length, the kilogram for mass, the second for time, the ampere for electric current, the kelvin for temperature, the mole for amount of substance and the candela for luminous intensity. All other units derive from these."}},{"@type":"Question","name":"What are some common metric to imperial conversions?","acceptedAnswer":{"@type":"Answer","text":"1 metre equals 3.2808 feet, 1 kilometre equals 0.6214 miles, 1 kilogram equals 2.2046 pounds, and 1 litre equals 0.2642 US gallons. These are definitional values from the 1959 international yard and pound agreement."}},{"@type":"Question","name":"Is temperature conversion linear?","acceptedAnswer":{"@type":"Answer","text":"Yes, but with offsets. Celsius to Fahrenheit is F equals C times 1.8 plus 32. Celsius to Kelvin is K equals C plus 273.15. Rankine equals Fahrenheit plus 459.67. All four scales are linear transformations of each other."}},{"@type":"Question","name":"Is a US gallon the same as a UK gallon?","acceptedAnswer":{"@type":"Answer","text":"No. A US liquid gallon is 3.78541 litres while a UK or imperial gallon is 4.54609 litres, about 20 percent larger. The two have been different since 1824 when Britain redefined its gallon."}},{"@type":"Question","name":"What is the difference between mass and weight?","acceptedAnswer":{"@type":"Answer","text":"Mass is the amount of matter in an object, measured in kilograms. Weight is the force gravity exerts on that mass, measured in newtons. In everyday speech people use weight when they mean mass, which works fine on Earth but confuses physics problems."}},{"@type":"Question","name":"Are historical units like furlong and stone still supported?","acceptedAnswer":{"@type":"Answer","text":"This tool focuses on the units you meet in daily life and engineering. Historical units like furlong, league, chain, stone and hundredweight exist in dedicated conversion references but are not included here."}},{"@type":"Question","name":"Is my input stored?","acceptedAnswer":{"@type":"Answer","text":"No. All conversions run in your browser with JavaScript. Values are not uploaded, saved or shared."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Unit Converter</div>
+    <div class="tool-header">
+      <h1>Unit Converter</h1>
+      <p>Convert length, weight, temperature, volume, area, speed and time instantly. Pick a category, enter a value, choose the units.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 5 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Converters</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label for="cat">Category</label>
+          <select id="cat">
+            <option value="length">Length</option>
+            <option value="weight">Weight</option>
+            <option value="temperature">Temperature</option>
+            <option value="volume">Volume</option>
+            <option value="area">Area</option>
+            <option value="speed">Speed</option>
+            <option value="time">Time</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="fromVal">From</label>
+            <input type="number" id="fromVal" step="any" placeholder="0">
+          </div>
+          <div class="field">
+            <label for="fromUnit">Unit</label>
+            <select id="fromUnit"></select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="toVal">To</label>
+            <input type="number" id="toVal" step="any" placeholder="0" readonly>
+          </div>
+          <div class="field">
+            <label for="toUnit">Unit</label>
+            <select id="toUnit"></select>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-secondary" id="swapBtn">Swap</button>
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h3>Categories Covered</h3>
+          <ul>
+            <li>Length: mm, cm, m, km, in, ft, yd, mi</li>
+            <li>Weight: mg, g, kg, t, oz, lb</li>
+            <li>Temperature: C, F, K</li>
+            <li>Volume: ml, l, gal, cup</li>
+            <li>Area: sqm, hectare, acre, sqft</li>
+            <li>Speed: m/s, km/h, mph, knot</li>
+            <li>Time: sec, min, hour, day, week</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Conversion factors sourced from NIST SP 811 and the SI base unit definitions.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p><strong>Standards used:</strong> conversion factors come from NIST SP 811 and the SI base unit definitions. Length, weight, temperature, volume, area, speed and time are all covered. The ones I keep looking up (cm to inches, kg to lb, celsius to fahrenheit) are one tap away.</p>
+
+      <h2>What a Unit Converter Is</h2>
+      <p>A unit converter translates a quantity from one unit of measurement into another. The International System of Units (SI) is the modern form of the metric system and is the global standard for science, engineering and commerce. It defines seven base units from which all others derive: the metre, the kilogram, the second, the ampere, the kelvin, the mole and the candela. Since the 2019 redefinition of the SI, every base unit is fixed by universal physical constants such as the speed of light and the Planck constant rather than by physical artefacts.</p>
+      <p>Despite SI being nearly universal in scientific publication, imperial and US customary units remain in daily use in the United States and in specialised fields such as aviation (feet for altitude, nautical miles for distance) and food recipes. A good unit converter smooths this friction by letting users work in whichever system they prefer without manual arithmetic.</p>
+
+      <h2>How It Works</h2>
+      <p>For dimensional quantities like length and weight, every unit in a category has a defined ratio to a chosen base unit. To convert between two units, multiply by the first ratio and divide by the second. For example, converting 5 feet to metres uses 5 times 0.3048, giving 1.524 metres. Then to express that in centimetres, divide by 0.01, giving 152.4 centimetres.</p>
+      <p>Temperature is a special case because the scales do not share a common zero. Celsius and Kelvin differ by a constant offset of 273.15. Fahrenheit and Celsius are linearly related by F equals C times 1.8 plus 32. Rankine, used in some engineering fields, equals Fahrenheit plus 459.67. All four form a family of linear transformations, so you can always convert through a common intermediate such as Celsius.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Pick a category from the dropdown: length, weight, temperature, volume, area, speed or time.</li>
+        <li>Enter the number you want to convert into the From field.</li>
+        <li>Choose the source unit.</li>
+        <li>Choose the target unit.</li>
+        <li>The result appears instantly in the To field.</li>
+        <li>Use Swap to flip the two units, or Reset to clear the inputs.</li>
+      </ol>
+
+      <h2>Common Use Cases</h2>
+      <ul>
+        <li><strong>Cooking:</strong> Convert between US cups, UK cups, millilitres and grams for recipes from different regions.</li>
+        <li><strong>Travel:</strong> Convert miles to kilometres for driving and knots to km/h for flight apps.</li>
+        <li><strong>Fitness:</strong> Switch between pounds and kilograms, inches and centimetres for gym logs and health forms.</li>
+        <li><strong>DIY and construction:</strong> Convert feet and inches to metres for lumber and tile calculations.</li>
+        <li><strong>Science homework:</strong> Convert pressure, speed or area between SI and imperial for physics problems.</li>
+        <li><strong>Shipping:</strong> Compute volumetric weight by converting cubic centimetres to kilograms using the carrier factor.</li>
+      </ul>
+
+      <h2>Common Mistakes</h2>
+      <ul>
+        <li>Mixing US and UK gallons. A US gallon is 3.78541 litres, a UK gallon is 4.54609 litres.</li>
+        <li>Confusing mass (kilogram) with weight (newton). Pounds-force and pounds-mass are also different.</li>
+        <li>Forgetting that temperatures have offsets, not just scale factors.</li>
+        <li>Using decimal commas in locales that expect decimal points, or vice versa.</li>
+        <li>Rounding too aggressively on precision conversions such as chemistry concentrations.</li>
+      </ul>
+
+      <h2>Weight vs Mass and Imperial Quirks</h2>
+      <p>In physics, weight is force and mass is matter. A kilogram is a unit of mass. A newton is the SI unit of force, and on Earth one kilogram of mass weighs about 9.81 newtons. In everyday speech people say they weigh 70 kilograms, which is loose but harmless. In engineering problems, mixing up the pound-mass (lbm) and the pound-force (lbf) is a classic source of unit errors, and the slug is an older unit of mass that still appears in American engineering textbooks.</p>
+      <p>Volume units are similarly tricky. The litre is the practical SI unit and equals one cubic decimetre. The US fluid gallon and the UK imperial gallon diverged in 1824 when Britain redefined its gallon based on 10 pounds of water. Recipes crossing regions silently fail when a cook assumes their local gallon is the same as the one in the book.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        Always double check the direction of a conversion before relying on the result for safety critical work, such as medication dosing or structural loads. Automated conversion saves time but a wrong unit multiplier can hide inside a spreadsheet for years.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>All calculations run in your browser. The numbers you enter are never uploaded, logged or stored.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Which units are part of the SI base?</h3>
+      <p>The seven SI base units are the metre for length, the kilogram for mass, the second for time, the ampere for electric current, the kelvin for temperature, the mole for amount of substance and the candela for luminous intensity. All other units derive from these.</p>
+      <h3>What are some common metric to imperial conversions?</h3>
+      <p>1 metre equals 3.2808 feet, 1 kilometre equals 0.6214 miles, 1 kilogram equals 2.2046 pounds, and 1 litre equals 0.2642 US gallons. These are definitional values from the 1959 international yard and pound agreement.</p>
+      <h3>Is temperature conversion linear?</h3>
+      <p>Yes, but with offsets. Celsius to Fahrenheit is F equals C times 1.8 plus 32. Celsius to Kelvin is K equals C plus 273.15. Rankine equals Fahrenheit plus 459.67. All four scales are linear transformations of each other.</p>
+      <h3>Is a US gallon the same as a UK gallon?</h3>
+      <p>No. A US liquid gallon is 3.78541 litres while a UK or imperial gallon is 4.54609 litres, about 20 percent larger. The two have been different since 1824 when Britain redefined its gallon.</p>
+      <h3>What is the difference between mass and weight?</h3>
+      <p>Mass is the amount of matter in an object, measured in kilograms. Weight is the force gravity exerts on that mass, measured in newtons. In everyday speech people use weight when they mean mass, which works fine on Earth but confuses physics problems.</p>
+      <h3>Are historical units like furlong and stone still supported?</h3>
+      <p>This tool focuses on the units you meet in daily life and engineering. Historical units like furlong, league, chain, stone and hundredweight exist in dedicated conversion references but are not included here.</p>
+      <h3>Is my input stored?</h3>
+      <p>No. All conversions run in your browser with JavaScript. Values are not uploaded, saved or shared.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - ratio math</li>
+        <li><a href="date-difference">Date Difference</a> - time units</li>
+        <li><a href="discount-calculator">Discount Calculator</a> - price math</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const UNITS = {
+    length: { base: 'm', units: { mm: 0.001, cm: 0.01, m: 1, km: 1000, in: 0.0254, ft: 0.3048, yd: 0.9144, mi: 1609.344 } },
+    weight: { base: 'kg', units: { mg: 0.000001, g: 0.001, kg: 1, t: 1000, oz: 0.0283495, lb: 0.4535924 } },
+    volume: { base: 'l', units: { ml: 0.001, l: 1, 'gal (US)': 3.78541, 'gal (UK)': 4.54609, cup: 0.24 } },
+    area: { base: 'sqm', units: { sqm: 1, hectare: 10000, acre: 4046.86, sqft: 0.092903, sqkm: 1000000 } },
+    speed: { base: 'm/s', units: { 'm/s': 1, 'km/h': 0.277778, mph: 0.44704, knot: 0.514444 } },
+    time: { base: 'sec', units: { sec: 1, min: 60, hour: 3600, day: 86400, week: 604800 } }
+  };
+
+  const cat = document.getElementById('cat');
+  const fromUnit = document.getElementById('fromUnit');
+  const toUnit = document.getElementById('toUnit');
+  const fromVal = document.getElementById('fromVal');
+  const toVal = document.getElementById('toVal');
+
+  function fillUnits(category) {
+    fromUnit.innerHTML = '';
+    toUnit.innerHTML = '';
+    if (category === 'temperature') {
+      ['C','F','K'].forEach(u => {
+        fromUnit.insertAdjacentHTML('beforeend', '<option value="' + u + '">' + u + '</option>');
+        toUnit.insertAdjacentHTML('beforeend', '<option value="' + u + '">' + u + '</option>');
+      });
+      toUnit.value = 'F';
+    } else {
+      const list = Object.keys(UNITS[category].units);
+      list.forEach(u => {
+        fromUnit.insertAdjacentHTML('beforeend', '<option value="' + u + '">' + u + '</option>');
+        toUnit.insertAdjacentHTML('beforeend', '<option value="' + u + '">' + u + '</option>');
+      });
+      if (list.length > 1) toUnit.value = list[1];
+    }
+    if (window.jQuery && jQuery.fn.select2) {
+      jQuery('#fromUnit, #toUnit').trigger('change.select2');
+    }
+  }
+
+  function convert() {
+    const c = cat.value;
+    const v = parseFloat(fromVal.value);
+    if (isNaN(v)) { toVal.value = ''; return; }
+    if (c === 'temperature') {
+      const f = fromUnit.value, t = toUnit.value;
+      let asC;
+      if (f === 'C') asC = v;
+      else if (f === 'F') asC = (v - 32) / 1.8;
+      else asC = v - 273.15;
+      let out;
+      if (t === 'C') out = asC;
+      else if (t === 'F') out = asC * 1.8 + 32;
+      else out = asC + 273.15;
+      toVal.value = parseFloat(out.toFixed(6));
+      return;
+    }
+    const units = UNITS[c].units;
+    const inBase = v * units[fromUnit.value];
+    const out = inBase / units[toUnit.value];
+    toVal.value = parseFloat(out.toFixed(8));
+  }
+
+  cat.addEventListener('change', () => { fillUnits(cat.value); convert(); });
+  fromUnit.addEventListener('change', convert);
+  toUnit.addEventListener('change', convert);
+  fromVal.addEventListener('input', convert);
+
+  document.getElementById('swapBtn').addEventListener('click', () => {
+    const a = fromUnit.value, b = toUnit.value;
+    fromUnit.value = b; toUnit.value = a;
+    convert();
+  });
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    fromVal.value = ''; toVal.value = '';
+  });
+
+  fillUnits('length');
+</script>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script>$(function(){$('select').select2({minimumResultsForSearch:6,width:'100%',dropdownAutoWidth:true});});</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

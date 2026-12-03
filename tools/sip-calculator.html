@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIP Calculator: Mutual Fund SIP Returns Online (2026)</title>
+<meta name="description" content="Free SIP calculator. Enter monthly investment, expected return and tenure to see maturity value, total invested and estimated wealth gain from a mutual fund SIP.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/sip-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SIP Calculator">
+<meta property="og:description" content="Calculate mutual fund SIP maturity value and wealth gain in seconds.">
+<meta property="og:url" content="https://toolfrnd.com/tools/sip-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"SIP Calculator","url":"https://toolfrnd.com/tools/sip-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-03","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"SIP Calculator","item":"https://toolfrnd.com/tools/sip-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the SIP Calculator","description":"Step by step guide to calculate your mutual fund SIP maturity and wealth gain.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Enter monthly investment","text":"Type the fixed amount you plan to invest every month in your mutual fund SIP."},{"@type":"HowToStep","position":2,"name":"Set expected return rate","text":"Enter the annual expected return rate (equity funds typically 12-15 percent, debt funds 7-9 percent)."},{"@type":"HowToStep","position":3,"name":"Choose investment tenure","text":"Select the number of years you plan to continue the SIP. Longer tenure boosts compounding."},{"@type":"HowToStep","position":4,"name":"Click Calculate","text":"The tool shows total invested amount, estimated maturity value and total wealth gained."},{"@type":"HowToStep","position":5,"name":"Compare scenarios","text":"Adjust tenure or amount to compare different investment strategies side by side."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a SIP?","acceptedAnswer":{"@type":"Answer","text":"A Systematic Investment Plan (SIP) is a way to invest a fixed amount of money in a mutual fund every month. The schedule enforces discipline, averages out the purchase price across market ups and downs (rupee cost averaging) and lets compounding do most of the work over long horizons."}},
+{"@type":"Question","name":"How is SIP maturity calculated?","acceptedAnswer":{"@type":"Answer","text":"The future value of a SIP is computed with the formula FV = P x [((1+i)^n - 1) / i] x (1+i), where P is the monthly investment, i is the monthly rate (annual rate divided by 12) and n is the number of months. This tool applies the same formula."}},
+{"@type":"Question","name":"What return rate should I use?","acceptedAnswer":{"@type":"Answer","text":"Equity mutual funds in India have historically delivered around 11 to 14 percent annual returns over long periods, debt funds around 6 to 8 percent and hybrid funds in between. Past performance does not guarantee future returns. Use a conservative assumption such as 10 or 12 percent for planning."}},
+{"@type":"Question","name":"Are SIP returns guaranteed?","acceptedAnswer":{"@type":"Answer","text":"No. SIPs invest in mutual funds whose value changes with the market. The calculator shows an expected value based on an assumed rate, not a promised return."}},
+{"@type":"Question","name":"Is the output the actual money I receive?","acceptedAnswer":{"@type":"Answer","text":"The result is the pre-tax maturity value. Depending on your country and holding period, capital gains tax may apply when you redeem units. Consult a financial advisor for personal tax planning."}},
+{"@type":"Question","name":"Can I use this for monthly recurring deposits?","acceptedAnswer":{"@type":"Answer","text":"Yes, the formula is the same as a monthly compounding recurring deposit, so RD maturity can also be estimated here. Use the bank's quoted annual rate."}},
+{"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"Yes. All inputs stay inside your browser."}}
+]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<!-- Google Analytics 4 -->
+<script src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col"><h4>Calculators</h4><a href="age-calculator">Age Calculator</a><a href="bmi-calculator">BMI Calculator</a><a href="loan-calculator">Loan EMI</a><a href="sip-calculator">SIP Calculator</a><a href="compound-interest">Compound Interest</a><a href="percentage-calculator">Percentage</a><a href="discount-calculator">Discount</a><a href="date-difference">Date Difference</a><a href="tip-calculator">Tip Calculator</a><a href="calorie-calculator">Calorie Calculator</a><a href="water-intake">Water Intake</a></div>
+          <div class="mega-col"><h4>Developer Tools</h4><a href="base64-encoder">Base64 Encoder</a><a href="jwt-decoder">JWT Decoder</a><a href="uuid-generator">UUID Generator</a><a href="hash-generator">Hash Generator</a><a href="timestamp-converter">Timestamp Converter</a><a href="regex-tester">Regex Tester</a><a href="json-formatter">JSON Formatter</a><a href="css-gradient">CSS Gradient</a></div>
+          <div class="mega-col"><h4>Converters &amp; More</h4><a href="cm-to-inches">cm to inches</a><a href="kg-to-lbs">kg to lbs</a><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a><a href="feet-to-meters">Feet to Meters</a><a href="jpg-to-pdf">JPG to PDF</a><a href="pdf-to-jpg">PDF to JPG</a><a href="image-compressor">Image Compressor</a><a href="image-resizer">Image Resizer</a><a href="word-counter">Word Counter</a><a href="case-converter">Case Converter</a><a href="lorem-ipsum">Lorem Ipsum</a><a href="fancy-text-generator">Fancy Text</a><a href="password-generator">Password Generator</a><a href="qr-generator">QR Code Generator</a><a href="unit-converter">Unit Converter</a><a href="youtube-thumbnail">YouTube Thumbnail</a></div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; SIP Calculator</div>
+
+    <div class="tool-header">
+      <h1>SIP Calculator</h1>
+      <p>Estimate how much your monthly mutual fund SIP could grow to. Enter the amount, expected annual return and tenure to see maturity value, total invested and wealth gain.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 11 Nov 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 6 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Finance</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Formula: Compounded monthly</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label>Currency</label>
+          <select id="currencySel">
+            <option value="USD" selected>US Dollar ($)</option>
+            <option value="INR">Indian Rupee (Rs)</option>
+            <option value="PKR">Pakistani Rupee (Rs)</option>
+            <option value="GBP">British Pound</option>
+            <option value="EUR">Euro</option>
+          </select>
+        </div>
+
+        <div class="range-field">
+          <div class="range-head"><label for="monthly">Monthly investment</label><span class="range-value" id="monthlyVal">5,000</span></div>
+          <input type="range" id="monthly" min="500" max="100000" step="500" value="5000">
+        </div>
+        <div class="range-field">
+          <div class="range-head"><label for="rate">Expected annual return (%)</label><span class="range-value" id="rateVal">12</span></div>
+          <input type="range" id="rate" min="1" max="30" step="0.5" value="12">
+        </div>
+        <div class="range-field">
+          <div class="range-head"><label for="years">Duration (years)</label><span class="range-value" id="yearsVal">10</span></div>
+          <input type="range" id="years" min="1" max="40" step="1" value="10">
+        </div>
+
+        <div class="btn-row print-hide" style="margin-bottom:12px;">
+          <button class="btn btn-secondary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div class="result print-area">
+          <h3>Projected value</h3>
+          <div class="value" id="maturityOut">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Total invested</div><div class="num" id="investedOut">-</div></div>
+            <div class="cell"><div class="label">Wealth gain</div><div class="num" id="gainOut">-</div></div>
+            <div class="cell"><div class="label">Return multiple</div><div class="num" id="multOut">-</div></div>
+          </div>
+          <div style="margin-top:20px;">
+            <h3 style="font-size:14px; font-weight:700; color:var(--primary-dark); text-transform:uppercase; letter-spacing:0.5px;">Year-by-year Growth</h3>
+            <div class="schedule-wrap">
+              <table class="schedule">
+                <thead><tr><th>Year</th><th>Invested</th><th>Value</th><th>Gain</th></tr></thead>
+                <tbody id="sipScheduleBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <div class="author-byline">
+            <div class="avatar">AI</div>
+            <div class="meta"><span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span><span class="role">Founder, Toolfrnd</span></div>
+          </div>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">This calculator uses the standard mutual fund SIP future-value formula. It is for planning only, not advice. Markets go up and down.</p>
+        </div>
+        <div class="side-card">
+          <h3>Quick Example</h3>
+          <p>Rs 5,000 monthly for 15 years at 12 percent grows to about Rs 25 lakh, against an invested amount of Rs 9 lakh.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>SIPs are the first investment vehicle most Indian and Pakistani retail investors touch. This gives you the future value plus the gain-vs-invested ratio, so you can compare different rate and duration combinations side by side. Numbers stay in your browser.</p>
+
+      <h2>What Is a SIP</h2>
+      <p>A Systematic Investment Plan, or SIP, is an arrangement with a mutual fund where a fixed amount is automatically debited from your bank account every month and used to buy units of the fund at that day's price. Over months and years the schedule enforces discipline and smooths out the buying price. When markets are high you get fewer units for the same money. When they are low you get more. This rupee cost averaging effect, combined with the power of compounding, is why SIPs have become the default wealth building habit for millions of investors across South Asia.</p>
+
+      <h2>How the Calculator Works</h2>
+      <p>The projected value is computed with the standard future value formula for a monthly annuity invested at the start of each period:</p>
+      <p><code>FV = P x [((1 + i)^n - 1) / i] x (1 + i)</code></p>
+      <p>Here <strong>P</strong> is the monthly investment, <strong>i</strong> is the monthly return (annual rate divided by 12 and converted to a decimal) and <strong>n</strong> is the total number of months. The result is the pre-tax maturity value assuming the chosen rate of return holds for the full tenure.</p>
+
+      <h2>How to Use This Tool</h2>
+      <ol class="steps">
+        <li>Pick your currency. The output formatting updates automatically.</li>
+        <li>Set the monthly amount you plan to invest. Start where you are, not where you wish you were.</li>
+        <li>Enter an expected annual return. Long-run equity mutual funds in India have historically returned around 11 to 14 percent, but there is no guarantee.</li>
+        <li>Enter the duration in years. The longer the tenure, the more compounding compounds.</li>
+        <li>Read the result card. It shows maturity value, total invested and the wealth gain created by compounding.</li>
+      </ol>
+
+      <h2>Picking a Realistic Return</h2>
+      <ul>
+        <li><strong>Equity funds:</strong> around 11 to 14 percent long-run historical in India. Expect wide swings year to year.</li>
+        <li><strong>Hybrid funds:</strong> 8 to 11 percent, lower volatility.</li>
+        <li><strong>Debt funds:</strong> 6 to 8 percent, closer to a bank fixed deposit.</li>
+        <li><strong>Index funds:</strong> track the index they follow, usually in the equity band less a small expense ratio.</li>
+      </ul>
+
+      <div class="callout warn">
+        <strong>Disclaimer</strong>
+        This calculator is for educational planning only and is not investment advice. Mutual funds are subject to market risk. Past performance does not guarantee future returns. Consult a registered financial advisor before investing.
+      </div>
+
+      <h2>SIP vs Lump Sum</h2>
+      <p>A SIP spreads the cost of entry across many market days, which is forgiving when timing is unknown. A lump sum invests all the money at once, which outperforms a SIP if the market trends up steadily from day one. For most investors who do not have a large amount already parked in cash, the SIP route is the practical path.</p>
+
+      <h2>Step-Up SIP</h2>
+      <p>Many investors increase their SIP by a fixed percentage each year as income grows. A step up SIP meaningfully boosts the final corpus because later contributions ride the compounding curve. Though this calculator shows the flat SIP outcome, mentally add 10 percent year on year to see how a step up could change the picture.</p>
+
+      <h2>Tax Note</h2>
+      <p>In India, equity mutual fund gains redeemed after one year are taxed at 10 percent beyond an exemption threshold of Rs 1 lakh per year. Debt fund rules changed in 2023 to tax gains at slab rate. Your final take home will be below the projected value. Check the current rules in your country before planning.</p>
+
+      <h2>Privacy</h2>
+      <p>All calculations happen locally in your browser. No numbers are uploaded or stored.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is a SIP?</h3>
+      <p>A disciplined way to invest a fixed amount in a mutual fund every month.</p>
+      <h3>How is SIP maturity calculated?</h3>
+      <p>Using the future value of a monthly annuity formula compounded monthly.</p>
+      <h3>What return rate should I use?</h3>
+      <p>10 to 12 percent is a conservative long-run assumption for equity SIPs.</p>
+      <h3>Are the returns guaranteed?</h3>
+      <p>No. Markets fluctuate. The result is an estimate.</p>
+      <h3>Is the output pre-tax?</h3>
+      <p>Yes. Capital gains tax may reduce your actual take-home amount.</p>
+      <h3>Can I use this for recurring deposits?</h3>
+      <p>Yes, same formula.</p>
+      <h3>Is my data private?</h3>
+      <p>Yes. Nothing leaves your browser.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="loan-calculator">Loan Calculator</a> - EMI planning</li>
+        <li><a href="compound-interest">Compound Interest</a> - lump sum growth</li>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - return math</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year"></span> Toolfrnd. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const SYMBOL = { INR: 'Rs ', PKR: 'Rs ', USD: '$', GBP: '£', EUR: '€' };
+  const monthly = document.getElementById('monthly');
+  const rate = document.getElementById('rate');
+  const years = document.getElementById('years');
+  const currencySel = document.getElementById('currencySel');
+  const monthlyVal = document.getElementById('monthlyVal');
+  const rateVal = document.getElementById('rateVal');
+  const yearsVal = document.getElementById('yearsVal');
+
+  function fmt(n) {
+    const s = SYMBOL[currencySel.value] || '';
+    return s + Math.round(n).toLocaleString();
+  }
+
+  function calc() {
+    const P = parseFloat(monthly.value);
+    const r = parseFloat(rate.value) / 100 / 12;
+    const n = parseInt(years.value) * 12;
+    monthlyVal.textContent = parseFloat(monthly.value).toLocaleString();
+    rateVal.textContent = rate.value;
+    yearsVal.textContent = years.value;
+    if (!P || P <= 0 || !n || n <= 0 || isNaN(r)) return;
+    const invested = P * n;
+    const fv = r === 0 ? invested : P * ((Math.pow(1 + r, n) - 1) / r) * (1 + r);
+    const gain = fv - invested;
+    document.getElementById('maturityOut').textContent = fmt(fv);
+    document.getElementById('investedOut').textContent = fmt(invested);
+    document.getElementById('gainOut').textContent = fmt(gain);
+    document.getElementById('multOut').textContent = (fv / invested).toFixed(2) + 'x';
+
+    const schedBody = document.getElementById('sipScheduleBody');
+    schedBody.innerHTML = '';
+    const totalYears = n / 12;
+    for (let y = 1; y <= totalYears; y++) {
+      const months = y * 12;
+      const investedY = P * months;
+      const valueY = r === 0 ? investedY : P * ((Math.pow(1 + r, months) - 1) / r) * (1 + r);
+      const gainY = valueY - investedY;
+      schedBody.insertAdjacentHTML('beforeend', '<tr><td>' + y + '</td><td>' + fmt(investedY) + '</td><td>' + fmt(valueY) + '</td><td>' + fmt(gainY) + '</td></tr>');
+    }
+
+    const curSel = document.getElementById('currencySel');
+    const items = [
+      'Currency: ' + curSel.options[curSel.selectedIndex].text,
+      'Monthly investment: ' + fmt(P),
+      'Expected annual return: ' + rate.value + '%',
+      'Duration: ' + years.value + ' years (' + n + ' months)'
+    ];
+    document.getElementById('printInputsList').innerHTML = items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    const now = new Date();
+    document.getElementById('printCalcDate').textContent = 'Calculated: ' + now.toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  }
+
+  [monthly, rate, years, currencySel].forEach(el => el.addEventListener('input', calc));
+  calc();
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>
