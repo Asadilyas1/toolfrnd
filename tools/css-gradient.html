@@ -475,13 +475,36 @@ background: linear-gradient(90deg, #0f172a 0%, #7c3aed 33%, #10b981 66%, #06b6d4
     render();
   }));
 
+let copyResetTimer;
+
   document.getElementById('copyBtn').addEventListener('click', async () => {
     const txt = document.getElementById('cssOut').textContent;
-    try { await navigator.clipboard.writeText(txt); } catch(e){}
     const btn = document.getElementById('copyBtn');
-    btn.textContent = 'Copied'; btn.classList.add('copied');
-    setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 1500);
+
+    try {
+      await navigator.clipboard.writeText(txt);
+
+      clearTimeout(copyResetTimer);
+
+      btn.textContent = 'Copied!';
+      btn.classList.remove('copied');
+
+      // Restart the animation
+      void btn.offsetWidth;
+
+      btn.classList.add('copied');
+
+      copyResetTimer = setTimeout(() => {
+        btn.textContent = 'Copy';
+        btn.classList.remove('copied');
+      }, 2000);
+
+    } catch (e) {
+      console.error('Failed to copy CSS:', e);
+    }
   });
+
+
 
   function renderStops(){
     const list = document.getElementById('stopList');
