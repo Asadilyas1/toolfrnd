@@ -1408,18 +1408,39 @@ main {
   border-radius: 8px;
   cursor: pointer;
   font-family: inherit;
-  transition: background 0.15s, border-color 0.15s, color 0.15s;
+ transition: background 0.15s, border-color 0.15s,
+     color 0.15s, transform 0.2s;
 }
 .copy-btn:hover {
   background: var(--primary-light);
   border-color: var(--primary);
   color: var(--primary);
 }
+
 .copy-btn.copied {
-  background: #ecfdf5;
-  border-color: #10b981;
-  color: #047857;
+  background: #10b981;
+  border-color: #059669;
+  color: #ffffff;
+  animation: copyPulse 0.6s ease-out;
 }
+
+@keyframes copyPulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.5);
+  }
+
+  50% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 7px rgba(16, 185, 129, 0.15);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+  }
+}
+
 
 /* Tabs for multi-mode tools */
 .tabs {
