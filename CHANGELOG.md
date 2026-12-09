@@ -16,6 +16,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Binary Translator
 - Pregnancy Due Date Calculator
 
+## [1.0.1] - 2026-12-09
+
+### Added
+- F6S follow badge in footer linking to the Tool Frnd F6S member profile
+
+### Launch
+- Toolfrnd launched on Product Hunt on 2026-12-09
+
 ## [1.0.0] - 2026-12-03
 
 ### Added - Initial Public Release
@@ -65,6 +73,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-[Unreleased]: https://github.com/Asadilyas1/toolfrnd/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/Asadilyas1/toolfrnd/compare/v1.0.1...HEAD
+[1.0.1]: https://github.com/Asadilyas1/toolfrnd/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Asadilyas1/toolfrnd/releases/tag/v1.0.0
 [0.1.0]: https://github.com/Asadilyas1/toolfrnd/releases/tag/v0.1.0
