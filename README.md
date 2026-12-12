@@ -33,6 +33,26 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - [Date Difference Calculator](https://toolfrnd.com/tools/date-difference)
 - [Tip Calculator](https://toolfrnd.com/tools/tip-calculator) - US, UK, EU standards
 
+### US Finance & Tax Tools (NEW)
+- [US Mortgage Calculator](https://toolfrnd.com/tools/us-mortgage-calculator) - PITI with PMI, HOA, amortization
+- [US Paycheck Calculator 2026](https://toolfrnd.com/tools/us-paycheck-calculator) - 2026 IRS brackets, all 50 states + DC, FICA
+- [401(k) Retirement Calculator](https://toolfrnd.com/tools/401k-calculator) - Compound growth, employer match, 4% rule
+- [Auto Loan Calculator](https://toolfrnd.com/tools/auto-loan-calculator) - Monthly payment with sales tax, trade-in, fees
+- [Crypto Tax Calculator 2026](https://toolfrnd.com/tools/crypto-tax-calculator) - IRS 1099-DA compliant, LTCG, NIIT
+- [Compound Interest Visual](https://toolfrnd.com/tools/compound-interest-visual) - Year-by-year chart, Rule of 72
+
+### UK Finance Tools (NEW)
+- [UK Salary Calculator 2026/27](https://toolfrnd.com/tools/uk-salary-calculator) - HMRC rates, England + Scotland bands, NI, pension, student loans
+- [UK Stamp Duty 2026/27](https://toolfrnd.com/tools/uk-stamp-duty-calculator) - SDLT for first-time buyers, movers, additional property
+
+### Health & Fitness (NEW additions)
+- [Health Metrics Hub](https://toolfrnd.com/tools/health-metrics-hub) - BMI + BMR + TDEE + Macros all-in-one
+- [Pregnancy Due Date Calculator](https://toolfrnd.com/tools/pregnancy-due-date-calculator) - LMP, conception, IVF, ultrasound
+
+### Education (NEW)
+- [GPA Calculator](https://toolfrnd.com/tools/gpa-calculator) - US 4.0 scale, weighted AP/Honors, cumulative
+- [Grade Calculator](https://toolfrnd.com/tools/grade-calculator) - What score needed on final exam
+
 ### Developer Tools
 - [Base64 Encoder/Decoder](https://toolfrnd.com/tools/base64-encoder)
 - [JWT Decoder](https://toolfrnd.com/tools/jwt-decoder)
@@ -64,6 +84,19 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - [YouTube Thumbnail Downloader](https://toolfrnd.com/tools/youtube-thumbnail)
 
 ### Blog
+- [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026) - PITI, amortization, PMI
+- [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa) - IRS brackets + worked examples
+- [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide) - Income tax, NI, pension, student loans
+- [BMI vs BMR vs TDEE Weight Loss Math](https://toolfrnd.com/blog/bmi-vs-bmr-vs-tdee-weight-loss-math)
+- [Pregnancy Week by Week Guide 2026](https://toolfrnd.com/blog/pregnancy-week-by-week-guide-2026)
+- [How to Calculate GPA](https://toolfrnd.com/blog/how-to-calculate-gpa-us-college-guide) - US 4.0 scale
+- [UK Stamp Duty 2026/27 First-Time Buyer Guide](https://toolfrnd.com/blog/uk-stamp-duty-2026-27-first-time-buyer-guide)
+- [Crypto Tax 2026 IRS 1099-DA Rules](https://toolfrnd.com/blog/crypto-tax-2026-irs-1099-da-rules)
+- [What Grade Do I Need on the Final](https://toolfrnd.com/blog/what-grade-do-i-need-on-final-exam)
+- [401(k) vs Roth IRA 2026](https://toolfrnd.com/blog/401k-vs-roth-ira-2026-comparison)
+- [Auto Loan Guide 2026](https://toolfrnd.com/blog/auto-loan-apr-terms-guide-2026)
+- [Compound Interest Explained](https://toolfrnd.com/blog/compound-interest-8th-wonder-explained)
+- [How to Calculate Tip: US Tipping Guide](https://toolfrnd.com/blog/how-to-calculate-tip-us-tipping-guide)
 - [JWT Explained](https://toolfrnd.com/blog/jwt-explained)
 - [Base64 Explained](https://toolfrnd.com/blog/base64-explained)
 - [How to Calculate BMI](https://toolfrnd.com/blog/how-to-calculate-bmi)
@@ -100,7 +133,7 @@ toolfrnd/
 │   └── asad-ilyas.html     # Author bio
 ├── blog/
 │   ├── index.html          # Blog index
-│   └── *.html              # 6 blog posts
+│   └── *.html              # 19 blog posts
 ├── tools/
 │   └── *.html              # 47 tool pages
 └── assets/
