@@ -171,14 +171,20 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
 
 ## Roadmap
 
+Recently shipped (v1.2.0 - Dec 2026):
+- US Mortgage, US Paycheck, UK Salary, UK Stamp Duty (2026/27 tax rates)
+- 401(k), Auto Loan, Crypto Tax 2026 (IRS 1099-DA), Compound Interest Visual
+- Health Metrics Hub, Pregnancy Due Date
+- GPA Calculator, Grade Calculator
+- 13 companion blog posts
+
 Next tools planned:
-- Grade Calculator
-- GPA Calculator
 - Online Timer / Stopwatch / Pomodoro
-- Dice Roller, Coin Flip, Random Number Generator
-- Online Notepad (autosave)
+- Dice Roller, Coin Flip, Random Number Generator, Random Name Picker Wheel
+- Online Notepad (autosave) with character counter
 - Binary Translator
-- Pregnancy Due Date Calculator
+- Password Strength Checker
+- Color Picker / Palette Generator
 
 ## License
 
