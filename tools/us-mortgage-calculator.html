@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Mortgage Calculator 2026: Monthly Payment with PITI, PMI and Amortization</title>
+<meta name="description" content="Free US mortgage calculator with full PITI breakdown. Calculate monthly payment, PMI, property tax, insurance and HOA, plus a complete amortization schedule for 15, 20 or 30 year loans.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/us-mortgage-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="US Mortgage Calculator 2026: Monthly Payment with PITI, PMI and Amortization">
+<meta property="og:description" content="Free US mortgage calculator with full PITI breakdown. Calculate monthly payment, PMI, property tax, insurance and HOA, plus a complete amortization schedule.">
+<meta property="og:url" content="https://toolfrnd.com/tools/us-mortgage-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"US Mortgage Calculator","url":"https://toolfrnd.com/tools/us-mortgage-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-12","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"US Mortgage Calculator","item":"https://toolfrnd.com/tools/us-mortgage-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Use the US Mortgage Calculator","description":"Step by step guide to estimate your US monthly mortgage payment with full PITI breakdown, PMI and amortization schedule.","totalTime":"PT1M","step":[{"@type":"HowToStep","position":1,"name":"Enter the home price","text":"Type the purchase price of the home you plan to buy, for example 400000 for a 400,000 dollar property."},{"@type":"HowToStep","position":2,"name":"Enter your down payment","text":"Type the cash amount you plan to put down. The tool shows the equivalent percentage. A 20 percent down payment removes the need for PMI."},{"@type":"HowToStep","position":3,"name":"Set loan term and interest rate","text":"Pick a term (10, 15, 20, 25 or 30 years) and enter the APR you have been quoted. Check Freddie Mac PMMS for a reference weekly rate."},{"@type":"HowToStep","position":4,"name":"Add property tax, insurance and HOA","text":"Enter your annual property tax (varies by state), annual homeowners insurance premium and any monthly HOA fee. These complete the PITI picture."},{"@type":"HowToStep","position":5,"name":"Review your PITI breakdown","text":"The tool shows principal and interest, taxes, insurance, PMI if applicable and HOA, plus total interest over the loan life and payoff date."},{"@type":"HowToStep","position":6,"name":"Scan the amortization schedule","text":"Look at the month by month breakdown to see how early payments are mostly interest and later payments are mostly principal."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is PITI?","acceptedAnswer":{"@type":"Answer","text":"PITI stands for Principal, Interest, Taxes and Insurance. It is the full monthly cost of owning a home with a mortgage. Lenders look at PITI when deciding how much you can borrow because taxes and insurance are mandatory alongside the loan payment."}},{"@type":"Question","name":"When do I pay PMI?","acceptedAnswer":{"@type":"Answer","text":"Private Mortgage Insurance (PMI) is required on most conventional loans when your down payment is less than 20 percent of the home price. Under the federal Homeowners Protection Act, lenders must automatically terminate PMI once the loan balance reaches 78 percent of the original home value, and you can request cancellation at 80 percent."}},{"@type":"Question","name":"Is a 15 or 30 year mortgage better?","acceptedAnswer":{"@type":"Answer","text":"A 15 year mortgage has a higher monthly payment but saves enormously on total interest and builds equity faster. A 30 year mortgage lowers the monthly payment, freeing cash flow for other investments. The right choice depends on your income stability, savings goals and how long you plan to keep the home."}},{"@type":"Question","name":"What interest rate should I use for an estimate?","acceptedAnswer":{"@type":"Answer","text":"Check the Freddie Mac Primary Mortgage Market Survey, which publishes the national average 30 year fixed rate every Thursday. Your actual rate depends on credit score, loan to value ratio, debt to income ratio and loan type. Add about 0.25 to 0.5 percentage points to the PMMS average for a realistic personal estimate."}},{"@type":"Question","name":"How is property tax calculated?","acceptedAnswer":{"@type":"Answer","text":"Property tax is set by local jurisdictions and expressed as a percentage of assessed value. Effective rates vary widely. New Jersey, Illinois and New Hampshire typically exceed 2 percent while Hawaii, Alabama and Colorado stay under 0.5 percent. Enter the annual dollar amount your realtor or county assessor has provided."}},{"@type":"Question","name":"Does this calculator include closing costs?","acceptedAnswer":{"@type":"Answer","text":"No. Closing costs (title insurance, origination fees, appraisal, inspection, points and prepaid escrows) are one time expenses paid at closing and typically run 2 to 5 percent of the loan amount. Use the amortization schedule for ongoing monthly costs and budget closing costs separately."}},{"@type":"Question","name":"What happens if I pay extra toward principal?","acceptedAnswer":{"@type":"Answer","text":"Extra principal payments reduce the balance immediately. Because interest is charged on the remaining balance every month, early prepayments save compounding interest for the entire remaining life of the loan. Even one extra payment per year can shorten a 30 year mortgage by about five years."}},{"@type":"Question","name":"Can I use this for refinancing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enter the remaining loan balance as home price with zero down payment, your new rate and remaining term. Compare the new total interest and monthly payment against your current loan to decide whether the refinance makes sense after closing costs."}},{"@type":"Question","name":"Is my data saved anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations run in your browser via client side JavaScript. Your home price, income or any other input is never transmitted, logged or stored on any server."}},{"@type":"Question","name":"How accurate is this calculator?","acceptedAnswer":{"@type":"Answer","text":"The core math uses the standard amortization formula and is accurate to the cent. Real lender quotes may differ slightly due to per diem interest at closing, escrow setup, PMI rate variations based on credit score, and whether taxes and insurance are impounded. Always confirm with your Loan Estimate disclosure from the lender."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<style>
+  table.schedule { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+  table.schedule th, table.schedule td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.schedule th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; position: sticky; top: 0; z-index: 1; }
+  table.schedule th:first-child, table.schedule td:first-child { text-align: left; width: 70px; }
+  table.schedule tbody tr:hover { background: var(--primary-light); }
+  .schedule-wrap { max-height: 400px; overflow-y: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+  .piti-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 16px; }
+  .piti-cell { background: var(--bg); padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+  .piti-cell .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+  .piti-cell .num { font-size: 18px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .dp-hint { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+</style>
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<!-- Google Analytics 4 -->
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="us-mortgage-calculator">US Mortgage</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; US Mortgage Calculator</div>
+    <div class="tool-header">
+      <h1>US Mortgage Calculator</h1>
+      <p>Estimate your full monthly mortgage payment in US dollars with complete PITI breakdown: principal and interest, property taxes, homeowners insurance, PMI and HOA. Includes a month-by-month amortization schedule for 10, 15, 20, 25 and 30 year loans.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 12 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 6 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: US Finance</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="field">
+          <label for="homePrice">Home Price ($)</label>
+          <input type="number" id="homePrice" placeholder="e.g. 400000" min="1" max="100000000" step="1000" inputmode="decimal">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="downPayment">Down Payment ($)</label>
+            <input type="number" id="downPayment" placeholder="e.g. 80000" min="0" max="100000000" step="1000" inputmode="decimal">
+            <div class="dp-hint" id="dpHint">Enter home price to see down payment percentage</div>
+          </div>
+          <div class="field">
+            <label for="loanTerm">Loan Term</label>
+            <select id="loanTerm">
+              <option value="30" selected>30 years</option>
+              <option value="25">25 years</option>
+              <option value="20">20 years</option>
+              <option value="15">15 years</option>
+              <option value="10">10 years</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="interestRate">Interest Rate (APR %)</label>
+            <input type="number" id="interestRate" placeholder="e.g. 7.0" min="0" max="30" step="0.01" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label for="pmiRate">PMI Rate (annual %)</label>
+            <input type="number" id="pmiRate" placeholder="e.g. 0.5" min="0" max="5" step="0.01" value="0.5" inputmode="decimal">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="propertyTax">Annual Property Tax ($)</label>
+            <input type="number" id="propertyTax" placeholder="e.g. 4800" min="0" max="1000000" step="100" inputmode="decimal">
+          </div>
+          <div class="field">
+            <label for="homeInsurance">Annual Home Insurance ($)</label>
+            <input type="number" id="homeInsurance" placeholder="e.g. 1500" min="0" max="100000" step="100" inputmode="decimal">
+          </div>
+        </div>
+        <div class="field">
+          <label for="hoa">Monthly HOA Fee ($, optional)</label>
+          <input type="number" id="hoa" placeholder="e.g. 150" min="0" max="10000" step="10" inputmode="decimal">
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="calcBtn">Calculate</button>
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+          <button class="btn btn-secondary print-hide" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div id="result" class="result print-area hidden">
+          <h3>Total Monthly Payment (PITI)</h3>
+          <div class="value" id="totalMonthly">-</div>
+          <div class="piti-grid">
+            <div class="piti-cell"><div class="label">Principal &amp; Interest</div><div class="num" id="piOut">-</div></div>
+            <div class="piti-cell"><div class="label">Property Tax</div><div class="num" id="taxOut">-</div></div>
+            <div class="piti-cell"><div class="label">Home Insurance</div><div class="num" id="insOut">-</div></div>
+            <div class="piti-cell"><div class="label">PMI</div><div class="num" id="pmiOut">-</div></div>
+            <div class="piti-cell"><div class="label">HOA</div><div class="num" id="hoaOut">-</div></div>
+          </div>
+          <div class="result-grid" style="margin-top:20px;">
+            <div class="cell"><div class="label">Loan Amount</div><div class="num" id="loanAmountOut">-</div></div>
+            <div class="cell"><div class="label">Total Interest</div><div class="num" id="totalInterestOut">-</div></div>
+            <div class="cell"><div class="label">Total of Payments</div><div class="num" id="totalPaidOut">-</div></div>
+            <div class="cell"><div class="label">Payoff Date</div><div class="num" id="payoffDate">-</div></div>
+          </div>
+          <div style="margin-top:24px; display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:center;">
+            <svg id="mortgagePie" width="180" height="180" viewBox="0 0 180 180" aria-label="Principal vs interest pie chart">
+              <circle cx="90" cy="90" r="80" fill="#f1f5f9"></circle>
+              <path id="pieInterest" d="" fill="#f59e0b"></path>
+              <path id="piePrincipal" d="" fill="#6366f1"></path>
+              <circle cx="90" cy="90" r="42" fill="#fff"></circle>
+              <text x="90" y="86" text-anchor="middle" font-size="11" fill="#64748b">Principal</text>
+              <text x="90" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a" id="pieCenterPct">-</text>
+            </svg>
+            <div style="display:flex; flex-direction:column; gap:10px; min-width:160px;">
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="display:inline-block; width:14px; height:14px; background:#6366f1; border-radius:3px;"></span>
+                <span style="font-size:13px;">Principal: <strong id="piePrincipalPct">-</strong></span>
+              </div>
+              <div style="display:flex; align-items:center; gap:10px;">
+                <span style="display:inline-block; width:14px; height:14px; background:#f59e0b; border-radius:3px;"></span>
+                <span style="font-size:13px;">Interest: <strong id="pieInterestPct">-</strong></span>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top:20px;">
+            <h3 style="font-size:14px; font-weight:700; color:var(--primary-dark); text-transform:uppercase; letter-spacing:0.5px;">Amortization Schedule</h3>
+            <div class="schedule-wrap">
+              <table class="schedule">
+                <thead><tr><th>Month</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Balance</th></tr></thead>
+                <tbody id="scheduleBody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+        <div id="error" class="notice hidden"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <div class="author-byline">
+            <div class="avatar">AI</div>
+            <div class="meta">
+              <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
+              <span class="role">Founder, Toolfrnd</span>
+            </div>
+          </div>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Uses the standard US mortgage amortization formula with full PITI breakdown. PMI auto-applies when down payment is under 20 percent and drops when LTV reaches 78 percent per the Homeowners Protection Act.</p>
+        </div>
+        <div class="side-card">
+          <h3>What Is PITI?</h3>
+          <p>PITI is the full monthly cost of owning a home with a mortgage: Principal, Interest, Taxes and Insurance. Lenders use PITI (not just principal and interest) to determine how much you can borrow.</p>
+        </div>
+        <div class="side-card">
+          <h3>PMI Rule</h3>
+          <p>Private Mortgage Insurance kicks in when your down payment is under 20 percent. By federal law it drops automatically at 78 percent LTV, or you can request cancellation at 80 percent.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>I built this after shopping for a home and realising most mortgage calculators skip the parts that actually matter: taxes, insurance, and PMI. A quoted monthly payment without property tax is almost never the real number you will owe. This tool shows the complete PITI picture, calculates PMI correctly, and gives you a full month-by-month amortization schedule so you can see exactly where your money is going for the next 30 years. Numbers never leave your browser.</p>
+
+      <h2>What a US Mortgage Payment Actually Includes</h2>
+      <p>A US mortgage payment has four to six moving parts. Only the first two are the loan itself. The rest are things the lender either requires you to escrow or that you pay separately each month. Understanding each part matters because when a realtor or lender quotes a "monthly payment" of 1,850 dollars, that number can mean very different things depending on what is included.</p>
+      <p><strong>Principal and Interest (P&amp;I)</strong> is the actual loan repayment. Interest is charged on the outstanding balance each month, and the rest of the payment goes to reduce the principal. This is the number most basic calculators show, and it is usually the largest single component of your monthly cost.</p>
+      <p><strong>Property Tax</strong> is set by your city, county and school district, and is expressed as a percentage of assessed value. Effective rates range from under 0.3 percent in Hawaii, Alabama and Colorado to over 2.5 percent in New Jersey and Illinois. Most lenders require you to escrow property tax, meaning they collect one-twelfth of the annual bill each month and pay the tax authority for you.</p>
+      <p><strong>Homeowners Insurance</strong> covers damage to the structure, personal belongings and liability. Lenders require you to carry at least a basic policy because the home is their collateral. Like property tax, insurance is usually escrowed.</p>
+      <p><strong>Private Mortgage Insurance (PMI)</strong> protects the lender, not you, when you put down less than 20 percent. Rates typically range from 0.3 to 1.5 percent of the loan amount per year. On a 320,000 dollar loan at 0.5 percent PMI, that is 1,600 dollars per year or 133 dollars per month, paid until you reach 20 percent equity.</p>
+      <p><strong>HOA Fees</strong> apply only if your property is in a condo, co-op or planned community with shared amenities. These fees are paid directly to the association, not escrowed, and cover common area maintenance, insurance on shared structures and amenities like pools or gyms.</p>
+
+      <h2>How to Use This Calculator</h2>
+      <ol class="steps">
+        <li>Enter the Home Price in dollars. For example, 400000 for a 400,000 dollar property.</li>
+        <li>Enter your Down Payment in dollars. The tool automatically shows the equivalent percentage. Aim for 20 percent to skip PMI.</li>
+        <li>Pick a Loan Term from 10 to 30 years. 30 year is the US default; 15 year saves massive total interest.</li>
+        <li>Enter the Interest Rate (APR) your lender has quoted. Check Freddie Mac PMMS for the national weekly average as a sanity check.</li>
+        <li>Set the PMI Rate (default 0.5 percent). Your actual PMI depends on credit score and loan to value; lenders disclose it on your Loan Estimate.</li>
+        <li>Enter Annual Property Tax in dollars (your realtor or county assessor can provide this).</li>
+        <li>Enter Annual Home Insurance (typical US average is 1,500 dollars per year but varies by state).</li>
+        <li>Optional: enter Monthly HOA Fee if your property has one.</li>
+        <li>Click Calculate.</li>
+        <li>Review the PITI breakdown, total interest, payoff date and full amortization schedule.</li>
+      </ol>
+
+      <h2>The Mortgage Amortization Formula</h2>
+      <p>The monthly principal and interest payment uses the standard amortization formula: <code>M = P * r * (1 + r)^n / ((1 + r)^n - 1)</code>, where <code>P</code> is the loan amount (home price minus down payment), <code>r</code> is the monthly interest rate (APR divided by 12 and by 100), and <code>n</code> is the total number of monthly payments (loan term in years times 12).</p>
+      <p>Worked example: a 400,000 dollar home with 80,000 dollar (20 percent) down payment, financed at 7.0 percent APR over 30 years. Loan amount <code>P = 320,000</code>. Monthly rate <code>r = 7.0 / 12 / 100 = 0.005833</code>. Months <code>n = 360</code>. <code>(1.005833)^360 = 8.1165</code>. <code>M = 320,000 * 0.005833 * 8.1165 / (8.1165 - 1) = 15,153 / 7.1165 = 2,128.98</code>. So principal and interest alone is about 2,129 dollars per month. Add 400 dollars monthly tax (4,800 per year on a 1.2 percent effective rate), 125 dollars insurance and zero HOA, and total PITI is 2,654 dollars. With no PMI because the down payment is 20 percent.</p>
+      <p>Change the down payment to 40,000 (10 percent), and the loan amount becomes 360,000. The same math gives P&amp;I of 2,395 dollars plus 150 dollars PMI (360,000 times 0.5 percent divided by 12) plus the same 525 in tax and insurance. Total PITI jumps to 3,070, and 150 of that is PMI that disappears once you reach 20 percent equity.</p>
+
+      <h2>15 Year vs 30 Year: The Real Cost Comparison</h2>
+      <p>On a 320,000 dollar loan at 7.0 percent, a 30 year term gives a P&amp;I of 2,129 dollars per month and total interest of 446,428 dollars over the life of the loan. The same loan on a 15 year term at roughly 6.5 percent (shorter terms usually price lower) has a P&amp;I of 2,787 dollars per month and total interest of 181,633 dollars. You pay 658 dollars more per month but save 264,795 dollars in total interest.</p>
+      <p>The 15 year also builds equity about three times faster in the early years. After five years on the 30 year loan, you have paid down about 24,000 dollars in principal. On the 15 year, you have paid down about 76,000. That faster equity accumulation matters if you plan to sell, refinance, or borrow against the home.</p>
+      <p>The tradeoff: a 30 year mortgage frees up cash flow. If you can invest that 658 dollar monthly difference at 8 percent for 15 years, you end up with about 227,000 dollars in investments. The 15 year is still mathematically ahead, but the gap narrows. The right choice depends on whether you actually invest the difference (most people do not) and how important cash flow flexibility is to you.</p>
+
+      <h2>Property Tax Varies Enormously by State</h2>
+      <p>US effective property tax rates (annual tax divided by home value) in 2026 range by more than 10x across states. Based on recent Tax Foundation and ATTOM data:</p>
+      <ul>
+        <li><strong>Highest:</strong> New Jersey (2.49%), Illinois (2.27%), New Hampshire (2.18%), Connecticut (2.14%), Vermont (1.90%), Wisconsin (1.85%), Texas (1.80%)</li>
+        <li><strong>Mid range:</strong> Michigan (1.55%), Ohio (1.52%), Pennsylvania (1.53%), New York (1.72%), Iowa (1.57%), Kansas (1.41%)</li>
+        <li><strong>Lower:</strong> California (0.75%), Washington (0.98%), Virginia (0.82%), North Carolina (0.82%), Georgia (0.92%), Florida (0.91%)</li>
+        <li><strong>Lowest:</strong> Hawaii (0.29%), Alabama (0.41%), Colorado (0.55%), Nevada (0.59%), Louisiana (0.55%), West Virginia (0.59%), Utah (0.58%)</li>
+      </ul>
+      <p>On a 400,000 dollar home, that is a difference between 1,160 dollars per year in Hawaii and 9,960 dollars in New Jersey. Across a 30 year mortgage, that is a 264,000 dollar swing in total housing cost, enough to pay off the loan a decade earlier in low-tax states.</p>
+
+      <h2>Common Mistakes to Avoid</h2>
+      <ul>
+        <li><strong>Qualifying for the maximum you can borrow.</strong> Lenders will approve you for a payment that stretches your budget. Industry rule of thumb: keep total PITI under 28 percent of gross monthly income.</li>
+        <li><strong>Forgetting closing costs.</strong> Expect 2 to 5 percent of the loan amount in closing costs (title insurance, origination, appraisal, inspection, points, prepaid escrow). On a 320,000 loan that is 6,400 to 16,000 dollars at closing.</li>
+        <li><strong>Choosing an ARM without stress-testing the rate.</strong> Adjustable Rate Mortgages reset after 5, 7 or 10 years. Calculate what your payment would be at the maximum lifetime cap, not just the teaser rate.</li>
+        <li><strong>Ignoring property tax reassessment.</strong> Your tax bill may jump 20 to 50 percent the year after purchase in many states when the home is reassessed at the new sale price.</li>
+        <li><strong>Assuming PMI is forever.</strong> By federal law PMI drops at 78 percent LTV automatically. You can request cancellation at 80 percent. Track your equity and call the lender when you hit the threshold.</li>
+        <li><strong>Buying before stabilizing income.</strong> Lenders require two years of consistent income. A new job, side business or recent career change will complicate approval.</li>
+      </ul>
+
+      <h2>Fixed vs ARM: Which to Pick</h2>
+      <p>A 30 year fixed rate mortgage stays the same for the full term, protecting you from rate increases but costing more upfront than adjustable options. An ARM (Adjustable Rate Mortgage) offers a lower initial rate for 5, 7 or 10 years, then adjusts annually based on a benchmark index plus a margin set in your note. A 7/6 ARM, for example, is fixed for 7 years then adjusts every 6 months.</p>
+      <p>ARMs make sense when you plan to sell or refinance before the adjustment period ends. They are risky when you plan to keep the home longer than the fixed period. In the 2022 to 2024 rate cycle, many ARM borrowers saw payments jump 30 to 60 percent at reset. Always calculate the maximum payment using the loan's lifetime cap, not the initial rate.</p>
+
+      <h2>When Refinancing Makes Sense</h2>
+      <p>The break-even math on refinancing is simple: divide total closing costs by the monthly savings. If closing costs are 6,000 dollars and the new payment is 300 dollars lower, you break even in 20 months. If you plan to stay in the home longer than that, refinance. If you will move sooner, pay the higher rate on the existing loan.</p>
+      <p>Rules of thumb that matter: look for at least 0.5 to 0.75 percentage points of rate improvement for refinancing to be worth considering. Rate-and-term refinances reset the amortization clock; if you have 25 years left on a 30 year loan and refinance into another 30 year, you have added 5 years of payments and more total interest even at a lower rate. Consider refinancing into the remaining 25 years to preserve the payoff schedule.</p>
+
+      <div class="callout warn">
+        <strong>Important</strong>
+        This calculator is a planning tool, not financial or lending advice. Actual lender quotes will differ due to per diem interest at closing, escrow setup, specific PMI rates by credit tier, and whether taxes and insurance are impounded. Always review your Loan Estimate disclosure (LE) and Closing Disclosure (CD) from your lender before signing. For complex situations consult a licensed mortgage professional.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>Your home price, down payment, income or any other input is processed entirely in your browser. Nothing is transmitted to a server, no cookies are set by this tool, and no data persists after you leave the page.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is PITI?</h3>
+      <p>PITI stands for Principal, Interest, Taxes and Insurance. It is the full monthly cost of owning a home with a mortgage. Lenders look at PITI when deciding how much you can borrow because taxes and insurance are mandatory alongside the loan payment.</p>
+      <h3>When do I pay PMI?</h3>
+      <p>Private Mortgage Insurance (PMI) is required on most conventional loans when your down payment is less than 20 percent of the home price. Under the federal Homeowners Protection Act, lenders must automatically terminate PMI once the loan balance reaches 78 percent of the original home value, and you can request cancellation at 80 percent.</p>
+      <h3>Is a 15 or 30 year mortgage better?</h3>
+      <p>A 15 year mortgage has a higher monthly payment but saves enormously on total interest and builds equity faster. A 30 year mortgage lowers the monthly payment, freeing cash flow for other investments. The right choice depends on your income stability, savings goals and how long you plan to keep the home.</p>
+      <h3>What interest rate should I use for an estimate?</h3>
+      <p>Check the Freddie Mac Primary Mortgage Market Survey, which publishes the national average 30 year fixed rate every Thursday. Your actual rate depends on credit score, loan to value ratio, debt to income ratio and loan type. Add about 0.25 to 0.5 percentage points to the PMMS average for a realistic personal estimate.</p>
+      <h3>How is property tax calculated?</h3>
+      <p>Property tax is set by local jurisdictions and expressed as a percentage of assessed value. Effective rates vary widely. New Jersey, Illinois and New Hampshire typically exceed 2 percent while Hawaii, Alabama and Colorado stay under 0.5 percent. Enter the annual dollar amount your realtor or county assessor has provided.</p>
+      <h3>Does this calculator include closing costs?</h3>
+      <p>No. Closing costs (title insurance, origination fees, appraisal, inspection, points and prepaid escrows) are one time expenses paid at closing and typically run 2 to 5 percent of the loan amount. Use the amortization schedule for ongoing monthly costs and budget closing costs separately.</p>
+      <h3>What happens if I pay extra toward principal?</h3>
+      <p>Extra principal payments reduce the balance immediately. Because interest is charged on the remaining balance every month, early prepayments save compounding interest for the entire remaining life of the loan. Even one extra payment per year can shorten a 30 year mortgage by about five years.</p>
+      <h3>Can I use this for refinancing?</h3>
+      <p>Yes. Enter the remaining loan balance as home price with zero down payment, your new rate and remaining term. Compare the new total interest and monthly payment against your current loan to decide whether the refinance makes sense after closing costs.</p>
+      <h3>Is my data saved anywhere?</h3>
+      <p>No. All calculations run in your browser via client side JavaScript. Your home price, income or any other input is never transmitted, logged or stored on any server.</p>
+      <h3>How accurate is this calculator?</h3>
+      <p>The core math uses the standard amortization formula and is accurate to the cent. Real lender quotes may differ slightly due to per diem interest at closing, escrow setup, PMI rate variations based on credit score, and whether taxes and insurance are impounded. Always confirm with your Loan Estimate disclosure from the lender.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="loan-calculator">Loan EMI Calculator</a> - general reducing balance loans</li>
+        <li><a href="compound-interest">Compound Interest</a> - growth projections</li>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - rate math</li>
+        <li><a href="tip-calculator">Tip Calculator</a> - US restaurant tipping</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  function fmtUSD(n) {
+    return '$' + n.toLocaleString('en-US', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+  }
+
+  function fmtUSDwhole(n) {
+    return '$' + n.toLocaleString('en-US', { maximumFractionDigits: 0 });
+  }
+
+  function updateDpHint() {
+    const price = parseFloat(document.getElementById('homePrice').value);
+    const dp = parseFloat(document.getElementById('downPayment').value);
+    const hint = document.getElementById('dpHint');
+    if (price > 0 && dp >= 0) {
+      const pct = (dp / price) * 100;
+      let msg = pct.toFixed(1) + '% of home price';
+      if (pct < 20 && pct >= 0) {
+        msg += ' - PMI will apply until you reach 20% equity';
+      } else if (pct >= 20) {
+        msg += ' - no PMI required';
+      }
+      hint.textContent = msg;
+    } else {
+      hint.textContent = 'Enter home price to see down payment percentage';
+    }
+  }
+
+  document.getElementById('homePrice').addEventListener('input', updateDpHint);
+  document.getElementById('downPayment').addEventListener('input', updateDpHint);
+
+  function calc() {
+    const err = document.getElementById('error');
+    const result = document.getElementById('result');
+    err.classList.add('hidden');
+
+    const price = parseFloat(document.getElementById('homePrice').value);
+    const dp = parseFloat(document.getElementById('downPayment').value) || 0;
+    const years = parseFloat(document.getElementById('loanTerm').value);
+    const apr = parseFloat(document.getElementById('interestRate').value);
+    const pmiAnnualPct = parseFloat(document.getElementById('pmiRate').value) || 0.5;
+    const annualTax = parseFloat(document.getElementById('propertyTax').value) || 0;
+    const annualIns = parseFloat(document.getElementById('homeInsurance').value) || 0;
+    const monthlyHoa = parseFloat(document.getElementById('hoa').value) || 0;
+
+    if (!price || price <= 0 || dp < 0 || dp >= price || isNaN(apr) || apr < 0 || !years || years <= 0) {
+      err.textContent = 'Please enter a valid home price, down payment less than price, interest rate and loan term.';
+      err.classList.remove('hidden');
+      result.classList.add('hidden');
+      return;
+    }
+
+    const P = price - dp;
+    const n = Math.round(years * 12);
+    const r = (apr / 12) / 100;
+    const dpPct = (dp / price) * 100;
+    const needsPMI = dpPct < 20;
+
+    let pi;
+    if (r === 0) {
+      pi = P / n;
+    } else {
+      pi = P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+    }
+
+    const monthlyTax = annualTax / 12;
+    const monthlyIns = annualIns / 12;
+    const initialPmi = needsPMI ? (P * pmiAnnualPct / 100) / 12 : 0;
+
+    const totalMonthly = pi + monthlyTax + monthlyIns + initialPmi + monthlyHoa;
+    const totalInterest = (pi * n) - P;
+    const totalPaid = pi * n;
+
+    document.getElementById('totalMonthly').textContent = fmtUSD(totalMonthly);
+    document.getElementById('piOut').textContent = fmtUSD(pi);
+    document.getElementById('taxOut').textContent = fmtUSD(monthlyTax);
+    document.getElementById('insOut').textContent = fmtUSD(monthlyIns);
+    document.getElementById('pmiOut').textContent = needsPMI ? fmtUSD(initialPmi) : 'Not required';
+    document.getElementById('hoaOut').textContent = fmtUSD(monthlyHoa);
+    document.getElementById('loanAmountOut').textContent = fmtUSDwhole(P);
+    document.getElementById('totalInterestOut').textContent = fmtUSDwhole(totalInterest);
+    document.getElementById('totalPaidOut').textContent = fmtUSDwhole(totalPaid);
+
+    const payoff = new Date();
+    payoff.setMonth(payoff.getMonth() + n);
+    document.getElementById('payoffDate').textContent = payoff.toLocaleString('en-US', { month: 'short', year: 'numeric' });
+
+    const principalPct = (P / totalPaid) * 100;
+    const interestPct = 100 - principalPct;
+    document.getElementById('piePrincipalPct').textContent = principalPct.toFixed(1) + '%';
+    document.getElementById('pieInterestPct').textContent = interestPct.toFixed(1) + '%';
+    document.getElementById('pieCenterPct').textContent = principalPct.toFixed(0) + '%';
+    const cx = 90, cy = 90, rr = 80;
+    const angle = (principalPct / 100) * 2 * Math.PI;
+    const startX = cx, startY = cy - rr;
+    const endX = cx + rr * Math.sin(angle);
+    const endY = cy - rr * Math.cos(angle);
+    const largeArc = principalPct > 50 ? 1 : 0;
+    const principalPath = principalPct === 0 ? '' : (principalPct >= 100 ? 'M ' + cx + ' ' + (cy - rr) + ' A ' + rr + ' ' + rr + ' 0 1 1 ' + (cx - 0.01) + ' ' + (cy - rr) + ' Z' : 'M ' + cx + ' ' + cy + ' L ' + startX + ' ' + startY + ' A ' + rr + ' ' + rr + ' 0 ' + largeArc + ' 1 ' + endX + ' ' + endY + ' Z');
+    const interestPath = interestPct === 0 ? '' : (interestPct >= 100 ? 'M ' + cx + ' ' + (cy - rr) + ' A ' + rr + ' ' + rr + ' 0 1 1 ' + (cx - 0.01) + ' ' + (cy - rr) + ' Z' : 'M ' + cx + ' ' + cy + ' L ' + endX + ' ' + endY + ' A ' + rr + ' ' + rr + ' 0 ' + (1 - largeArc) + ' 1 ' + startX + ' ' + startY + ' Z');
+    document.getElementById('piePrincipal').setAttribute('d', principalPath);
+    document.getElementById('pieInterest').setAttribute('d', interestPath);
+
+    const body = document.getElementById('scheduleBody');
+    body.innerHTML = '';
+    let balance = P;
+    let pmiActive = needsPMI;
+    const pmiCutoff = price * 0.78;
+    for (let i = 1; i <= n; i++) {
+      const interest = balance * r;
+      const principalPart = pi - interest;
+      balance -= principalPart;
+      if (balance < 0.01) balance = 0;
+      if (pmiActive && balance <= pmiCutoff) pmiActive = false;
+      const monthlyPmi = pmiActive ? (price - dp) * pmiAnnualPct / 100 / 12 : 0;
+      const totalPayment = pi + monthlyTax + monthlyIns + monthlyPmi + monthlyHoa;
+      const row = '<tr><td>' + i + '</td><td>' + fmtUSD(totalPayment) + '</td><td>' + fmtUSD(principalPart) + '</td><td>' + fmtUSD(interest) + '</td><td>' + fmtUSD(balance) + '</td></tr>';
+      body.insertAdjacentHTML('beforeend', row);
+    }
+
+    const items = [
+      'Home price: ' + fmtUSDwhole(price),
+      'Down payment: ' + fmtUSDwhole(dp) + ' (' + dpPct.toFixed(1) + '%)',
+      'Loan amount: ' + fmtUSDwhole(P),
+      'Interest rate (APR): ' + apr + '%',
+      'Loan term: ' + years + ' years',
+      'PMI rate: ' + pmiAnnualPct + '%' + (needsPMI ? ' (applies)' : ' (not required)'),
+      'Property tax (annual): ' + fmtUSDwhole(annualTax),
+      'Home insurance (annual): ' + fmtUSDwhole(annualIns),
+      'HOA (monthly): ' + fmtUSDwhole(monthlyHoa)
+    ];
+    document.getElementById('printInputsList').innerHTML = items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    const now = new Date();
+    document.getElementById('printCalcDate').textContent = 'Calculated: ' + now.toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+
+    result.classList.remove('hidden');
+  }
+
+  document.getElementById('calcBtn').addEventListener('click', calc);
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    ['homePrice','downPayment','interestRate','propertyTax','homeInsurance','hoa'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('pmiRate').value = '0.5';
+    document.getElementById('loanTerm').value = '30';
+    document.getElementById('result').classList.add('hidden');
+    document.getElementById('error').classList.add('hidden');
+    updateDpHint();
+  });
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

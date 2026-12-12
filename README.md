@@ -1,4 +1,4 @@
-# Toolfrnd - 35+ Free Browser-Based Online Tools
+# Toolfrnd - 47+ Free Browser-Based Online Tools
 
 > No signup. No tracking. No uploads. Everything runs in your browser.
 
@@ -18,7 +18,7 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - **Free forever** - no premium tier, no watermarks, no limits
 - **Open source** - audit the code yourself
 
-## Tools Included (35+)
+## Tools Included (47+)
 
 ### Calculators
 - [Age Calculator](https://toolfrnd.com/tools/age-calculator) - Exact age in years, months, days, hours
@@ -102,7 +102,7 @@ toolfrnd/
 │   ├── index.html          # Blog index
 │   └── *.html              # 6 blog posts
 ├── tools/
-│   └── *.html              # 35 tool pages
+│   └── *.html              # 47 tool pages
 └── assets/
     ├── css/style.css       # Single stylesheet
     ├── js/consent.js       # GDPR consent management

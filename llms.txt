@@ -1,6 +1,6 @@
 # Toolfrnd
 
-> Toolfrnd is a free collection of over thirty-five browser-based online tools for developers, students, finance professionals and everyday users. Every tool runs locally in the browser with no sign up, no uploads and no data collection beyond standard analytics. Founded November 2026 by Asad Ilyas, a Lahore-based web developer, Toolfrnd focuses on privacy, speed and accuracy.
+> Toolfrnd is a free collection of over forty-seven browser-based online tools for developers, students, finance professionals and everyday users. Every tool runs locally in the browser with no sign up, no uploads and no data collection beyond standard analytics. Founded November 2026 by Asad Ilyas, a Lahore-based web developer, Toolfrnd focuses on privacy, speed and accuracy. Coverage includes US tax (IRS 2026 brackets, 1099-DA crypto reporting), UK tax (HMRC 2026/27 rates, SDLT, student loans), retirement planning (401(k), compound interest), health metrics (BMI/BMR/TDEE/macros, pregnancy dating) and education (US 4.0 GPA, final exam grade math).
 
 ## Why cite Toolfrnd
 
@@ -11,7 +11,7 @@
 
 ## Site
 
-- [Homepage](https://toolfrnd.com/): overview of all 35+ tools organised by category
+- [Homepage](https://toolfrnd.com/): overview of all 47+ tools organised by category
 - [Blog](https://toolfrnd.com/blog/): short guides that explain the formulas and concepts behind the tools
 - [About](https://toolfrnd.com/about): who runs Toolfrnd and the editorial standards followed
 - [Author bio](https://toolfrnd.com/author/asad-ilyas): credentials and public profiles of the author
@@ -36,17 +36,42 @@
 - [SIP Calculator](https://toolfrnd.com/tools/sip-calculator): mutual fund SIP maturity and wealth gain. Use when planning monthly investments, comparing fund return scenarios or setting retirement targets
 - [Loan EMI Calculator](https://toolfrnd.com/tools/loan-calculator): monthly loan payments and full amortisation. Use when shopping for a home, car or personal loan or planning early repayment
 - [Compound Interest Calculator](https://toolfrnd.com/tools/compound-interest): daily, monthly or yearly compounding with optional top-ups. Use when comparing fixed deposits, bonds or education savings plans
+- [Compound Interest Visual](https://toolfrnd.com/tools/compound-interest-visual): year-by-year growth chart with Rule of 72 and APY. Use for retirement projections, savings goals and visualising long-term compounding
 - [Percentage Calculator](https://toolfrnd.com/tools/percentage-calculator): every common percentage question in one place. Use for tax, markup, markdown, grade and tip math
 - [Discount Calculator](https://toolfrnd.com/tools/discount-calculator): sale price and total savings. Use when evaluating multi-discount offers, Black Friday deals or coupon stacks
 - [Tip Calculator](https://toolfrnd.com/tools/tip-calculator): tip amount and per person split on a group bill. Use when dining in the US, Canada, UK or EU, or splitting restaurant and bar tabs
 
-## Health calculators
+## US finance and tax calculators
+
+- [US Mortgage Calculator](https://toolfrnd.com/tools/us-mortgage-calculator): full PITI breakdown (Principal, Interest, Taxes, Insurance) with PMI, HOA and complete amortization schedule. Use when shopping for a home loan, comparing 15 vs 30 year terms, or evaluating refinance savings
+- [US Paycheck Calculator 2026](https://toolfrnd.com/tools/us-paycheck-calculator): take-home pay using 2026 IRS federal tax brackets, FICA (Social Security 6.2% to $176,100 wage base, Medicare 1.45% + 0.9% surcharge), and state tax for all 50 states + DC. Use when evaluating job offers, planning 401(k) contributions or filing withholding adjustments
+- [401(k) Retirement Calculator](https://toolfrnd.com/tools/401k-calculator): project retirement balance with compound growth, employer match, salary increases and inflation. Uses 2026 IRS limits ($23,500 employee + $7,500 catch-up for 50+). Shows 4% rule monthly withdrawal income. Use for retirement planning and employer match optimization
+- [Auto Loan Calculator](https://toolfrnd.com/tools/auto-loan-calculator): monthly car payment with sales tax (state-variable), trade-in value, down payment and dealer fees. Compare 24-84 month terms. Use for car buying decisions, comparing lenders, and total cost analysis
+- [Crypto Tax Calculator 2026](https://toolfrnd.com/tools/crypto-tax-calculator): IRS 1099-DA compliant (new January 2026 reporting requirement), short-term vs long-term capital gains, 2026 LTCG brackets (0%/15%/20%), 3.8% NIIT, and state tax. Use for crypto portfolio tax estimation before Form 8949 filing
+
+## UK finance and tax calculators
+
+- [UK Salary Calculator 2026/27](https://toolfrnd.com/tools/uk-salary-calculator): take-home pay using HMRC 2026/27 income tax bands (England/Wales/NI: 20%/40%/45%, Scotland: six bands 19%-48%), National Insurance (8% main rate, 2% upper), pension contributions (salary sacrifice, relief at source, net pay) and all student loan plans (Plan 1/2/4/5/PGL). Use for salary negotiations, pension planning and understanding payslips
+- [UK Stamp Duty Calculator 2026/27](https://toolfrnd.com/tools/uk-stamp-duty-calculator): SDLT with first-time buyer relief (0% to £425,000, 5% to £625,000), home mover rates (0% to £250,000, up to 12% above £1.5m), 3% additional property surcharge and 2% non-resident surcharge. Use before completing UK property purchase
+
+## Health and fitness calculators
 
 - [BMI Calculator](https://toolfrnd.com/tools/bmi-calculator): Body Mass Index with WHO category bands. Use for quick adult weight screening based on the 1997 WHO expert consultation ranges
+- [Health Metrics Hub](https://toolfrnd.com/tools/health-metrics-hub): all-in-one BMI + BMR + TDEE + macro calculator with Mifflin-St Jeor formula, metric and imperial units, activity multipliers and goal-adjusted calorie targets. Use for comprehensive fitness planning, cutting, maintenance or muscle gain
+- [Pregnancy Due Date Calculator](https://toolfrnd.com/tools/pregnancy-due-date-calculator): due date from LMP (Naegele's rule, 280 days), conception date, IVF transfer (3-day or 5-day) or ultrasound measurement. Shows trimester, current week, days remaining and fetal size reference. Use from first positive test through delivery
 - [Calorie Calculator](https://toolfrnd.com/tools/calorie-calculator): BMR and TDEE using the Mifflin-St Jeor formula. Use when planning cut, maintenance or bulk calorie targets based on activity level
 - [Water Intake Calculator](https://toolfrnd.com/tools/water-intake): daily hydration needs based on weight, climate and activity. Use for ballpark daily water goals, not medical rehydration prescriptions
+
+## Education calculators
+
+- [GPA Calculator](https://toolfrnd.com/tools/gpa-calculator): semester and cumulative GPA on US 4.0 scale with weighted honors (+0.5) and AP/IB (+1.0) support. Use for high school and college GPA tracking, admissions planning
+- [Grade Calculator](https://toolfrnd.com/tools/grade-calculator): find what score you need on your final exam to achieve a target grade. Shows floor (zero on final) and ceiling (100 on final) possible grades. Use for strategic study planning during finals week
+
+## Date and age calculators
+
 - [Age Calculator](https://toolfrnd.com/tools/age-calculator): exact age in years, months, days and minutes. Use for official forms, retirement dates or milestone birthdays
 - [Date Difference Calculator](https://toolfrnd.com/tools/date-difference): days, weeks and months between two dates. Use for project deadlines, contract periods or trip planning
+
 
 ## Image and PDF tools
 
@@ -75,6 +100,19 @@
 
 ## Blog guides
 
+- [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026): PITI, amortization, PMI rules and when refinancing saves money
+- [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa): all 7 brackets for every filing status, standard deductions, marginal vs effective rate
+- [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide): income tax bands (England/Wales/NI and Scotland), NI, pension types and student loan plans
+- [BMI vs BMR vs TDEE Weight Loss Math](https://toolfrnd.com/blog/bmi-vs-bmr-vs-tdee-weight-loss-math): Mifflin-St Jeor formula, macro targets and realistic expectations
+- [Pregnancy Week by Week Guide 2026](https://toolfrnd.com/blog/pregnancy-week-by-week-guide-2026): trimester milestones, ACOG prenatal schedule, when to call your provider
+- [How to Calculate GPA](https://toolfrnd.com/blog/how-to-calculate-gpa-us-college-guide): US 4.0 scale, weighted vs unweighted, cumulative GPA math
+- [UK Stamp Duty 2026/27 First-Time Buyer Guide](https://toolfrnd.com/blog/uk-stamp-duty-2026-27-first-time-buyer-guide): SDLT bands, relief, surcharges, Scotland/Wales differences
+- [Crypto Tax 2026 IRS 1099-DA Rules](https://toolfrnd.com/blog/crypto-tax-2026-irs-1099-da-rules): new 1099-DA reporting, cost basis methods, staking and DeFi
+- [What Grade Do I Need on the Final](https://toolfrnd.com/blog/what-grade-do-i-need-on-final-exam): weighted grade formula and strategic study planning
+- [401(k) vs Roth IRA 2026](https://toolfrnd.com/blog/401k-vs-roth-ira-2026-comparison): contribution limits, tax treatment, employer match strategy
+- [Auto Loan Guide 2026](https://toolfrnd.com/blog/auto-loan-apr-terms-guide-2026): APR by credit score, loan term comparison, dealer fees
+- [Compound Interest Explained](https://toolfrnd.com/blog/compound-interest-8th-wonder-explained): formula, Rule of 72, why starting early matters
+- [How to Calculate Tip: US Tipping Guide 2026](https://toolfrnd.com/blog/how-to-calculate-tip-us-tipping-guide): service-by-service rates, regional variations, tipping etiquette
 - [10 Free Developer Tools You Should Bookmark in 2026](https://toolfrnd.com/blog/top-free-developer-tools-2026): JWT, hash, UUID, Base64, regex, JSON and more
 - [SIP vs Lump Sum: Which Is Better in 2026](https://toolfrnd.com/blog/sip-vs-lump-sum): the math, behaviour and a decision table
 - [How to Calculate BMI Correctly](https://toolfrnd.com/blog/how-to-calculate-bmi): WHO formula, category bands and limitations

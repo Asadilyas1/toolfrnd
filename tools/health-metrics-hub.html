@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health Metrics Hub: BMI, BMR, TDEE and Macro Calculator (Free 2026)</title>
+<meta name="description" content="All-in-one health calculator: BMI, BMR (Mifflin-St Jeor), TDEE and daily macros for weight loss, maintenance or muscle gain. Metric and imperial units. Includes water intake recommendation.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/health-metrics-hub">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Health Metrics Hub: BMI, BMR, TDEE and Macro Calculator (Free 2026)">
+<meta property="og:description" content="All-in-one health calculator: BMI, BMR, TDEE and daily macros for weight loss, maintenance or muscle gain. Metric and imperial units.">
+<meta property="og:url" content="https://toolfrnd.com/tools/health-metrics-hub">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Health Metrics Hub","url":"https://toolfrnd.com/tools/health-metrics-hub","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-12","softwareVersion":"1.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Health Metrics Hub","item":"https://toolfrnd.com/tools/health-metrics-hub"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Calculate BMI, BMR, TDEE and Macros","description":"Step by step guide to calculating body mass index, basal metabolic rate, total daily energy expenditure and macro targets.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Pick your unit system","text":"Toggle between metric (kg, cm) and imperial (lbs, ft and in). Imperial users enter height as feet and inches separately."},{"@type":"HowToStep","position":2,"name":"Enter age, gender, height, weight","text":"Age in years, biological sex at birth (needed for Mifflin-St Jeor formula), height and weight in your chosen units."},{"@type":"HowToStep","position":3,"name":"Select activity level","text":"Sedentary (desk job, no exercise), Light (1-3 workouts weekly), Moderate (3-5), Active (6-7 heavy), Very Active (physical job plus daily training)."},{"@type":"HowToStep","position":4,"name":"Pick your goal","text":"Lose fat (500 calorie deficit), Maintain (match TDEE), or Gain muscle (300 calorie surplus)."},{"@type":"HowToStep","position":5,"name":"Click Calculate","text":"Review BMI category, BMR, TDEE, daily calorie target, macro breakdown in grams and water intake recommendation."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between BMI, BMR and TDEE?","acceptedAnswer":{"@type":"Answer","text":"BMI (Body Mass Index) is a body composition category based on weight and height. BMR (Basal Metabolic Rate) is the calories your body burns at rest just to stay alive. TDEE (Total Daily Energy Expenditure) is BMR multiplied by an activity factor, representing total calories burned per day including movement. BMI assesses whether you are in a healthy weight range; BMR and TDEE tell you how many calories to eat."}},{"@type":"Question","name":"Which BMR formula does this tool use?","acceptedAnswer":{"@type":"Answer","text":"The Mifflin-St Jeor equation, which is considered the most accurate for the general population since being published in 1990. The formula differs by biological sex: men BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age + 5; women BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age - 161. It is accurate to within about 5 percent for most adults."}},{"@type":"Question","name":"Is BMI accurate for muscular people?","acceptedAnswer":{"@type":"Answer","text":"No. BMI does not distinguish between muscle and fat. A heavily muscled athlete can register as overweight or obese on BMI while having low body fat. Conversely, older adults with normal BMI but low muscle mass (sarcopenic obesity) may be at metabolic risk. BMI is a screening tool for populations, not a diagnostic for individuals. Pair it with waist circumference, body fat percentage or a DEXA scan for better individual assessment."}},{"@type":"Question","name":"Why 500 calorie deficit for weight loss?","acceptedAnswer":{"@type":"Answer","text":"A 500 calorie daily deficit is the standard conservative target because it theoretically produces approximately 1 pound of fat loss per week (1 pound of body fat equals about 3,500 calories of stored energy). In practice, metabolic adaptation makes this slow slightly over time and individual variation applies. A 500 deficit is large enough to produce real weight loss but small enough to preserve muscle and avoid extreme hunger."}},{"@type":"Question","name":"How much protein should I eat?","acceptedAnswer":{"@type":"Answer","text":"For general health: 0.8 grams per kilogram of body weight. For active adults: 1.2 to 1.6 g/kg. For weight loss while preserving muscle: 1.6 to 2.2 g/kg. For muscle gain: 1.6 to 2.4 g/kg. This calculator uses 2.0 g/kg as the macro target, a value supported by meta-analyses from Phillips, Helms and Aragon showing diminishing returns above 2.2 g/kg. Consult a registered dietitian for kidney conditions or extreme training loads."}},{"@type":"Question","name":"What activity level should I pick?","acceptedAnswer":{"@type":"Answer","text":"Sedentary (1.2 multiplier) covers desk workers with no formal exercise. Lightly active (1.375) is 1 to 3 sessions per week of walking, yoga or light training. Moderate (1.55) is 3 to 5 sessions of moderate intensity. Active (1.725) is 6 to 7 heavy sessions per week. Very active (1.9) is a physical job plus daily intense training. Most adults who exercise regularly overestimate; when in doubt, pick one level lower."}},{"@type":"Question","name":"Is this medical advice?","acceptedAnswer":{"@type":"Answer","text":"No. This tool provides research-based estimates for general health and fitness planning. It is not a substitute for personalized medical, nutritional or fitness advice. Consult your doctor or a registered dietitian before starting a weight loss or weight gain program, especially if you have diabetes, kidney disease, heart condition, pregnancy, eating disorder history, or take medication."}},{"@type":"Question","name":"Why does weight loss slow after a few weeks?","acceptedAnswer":{"@type":"Answer","text":"Three reasons: first, your TDEE drops as you lose weight (smaller body burns fewer calories). Second, metabolic adaptation reduces BMR by 5 to 15 percent beyond what the smaller body alone predicts. Third, non-exercise activity thermogenesis (NEAT) decreases unconsciously (less fidgeting, slower walking). Recalculate your TDEE every 10 to 15 pounds of weight change and adjust calorie intake accordingly."}},{"@type":"Question","name":"What is a healthy BMI range?","acceptedAnswer":{"@type":"Answer","text":"The World Health Organisation categories: Underweight below 18.5; Normal 18.5 to 24.9; Overweight 25.0 to 29.9; Obese Class I 30.0 to 34.9; Obese Class II 35.0 to 39.9; Obese Class III 40 and above. Asian populations have different thresholds due to differing body composition patterns (WHO Asian cutoffs are 23 and 27.5). Pregnant or nursing women, growing children and elite athletes should not use standard BMI interpretation."}},{"@type":"Question","name":"Is my data saved anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations run in your browser via client side JavaScript. Your age, height, weight, gender and goal are never transmitted to any server or stored anywhere."}}]}
+</script>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<style>
+  .unit-toggle { display:inline-flex; background:var(--bg); border-radius:999px; padding:4px; margin-bottom:16px; }
+  .unit-toggle button { border:none; background:transparent; padding:8px 16px; border-radius:999px; font-weight:600; cursor:pointer; color:var(--text-muted); font-size:13px; }
+  .unit-toggle button.active { background:var(--primary); color:#fff; }
+  .metrics-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 16px; }
+  .metric-cell { background: var(--bg); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+  .metric-cell .label { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+  .metric-cell .num { font-size: 20px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .metric-cell .sub { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
+  .macro-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+  .macro-cell { background: var(--bg); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border); text-align:center; }
+  .macro-cell .label { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+  .macro-cell .num { font-size: 22px; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; }
+  .macro-cell .sub { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+  .bmi-chip { display:inline-block; padding:6px 14px; border-radius:999px; font-weight:600; font-size:14px; }
+  .bmi-under { background:#dbeafe; color:#1e40af; }
+  .bmi-normal { background:#dcfce7; color:#166534; }
+  .bmi-over { background:#fef3c7; color:#92400e; }
+  .bmi-obese { background:#fee2e2; color:#991b1b; }
+  .imperial-height { display:flex; gap:8px; }
+  .imperial-height input { flex:1; }
+</style>
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<!-- Google Analytics 4 -->
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>Calculators</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="health-metrics-hub">Health Metrics Hub</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="us-mortgage-calculator">US Mortgage</a>
+            <a href="us-paycheck-calculator">US Paycheck</a>
+            <a href="uk-salary-calculator">UK Salary</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer Tools</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+          </div>
+          <div class="mega-col">
+            <h4>Converters &amp; More</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+            <a href="unit-converter">Unit Converter</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; Health Metrics Hub</div>
+    <div class="tool-header">
+      <h1>Health Metrics Hub</h1>
+      <p>All-in-one health calculator. Instantly get your BMI, BMR, TDEE, daily calorie target and macro breakdown (protein, carbs, fat) for weight loss, maintenance or muscle gain. Supports both metric and imperial units.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 12 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 7 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Health &amp; Fitness</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Runs locally in your browser</span>
+    </div>
+
+
+    <div class="tool-body">
+      <div class="tool-card-main">
+        <div class="unit-toggle" role="tablist" aria-label="Unit system">
+          <button type="button" class="active" data-unit="metric" id="unitMetric">Metric (kg, cm)</button>
+          <button type="button" data-unit="imperial" id="unitImperial">Imperial (lbs, ft/in)</button>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="age">Age (years)</label>
+            <input type="number" id="age" placeholder="e.g. 30" min="15" max="100" step="1" inputmode="numeric">
+          </div>
+          <div class="field">
+            <label for="gender">Biological Sex</label>
+            <select id="gender">
+              <option value="male" selected>Male</option>
+              <option value="female">Female</option>
+            </select>
+          </div>
+        </div>
+        <div id="metricInputs">
+          <div class="field-row">
+            <div class="field">
+              <label for="heightCm">Height (cm)</label>
+              <input type="number" id="heightCm" placeholder="e.g. 175" min="50" max="250" step="1" inputmode="decimal">
+            </div>
+            <div class="field">
+              <label for="weightKg">Weight (kg)</label>
+              <input type="number" id="weightKg" placeholder="e.g. 70" min="20" max="400" step="0.1" inputmode="decimal">
+            </div>
+          </div>
+        </div>
+        <div id="imperialInputs" style="display:none;">
+          <div class="field-row">
+            <div class="field">
+              <label>Height (ft and in)</label>
+              <div class="imperial-height">
+                <input type="number" id="heightFt" placeholder="ft" min="3" max="8" step="1" inputmode="numeric">
+                <input type="number" id="heightIn" placeholder="in" min="0" max="11.9" step="0.5" inputmode="decimal">
+              </div>
+            </div>
+            <div class="field">
+              <label for="weightLbs">Weight (lbs)</label>
+              <input type="number" id="weightLbs" placeholder="e.g. 155" min="40" max="900" step="0.1" inputmode="decimal">
+            </div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="activity">Activity Level</label>
+          <select id="activity">
+            <option value="1.2">Sedentary (desk job, no exercise)</option>
+            <option value="1.375">Lightly active (1-3 light sessions/week)</option>
+            <option value="1.55" selected>Moderately active (3-5 sessions/week)</option>
+            <option value="1.725">Very active (6-7 heavy sessions/week)</option>
+            <option value="1.9">Extremely active (physical job + daily training)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="goal">Goal</label>
+          <select id="goal">
+            <option value="lose">Lose fat (-500 calorie deficit)</option>
+            <option value="maintain" selected>Maintain weight</option>
+            <option value="gain">Gain muscle (+300 calorie surplus)</option>
+          </select>
+        </div>
+        <div class="btn-row">
+          <button class="btn" id="calcBtn">Calculate</button>
+          <button class="btn btn-secondary" id="resetBtn">Reset</button>
+          <button class="btn btn-secondary print-hide" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div id="result" class="result print-area hidden">
+          <h3>BMI</h3>
+          <div class="value" id="bmiValue">-</div>
+          <div id="bmiChipWrap" style="text-align:center; margin-top:8px;"><span class="bmi-chip" id="bmiChip">-</span></div>
+          <div class="metrics-grid" style="margin-top:20px;">
+            <div class="metric-cell">
+              <div class="label">BMR</div>
+              <div class="num" id="bmrValue">-</div>
+              <div class="sub">calories at rest</div>
+            </div>
+            <div class="metric-cell">
+              <div class="label">TDEE</div>
+              <div class="num" id="tdeeValue">-</div>
+              <div class="sub">total daily burn</div>
+            </div>
+            <div class="metric-cell">
+              <div class="label">Daily Target</div>
+              <div class="num" id="targetValue">-</div>
+              <div class="sub">to hit your goal</div>
+            </div>
+            <div class="metric-cell">
+              <div class="label">Water Intake</div>
+              <div class="num" id="waterValue">-</div>
+              <div class="sub">recommended daily</div>
+            </div>
+          </div>
+          <h3 style="margin-top:24px;">Daily Macro Breakdown</h3>
+          <div class="macro-grid">
+            <div class="macro-cell">
+              <div class="label">Protein</div>
+              <div class="num" id="proteinG">-</div>
+              <div class="sub"><span id="proteinCal">-</span> cal · <span id="proteinPct">-</span></div>
+            </div>
+            <div class="macro-cell">
+              <div class="label">Carbs</div>
+              <div class="num" id="carbsG">-</div>
+              <div class="sub"><span id="carbsCal">-</span> cal · <span id="carbsPct">-</span></div>
+            </div>
+            <div class="macro-cell">
+              <div class="label">Fat</div>
+              <div class="num" id="fatG">-</div>
+              <div class="sub"><span id="fatCal">-</span> cal · <span id="fatPct">-</span></div>
+            </div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+        <div id="error" class="notice hidden"></div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <div class="author-byline">
+            <div class="avatar">AI</div>
+            <div class="meta">
+              <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
+              <span class="role">Founder, Toolfrnd</span>
+            </div>
+          </div>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Uses the Mifflin-St Jeor BMR equation (industry standard since 1990), WHO BMI categories, and protein targets based on peer-reviewed meta-analyses.</p>
+        </div>
+        <div class="side-card">
+          <h3>BMI Categories (WHO)</h3>
+          <ul style="font-size:13px; padding-left:16px; line-height:1.8;">
+            <li>Under 18.5: Underweight</li>
+            <li>18.5-24.9: Normal</li>
+            <li>25.0-29.9: Overweight</li>
+            <li>30.0+: Obese</li>
+          </ul>
+        </div>
+        <div class="side-card">
+          <h3>Macro Split Used</h3>
+          <p>Protein: 2.0 g/kg body weight (anchors first). Fat: 25% of total calories. Carbs: remainder.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+      <p>I built this because tracking health metrics across four different calculators got old fast. BMI goes with a weight-category check, BMR tells you resting burn, TDEE adds activity, and macros convert calories into actual food targets. Doing them all in one shot shows how they connect and avoids the inconsistency of mixing different formulas across sites. This tool uses Mifflin-St Jeor (the accepted gold standard since 1990), WHO BMI categories, and research-based macro targets. Numbers never leave your browser.</p>
+
+      <h2>What Each Metric Actually Means</h2>
+      <p><strong>BMI (Body Mass Index)</strong> is weight divided by height squared. It is a screening tool for weight categorization at the population level, developed by Belgian mathematician Adolphe Quetelet in the 1830s. BMI does not measure body fat directly and does not adjust for muscle mass, bone density or body composition. For most sedentary and moderately active adults it correlates roughly with body fat, but muscular athletes and sarcopenic elderly adults get misleading results.</p>
+      <p><strong>BMR (Basal Metabolic Rate)</strong> is the energy your body burns at complete rest to maintain core functions: breathing, circulation, cell production, nerve impulses, hormone regulation. It accounts for about 60 to 75 percent of total daily calorie burn for most sedentary people. Age, lean body mass, hormones, genetics and body temperature all influence BMR. The Mifflin-St Jeor equation is the most accurate predictor for healthy adults, validated against indirect calorimetry.</p>
+      <p><strong>TDEE (Total Daily Energy Expenditure)</strong> is BMR plus all other calorie expenditure: exercise, non-exercise activity (NEAT: walking, fidgeting, standing, chores), and the thermic effect of food (calories burned digesting what you eat, roughly 10 percent of intake). TDEE is calculated by multiplying BMR by an activity factor. Weight loss requires eating below your TDEE; weight gain requires eating above it.</p>
+      <p><strong>Macronutrients</strong> are the three main calorie-providing compounds in food. Protein (4 cal/gram) builds and repairs tissue. Carbs (4 cal/gram) are the primary fuel for muscle contractions and brain function. Fat (9 cal/gram) is essential for hormone production, cell membranes and vitamin absorption. Calorie targets alone are not enough for serious body composition work; macros determine whether the weight you lose is fat (good) or muscle (bad).</p>
+
+      <h2>How to Use This Calculator</h2>
+      <ol class="steps">
+        <li>Pick your unit system: Metric (kg, cm) or Imperial (lbs, ft/in).</li>
+        <li>Enter your Age in years.</li>
+        <li>Select Biological Sex (used only for the BMR formula; this is not about identity, it is about the metabolic difference reflected in Mifflin-St Jeor).</li>
+        <li>Enter Height and Weight in your chosen units.</li>
+        <li>Pick Activity Level honestly (most people overestimate here).</li>
+        <li>Choose your Goal: Lose fat, Maintain, or Gain muscle.</li>
+        <li>Click Calculate.</li>
+        <li>Review BMI category, BMR, TDEE, calorie target, water recommendation and macro breakdown in grams.</li>
+      </ol>
+
+      <h2>The Formulas</h2>
+      <p><strong>BMI:</strong> weight(kg) / height(m)^2. For imperial inputs this tool converts first: 1 lb = 0.4536 kg, 1 inch = 0.0254 m.</p>
+      <p><strong>Mifflin-St Jeor BMR (1990, most accurate for healthy adults):</strong></p>
+      <ul>
+        <li>Men: 10 x weight(kg) + 6.25 x height(cm) - 5 x age + 5</li>
+        <li>Women: 10 x weight(kg) + 6.25 x height(cm) - 5 x age - 161</li>
+      </ul>
+      <p><strong>TDEE Activity Multipliers:</strong></p>
+      <ul>
+        <li>Sedentary (desk job, no exercise): BMR x 1.2</li>
+        <li>Lightly active: BMR x 1.375</li>
+        <li>Moderately active: BMR x 1.55</li>
+        <li>Very active: BMR x 1.725</li>
+        <li>Extremely active: BMR x 1.9</li>
+      </ul>
+      <p><strong>Calorie Target:</strong></p>
+      <ul>
+        <li>Lose fat: TDEE minus 500 calories per day (approximately 1 lb per week loss)</li>
+        <li>Maintain: TDEE</li>
+        <li>Gain muscle: TDEE plus 300 calories (slow lean gain)</li>
+      </ul>
+      <p><strong>Macro Formula:</strong> Protein at 2.0 g/kg body weight (research-supported for active adults, especially in a calorie deficit). Fat at 25 percent of total daily calories (minimum of 0.6 g/kg to support hormones). Carbs make up the remainder.</p>
+      <p><strong>Water Intake:</strong> Approximately 35 ml per kg of body weight, aligned with EFSA and NAM (National Academy of Medicine) recommendations. Needs increase with exercise, heat and altitude.</p>
+
+      <h2>Worked Example</h2>
+      <p>30-year-old male, 180 cm, 80 kg, moderately active, goal to lose fat.</p>
+      <ul>
+        <li>BMI: 80 / (1.80)^2 = 80 / 3.24 = 24.7 (Normal weight)</li>
+        <li>BMR: 10 x 80 + 6.25 x 180 - 5 x 30 + 5 = 800 + 1125 - 150 + 5 = 1,780 calories/day</li>
+        <li>TDEE: 1,780 x 1.55 = 2,759 calories/day</li>
+        <li>Calorie target (lose fat): 2,759 - 500 = 2,259 calories/day</li>
+        <li>Protein: 80 x 2.0 = 160 grams (640 calories)</li>
+        <li>Fat (25% of 2,259): 565 calories / 9 = 63 grams</li>
+        <li>Carbs (remainder): 2,259 - 640 - 565 = 1,054 calories / 4 = 264 grams</li>
+        <li>Water: 80 x 35 = 2,800 ml per day (about 2.8 liters)</li>
+      </ul>
+
+      <h2>Realistic Weight Loss Expectations</h2>
+      <p>A 500 calorie daily deficit theoretically produces 1 pound of fat loss per week (1 lb body fat = approximately 3,500 calories of stored energy). In practice, three things slow this down:</p>
+      <ul>
+        <li><strong>TDEE falls with weight loss.</strong> A smaller body burns fewer calories. After losing 20 pounds, your TDEE may drop by 150 to 200 calories, shrinking your deficit.</li>
+        <li><strong>Metabolic adaptation.</strong> Beyond the predicted TDEE drop, BMR falls by an extra 5 to 15 percent during sustained calorie restriction. The body perceives energy shortage and down-regulates. This is reversed by refeeds, diet breaks and eventual return to maintenance.</li>
+        <li><strong>NEAT decreases.</strong> Unconsciously, you move less: fewer fidgets, slower walking, less standing. NEAT can decrease by 200 to 500 calories per day during aggressive dieting.</li>
+      </ul>
+      <p>Expectation: 0.5 to 1 percent of body weight per week is a realistic sustainable rate for most adults. A 200 lb person losing 1-2 lbs weekly is on target. Losses above that rate typically include significant lean mass, water and glycogen (not fat).</p>
+
+      <h2>Protein: The Most Important Macro</h2>
+      <p>Protein serves three roles that calories alone cannot: it preserves muscle during weight loss, maximises muscle building during weight gain, and increases satiety (fullness per calorie). Meta-analyses by Phillips (2015), Morton (2018) and Helms (2024) consistently support 1.6 to 2.4 g/kg body weight for active adults, with diminishing returns above 2.2 g/kg.</p>
+      <p>This tool uses 2.0 g/kg as a middle target. A 70 kg person needs 140 g protein daily, roughly: 2 eggs (12g), chicken breast 200g (60g), greek yogurt cup (20g), whey shake (25g), nuts handful (8g), cheese 30g (8g) totals about 130g - achievable but requires conscious planning. Most Western diets deliver only 0.7 to 1.0 g/kg from unplanned eating.</p>
+      <p>Note: Kidney disease patients, pregnant women, and elderly with sarcopenia need individualised protein guidance from a dietitian. These are general healthy adult targets.</p>
+
+      <h2>Common Mistakes to Avoid</h2>
+      <ul>
+        <li><strong>Overstating activity level.</strong> If you sit all day and work out 4 times a week for 45 minutes, you are Lightly Active (1.375), not Moderately (1.55). Formal training sessions only cover about 2 to 4 hours of your week.</li>
+        <li><strong>Under-eating protein when cutting.</strong> Low protein in a calorie deficit causes muscle loss, metabolic slowdown and weight regain. Prioritize protein first, then adjust carbs and fat.</li>
+        <li><strong>Treating BMI as a diagnosis.</strong> BMI of 27 in an athletic person is often healthy. BMI of 22 in an inactive senior can hide sarcopenic obesity.</li>
+        <li><strong>Ignoring the water line.</strong> Thirst is often mistaken for hunger. Dehydration reduces performance by 10 to 20 percent at just 2 percent body weight loss.</li>
+        <li><strong>Recalculating too rarely.</strong> After 10 to 15 lbs of weight change, your TDEE has shifted. Rerun the numbers and adjust intake.</li>
+        <li><strong>Trying to optimise macros with 100 calorie precision.</strong> Within reasonable protein (plus or minus 20g) and fat (plus or minus 15g), the remainder as carbs is fine. Adherence matters more than precision.</li>
+      </ul>
+
+      <div class="callout warn">
+        <strong>Medical Disclaimer</strong>
+        This tool provides research-based estimates for general health and fitness planning. It is not medical advice, not a diagnostic tool, and not a substitute for personalized guidance from a doctor, registered dietitian, or certified fitness professional. Consult your healthcare provider before starting a weight management program, especially if you have diabetes, kidney or heart conditions, are pregnant or breastfeeding, have a history of eating disorders, or take medication. Pediatric, adolescent and geriatric populations have different needs than the general adult formulas used here.
+      </div>
+
+      <h2>Privacy</h2>
+      <p>Your age, height, weight, biological sex, activity level and goal are processed entirely in your browser. Nothing is transmitted to a server, no cookies are set by this tool, and no data persists after you leave the page.</p>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>What is the difference between BMI, BMR and TDEE?</h3>
+      <p>BMI (Body Mass Index) is a body composition category based on weight and height. BMR (Basal Metabolic Rate) is the calories your body burns at rest just to stay alive. TDEE (Total Daily Energy Expenditure) is BMR multiplied by an activity factor, representing total calories burned per day including movement. BMI assesses whether you are in a healthy weight range; BMR and TDEE tell you how many calories to eat.</p>
+      <h3>Which BMR formula does this tool use?</h3>
+      <p>The Mifflin-St Jeor equation, which is considered the most accurate for the general population since being published in 1990. The formula differs by biological sex: men BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age + 5; women BMR = 10 x weight(kg) + 6.25 x height(cm) - 5 x age - 161. It is accurate to within about 5 percent for most adults.</p>
+      <h3>Is BMI accurate for muscular people?</h3>
+      <p>No. BMI does not distinguish between muscle and fat. A heavily muscled athlete can register as overweight or obese on BMI while having low body fat. Conversely, older adults with normal BMI but low muscle mass (sarcopenic obesity) may be at metabolic risk. BMI is a screening tool for populations, not a diagnostic for individuals. Pair it with waist circumference, body fat percentage or a DEXA scan for better individual assessment.</p>
+      <h3>Why 500 calorie deficit for weight loss?</h3>
+      <p>A 500 calorie daily deficit is the standard conservative target because it theoretically produces approximately 1 pound of fat loss per week (1 pound of body fat equals about 3,500 calories of stored energy). In practice, metabolic adaptation makes this slow slightly over time and individual variation applies. A 500 deficit is large enough to produce real weight loss but small enough to preserve muscle and avoid extreme hunger.</p>
+      <h3>How much protein should I eat?</h3>
+      <p>For general health: 0.8 grams per kilogram of body weight. For active adults: 1.2 to 1.6 g/kg. For weight loss while preserving muscle: 1.6 to 2.2 g/kg. For muscle gain: 1.6 to 2.4 g/kg. This calculator uses 2.0 g/kg as the macro target, a value supported by meta-analyses from Phillips, Helms and Aragon showing diminishing returns above 2.2 g/kg. Consult a registered dietitian for kidney conditions or extreme training loads.</p>
+      <h3>What activity level should I pick?</h3>
+      <p>Sedentary (1.2 multiplier) covers desk workers with no formal exercise. Lightly active (1.375) is 1 to 3 sessions per week of walking, yoga or light training. Moderate (1.55) is 3 to 5 sessions of moderate intensity. Active (1.725) is 6 to 7 heavy sessions per week. Very active (1.9) is a physical job plus daily intense training. Most adults who exercise regularly overestimate; when in doubt, pick one level lower.</p>
+      <h3>Is this medical advice?</h3>
+      <p>No. This tool provides research-based estimates for general health and fitness planning. It is not a substitute for personalized medical, nutritional or fitness advice. Consult your doctor or a registered dietitian before starting a weight loss or weight gain program, especially if you have diabetes, kidney disease, heart condition, pregnancy, eating disorder history, or take medication.</p>
+      <h3>Why does weight loss slow after a few weeks?</h3>
+      <p>Three reasons: first, your TDEE drops as you lose weight (smaller body burns fewer calories). Second, metabolic adaptation reduces BMR by 5 to 15 percent beyond what the smaller body alone predicts. Third, non-exercise activity thermogenesis (NEAT) decreases unconsciously (less fidgeting, slower walking). Recalculate your TDEE every 10 to 15 pounds of weight change and adjust calorie intake accordingly.</p>
+      <h3>What is a healthy BMI range?</h3>
+      <p>The World Health Organisation categories: Underweight below 18.5; Normal 18.5 to 24.9; Overweight 25.0 to 29.9; Obese Class I 30.0 to 34.9; Obese Class II 35.0 to 39.9; Obese Class III 40 and above. Asian populations have different thresholds due to differing body composition patterns (WHO Asian cutoffs are 23 and 27.5). Pregnant or nursing women, growing children and elite athletes should not use standard BMI interpretation.</p>
+      <h3>Is my data saved anywhere?</h3>
+      <p>No. All calculations run in your browser via client side JavaScript. Your age, height, weight, gender and goal are never transmitted to any server or stored anywhere.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="bmi-calculator">BMI Calculator</a> - BMI-only focus</li>
+        <li><a href="calorie-calculator">Calorie Calculator</a> - calorie needs by activity</li>
+        <li><a href="water-intake">Water Intake Calculator</a> - hydration targets</li>
+        <li><a href="age-calculator">Age Calculator</a> - exact age in years, months, days</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h4>Toolfrnd</h4>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="health-metrics-hub">Health Metrics Hub</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="us-paycheck-calculator">US Paycheck</a></li>
+          <li><a href="uk-salary-calculator">UK Salary</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Developer</h4>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Converters &amp; More</h4>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Unit toggle
+  let currentUnit = 'metric';
+  document.getElementById('unitMetric').addEventListener('click', () => switchUnit('metric'));
+  document.getElementById('unitImperial').addEventListener('click', () => switchUnit('imperial'));
+
+  function switchUnit(u) {
+    currentUnit = u;
+    document.getElementById('unitMetric').classList.toggle('active', u === 'metric');
+    document.getElementById('unitImperial').classList.toggle('active', u === 'imperial');
+    document.getElementById('metricInputs').style.display = u === 'metric' ? '' : 'none';
+    document.getElementById('imperialInputs').style.display = u === 'imperial' ? '' : 'none';
+  }
+
+  function fmtNum(n, decimals) {
+    return n.toLocaleString('en-US', { maximumFractionDigits: decimals || 0, minimumFractionDigits: decimals || 0 });
+  }
+
+  function bmiCategory(bmi) {
+    if (bmi < 18.5) return { label: 'Underweight', cls: 'bmi-under' };
+    if (bmi < 25) return { label: 'Normal weight', cls: 'bmi-normal' };
+    if (bmi < 30) return { label: 'Overweight', cls: 'bmi-over' };
+    return { label: 'Obese', cls: 'bmi-obese' };
+  }
+
+  function calc() {
+    const err = document.getElementById('error');
+    const result = document.getElementById('result');
+    err.classList.add('hidden');
+
+    const age = parseInt(document.getElementById('age').value);
+    const gender = document.getElementById('gender').value;
+    const activity = parseFloat(document.getElementById('activity').value);
+    const goal = document.getElementById('goal').value;
+
+    let heightCm, weightKg;
+    if (currentUnit === 'metric') {
+      heightCm = parseFloat(document.getElementById('heightCm').value);
+      weightKg = parseFloat(document.getElementById('weightKg').value);
+    } else {
+      const ft = parseInt(document.getElementById('heightFt').value) || 0;
+      const inches = parseFloat(document.getElementById('heightIn').value) || 0;
+      heightCm = (ft * 12 + inches) * 2.54;
+      const lbs = parseFloat(document.getElementById('weightLbs').value);
+      weightKg = lbs * 0.453592;
+    }
+
+    if (!age || age < 15 || age > 100 || !heightCm || heightCm < 50 || heightCm > 250 || !weightKg || weightKg < 20 || weightKg > 400) {
+      err.textContent = 'Please enter valid age (15-100), height and weight values.';
+      err.classList.remove('hidden');
+      result.classList.add('hidden');
+      return;
+    }
+
+    // BMI
+    const heightM = heightCm / 100;
+    const bmi = weightKg / (heightM * heightM);
+    const cat = bmiCategory(bmi);
+
+    // BMR (Mifflin-St Jeor)
+    let bmr;
+    if (gender === 'male') {
+      bmr = 10 * weightKg + 6.25 * heightCm - 5 * age + 5;
+    } else {
+      bmr = 10 * weightKg + 6.25 * heightCm - 5 * age - 161;
+    }
+
+    // TDEE
+    const tdee = bmr * activity;
+
+    // Target calories
+    let target;
+    if (goal === 'lose') target = tdee - 500;
+    else if (goal === 'gain') target = tdee + 300;
+    else target = tdee;
+    target = Math.max(1200, target);
+
+    // Macros
+    const proteinG = weightKg * 2.0;
+    const proteinCal = proteinG * 4;
+    const fatCal = target * 0.25;
+    const fatG = fatCal / 9;
+    const carbsCal = target - proteinCal - fatCal;
+    const carbsG = Math.max(0, carbsCal / 4);
+
+    // Water
+    const waterMl = weightKg * 35;
+    const waterL = waterMl / 1000;
+    const waterOz = waterMl * 0.033814;
+
+    // Display
+    document.getElementById('bmiValue').textContent = bmi.toFixed(1);
+    const chip = document.getElementById('bmiChip');
+    chip.textContent = cat.label;
+    chip.className = 'bmi-chip ' + cat.cls;
+
+    document.getElementById('bmrValue').textContent = fmtNum(bmr) + ' cal';
+    document.getElementById('tdeeValue').textContent = fmtNum(tdee) + ' cal';
+    document.getElementById('targetValue').textContent = fmtNum(target) + ' cal';
+    document.getElementById('waterValue').textContent = waterL.toFixed(1) + ' L / ' + fmtNum(waterOz) + ' oz';
+
+    document.getElementById('proteinG').textContent = fmtNum(proteinG) + ' g';
+    document.getElementById('proteinCal').textContent = fmtNum(proteinCal);
+    document.getElementById('proteinPct').textContent = ((proteinCal / target) * 100).toFixed(0) + '%';
+    document.getElementById('carbsG').textContent = fmtNum(carbsG) + ' g';
+    document.getElementById('carbsCal').textContent = fmtNum(Math.max(0, carbsCal));
+    document.getElementById('carbsPct').textContent = ((Math.max(0, carbsCal) / target) * 100).toFixed(0) + '%';
+    document.getElementById('fatG').textContent = fmtNum(fatG) + ' g';
+    document.getElementById('fatCal').textContent = fmtNum(fatCal);
+    document.getElementById('fatPct').textContent = '25%';
+
+    const activityNames = { 1.2: 'Sedentary', 1.375: 'Lightly active', 1.55: 'Moderately active', 1.725: 'Very active', 1.9: 'Extremely active' };
+    const goalNames = { lose: 'Lose fat', maintain: 'Maintain', gain: 'Gain muscle' };
+    const items = [
+      'Age: ' + age + ' years',
+      'Biological sex: ' + gender,
+      'Height: ' + heightCm.toFixed(1) + ' cm (' + ((heightCm / 2.54 / 12) | 0) + ' ft ' + (heightCm / 2.54 % 12).toFixed(1) + ' in)',
+      'Weight: ' + weightKg.toFixed(1) + ' kg (' + (weightKg * 2.20462).toFixed(1) + ' lbs)',
+      'Activity: ' + activityNames[activity],
+      'Goal: ' + goalNames[goal]
+    ];
+    document.getElementById('printInputsList').innerHTML = items.map(function(i){ return '<li>' + i + '</li>'; }).join('');
+    const now = new Date();
+    document.getElementById('printCalcDate').textContent = 'Calculated: ' + now.toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+
+    result.classList.remove('hidden');
+  }
+
+  document.getElementById('calcBtn').addEventListener('click', calc);
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    ['age','heightCm','weightKg','heightFt','heightIn','weightLbs'].forEach(id => document.getElementById(id).value = '');
+    document.getElementById('gender').value = 'male';
+    document.getElementById('activity').value = '1.55';
+    document.getElementById('goal').value = 'maintain';
+    document.getElementById('result').classList.add('hidden');
+    document.getElementById('error').classList.add('hidden');
+  });
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>
