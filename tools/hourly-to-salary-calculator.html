@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hourly to Salary Calculator: Hourly Wage to Annual Pay</title>
+<meta name="description" content="Convert an hourly wage to annual, monthly, bi-weekly and weekly pay, or a salary back to hourly. Set hours per week and unpaid time off. Free, no signup.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/hourly-to-salary-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hourly to Salary Calculator: Hourly Wage to Annual Pay">
+<meta property="og:description" content="Convert an hourly wage to annual, monthly, bi-weekly and weekly pay, or a salary back to hourly. Set hours per week and unpaid time off. Free, no signup.">
+<meta property="og:url" content="https://toolfrnd.com/tools/hourly-to-salary-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Hourly to Salary Calculator","url":"https://toolfrnd.com/tools/hourly-to-salary-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","datePublished":"2026-12-20","dateModified":"2026-12-20","softwareVersion":"1.0.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Hourly to Salary Calculator","item":"https://toolfrnd.com/tools/hourly-to-salary-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Convert an Hourly Wage to a Salary","description":"Convert an hourly rate to annual, monthly, bi-weekly and weekly gross pay, or a salary back to an hourly rate.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Pick a direction","text":"Choose hourly to salary, or salary to hourly if you know the yearly figure."},{"@type":"HowToStep","position":2,"name":"Enter the amount","text":"Type the hourly wage or the annual salary and pick dollars or pounds."},{"@type":"HowToStep","position":3,"name":"Set your hours","text":"Enter hours per week and days per week. Full time is usually 40 hours in the US and 37.5 to 40 hours in the UK."},{"@type":"HowToStep","position":4,"name":"Allow for time off","text":"Keep weeks per year at 52. If some weeks are unpaid (for example a school-year job or unpaid leave), enter them as unpaid weeks off."},{"@type":"HowToStep","position":5,"name":"Read the results","text":"The tool shows annual, monthly, bi-weekly, weekly, daily and hourly pay, plus the paid hours behind the numbers."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much is $20 an hour a year?","acceptedAnswer":{"@type":"Answer","text":"At 40 hours a week for 52 weeks, $20 an hour is $41,600 a year before tax. That is $3,466.67 a month, $1,600 every two weeks and $800 a week. With two unpaid weeks off it drops to $40,000."}},{"@type":"Question","name":"How many working hours are in a year?","acceptedAnswer":{"@type":"Answer","text":"A standard US full-time year is 2,080 hours: 40 hours a week times 52 weeks. A UK 37.5 hour week gives 1,950 hours. Payroll uses these paid hours, so paid holidays still count toward the total."}},{"@type":"Question","name":"How do I convert a salary to an hourly rate?","acceptedAnswer":{"@type":"Answer","text":"Divide the annual salary by the paid hours per year. For a 40 hour week that is 2,080 hours, so $52,000 a year is $25 an hour. A quick mental shortcut is to halve the salary and drop the last three digits: $52,000 becomes about $26 an hour."}},{"@type":"Question","name":"Why is bi-weekly pay not the same as half a month?","acceptedAnswer":{"@type":"Answer","text":"Bi-weekly pay comes every two weeks, which is 26 paychecks a year, while semi-monthly pay is 24 paychecks. Two months each year contain three bi-weekly paydays, so a bi-weekly check is smaller than half of the monthly figure."}},{"@type":"Question","name":"Does this include taxes?","acceptedAnswer":{"@type":"Answer","text":"No. All results are gross pay before income tax, Social Security, Medicare, National Insurance, pension or other deductions. Use the US Paycheck Calculator or UK Salary Calculator on this site to estimate take-home pay."}},{"@type":"Question","name":"What is the minimum wage in 2026?","acceptedAnswer":{"@type":"Answer","text":"The US federal minimum wage is $7.25 an hour, although many states and cities set higher rates. In the UK the National Living Wage for workers aged 21 and over is £12.71 an hour from 1 April 2026, with £10.85 for ages 18 to 20."}},{"@type":"Question","name":"Should I count overtime in my yearly salary?","acceptedAnswer":{"@type":"Answer","text":"Only if it is regular and reliable. Enter your usual hours to get a base salary, then run the calculator again with your average total hours to see the effect of overtime. Remember that US overtime is paid at 1.5 times the regular rate, so the extra hours are worth more than the base rate shown here."}},{"@type":"Question","name":"Is my data stored?","acceptedAnswer":{"@type":"Answer","text":"No. All calculations run in your browser and nothing you type is sent to a server."}}]}
+</script>
+<style>
+  .conv-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .conv-table th, .conv-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  .conv-table th { background: var(--bg); font-weight: 600; }
+  table.schedule { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.schedule th, table.schedule td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.schedule th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; position: sticky; top: 0; z-index: 1; }
+  table.schedule th:first-child, table.schedule td:first-child { text-align: left; }
+  .schedule-wrap { max-height: 400px; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-top: 12px; }
+  .chart-wrap { padding: 16px; background: var(--bg); border-radius: var(--radius-sm); border: 1px solid var(--border); }
+  .btn-row .btn.active { background: var(--primary); color: #fff; }
+</style>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>US &amp; UK Finance</h4>
+            <a href="us-paycheck-calculator">US Paycheck</a>
+            <a href="us-mortgage-calculator">US Mortgage</a>
+            <a href="401k-calculator">401(k) Retirement</a>
+            <a href="auto-loan-calculator">US Auto Loan</a>
+            <a href="crypto-tax-calculator">Crypto Tax 2026</a>
+            <a href="us-sales-tax-calculator">US Sales Tax</a>
+            <a href="uk-salary-calculator">UK Salary</a>
+            <a href="uk-stamp-duty-calculator">UK Stamp Duty</a>
+            <a href="uk-vat-calculator">UK VAT</a>
+            <h4>Health</h4>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="health-metrics-hub">Health Metrics Hub</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+            <a href="pregnancy-due-date-calculator">Pregnancy Due Date</a>
+            <a href="ovulation-calculator">Ovulation</a>
+          </div>
+          <div class="mega-col">
+            <h4>Money &amp; Pay</h4>
+            <a href="hourly-to-salary-calculator">Hourly to Salary</a>
+            <a href="time-card-calculator">Time Card</a>
+            <a href="credit-card-payoff-calculator">Credit Card Payoff</a>
+            <a href="savings-goal-calculator">Savings Goal</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="compound-interest-visual">Compound Interest Visual</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <h4>Dates &amp; School</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="days-until">Days Until</a>
+            <a href="gpa-calculator">GPA Calculator</a>
+            <a href="grade-calculator">Grade Calculator</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+            <h4>Converters</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="unit-converter">Unit Converter</a>
+          </div>
+          <div class="mega-col">
+            <h4>PDF &amp; Image</h4>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+            <h4>Text &amp; Generators</h4>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; Hourly to Salary Calculator</div>
+
+    <div class="tool-header">
+      <h1>Hourly to Salary Calculator (and Salary to Hourly)</h1>
+      <p>Turn an hourly wage into yearly, monthly, bi-weekly, weekly and daily pay, or work backwards from a salary to an hourly rate. Change the hours per week, days per week and unpaid weeks off to match your real job. Works in dollars or pounds.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 20 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 6 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Finance</span>
+    </div>
+
+    <div class="tool-body">
+<div class="tool-card-main">
+        <div class="field">
+          <label>Convert</label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary active" id="modeHourly">Hourly to salary</button>
+            <button type="button" class="btn btn-secondary" id="modeSalary">Salary to hourly</button>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="amountInput" id="amountLabel">Hourly wage</label>
+            <input type="number" id="amountInput" min="0" step="0.01" inputmode="decimal" value="20">
+          </div>
+          <div class="field">
+            <label>Currency</label>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary active" id="curUsd">USD $</button>
+              <button type="button" class="btn btn-secondary" id="curGbp">GBP &pound;</button>
+            </div>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="hoursInput">Hours per week</label>
+            <input type="number" id="hoursInput" min="1" max="100" step="0.5" inputmode="decimal" value="40">
+          </div>
+          <div class="field">
+            <label for="daysInput">Days per week</label>
+            <input type="number" id="daysInput" min="1" max="7" step="1" inputmode="numeric" value="5">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="weeksInput">Weeks per year</label>
+            <input type="number" id="weeksInput" min="1" max="52" step="1" inputmode="numeric" value="52">
+          </div>
+          <div class="field">
+            <label for="unpaidInput">Unpaid weeks off</label>
+            <input type="number" id="unpaidInput" min="0" max="51" step="1" inputmode="numeric" value="0">
+          </div>
+        </div>
+
+        <div class="btn-row print-hide" style="margin-bottom:12px;">
+          <button class="btn btn-secondary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div class="result print-area">
+          <h3 id="headLabel">Annual salary</h3>
+          <div class="value" id="headOut">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Hourly</div><div class="num" id="hourlyOut">-</div></div>
+            <div class="cell"><div class="label">Monthly</div><div class="num" id="monthlyOut">-</div></div>
+            <div class="cell"><div class="label">Bi-weekly</div><div class="num" id="biweeklyOut">-</div></div>
+            <div class="cell"><div class="label">Weekly (working week)</div><div class="num" id="weeklyOut">-</div></div>
+            <div class="cell"><div class="label">Daily</div><div class="num" id="dailyOut">-</div></div>
+            <div class="cell"><div class="label">Paid hours per year</div><div class="num" id="paidHoursOut">-</div></div>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h2>Quick Rules</h2>
+          <ul>
+            <li><strong>40 h x 52 weeks</strong> = 2,080 paid hours a year</li>
+            <li><strong>Quick estimate:</strong> hourly x 2,000 is close to the yearly figure</li>
+            <li><strong>$20/h</strong> = $41,600 a year</li>
+            <li><strong>37.5 h week (UK):</strong> 1,950 hours a year</li>
+            <li><strong>US federal minimum:</strong> $7.25 an hour</li>
+            <li><strong>UK National Living Wage:</strong> &pound;12.71 an hour (21+, from April 2026)</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">All figures are gross pay before tax. Use the paycheck or UK salary calculator for take-home pay.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+<p>Job ads quote pay in different ways. One says $24 an hour, another says $48,000 a year, a UK role says &pound;13.50 an hour on a 37.5 hour week. This calculator puts them on the same footing so you can compare offers fairly, and it lets you allow for unpaid time off, which a simple "times 2,080" shortcut ignores.</p>
+
+      <h2>How This Calculator Works</h2>
+      <ol class="steps">
+        <li><strong>Pick a direction:</strong> Choose hourly to salary, or salary to hourly if you know the yearly figure.</li>
+        <li><strong>Enter the amount:</strong> Type the hourly wage or the annual salary and pick dollars or pounds.</li>
+        <li><strong>Set your hours:</strong> Enter hours per week and days per week. Full time is usually 40 hours in the US and 37.5 to 40 hours in the UK.</li>
+        <li><strong>Allow for time off:</strong> Keep weeks per year at 52. If some weeks are unpaid (for example a school-year job or unpaid leave), enter them as unpaid weeks off.</li>
+        <li><strong>Read the results:</strong> The tool shows annual, monthly, bi-weekly, weekly, daily and hourly pay, plus the paid hours behind the numbers.</li>
+      </ol>
+
+      <h2>The Formulas</h2>
+      <ul>
+        <li><strong>Paid hours per year</strong> = hours per week x (weeks per year - unpaid weeks)</li>
+        <li><strong>Annual salary</strong> = hourly wage x paid hours per year</li>
+        <li><strong>Monthly</strong> = annual / 12</li>
+        <li><strong>Bi-weekly</strong> = annual / 26 (pay every two weeks, 26 paychecks a year)</li>
+        <li><strong>Weekly (working week)</strong> = hourly wage x hours per week</li>
+        <li><strong>Daily</strong> = weekly / days per week</li>
+        <li><strong>Hourly from a salary</strong> = annual salary / paid hours per year</li>
+      </ul>
+      <p>Worked example: $20 an hour, 40 hours a week, 52 paid weeks. Paid hours = 40 x 52 = 2,080. Annual = 20 x 2,080 = $41,600. Monthly = $3,466.67. Bi-weekly = $1,600. Weekly = $800. Daily = $160.</p>
+      <p>With 2 unpaid weeks off the same job pays 20 x 40 x 50 = $40,000 a year, so the unpaid fortnight costs $1,600.</p>
+
+      <h2>Hourly to Salary Table (40 Hours a Week, 52 Weeks)</h2>
+      <div style="overflow-x:auto;">
+      <table class="conv-table" id="rateTable">
+        <thead><tr><th>Hourly</th><th>Weekly</th><th>Bi-weekly</th><th>Monthly</th><th>Yearly</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      </div>
+      <p>The table uses 2,080 paid hours. Part-time at 30 hours a week is 1,560 hours a year, and at 20 hours a week it is 1,040 hours, so a part-time salary is the full-time figure scaled by those hours.</p>
+
+      <h2>Gross Pay Is Not Take-Home Pay</h2>
+      <p>Every number on this page is gross pay. In the US, federal income tax, Social Security (6.2 percent), Medicare (1.45 percent), state tax and any 401(k) or health deductions come out before the money reaches you. In the UK, income tax, National Insurance, pension contributions and student loan repayments are deducted. To see the real amount in your account, take the annual figure from here into the <a href="us-paycheck-calculator">US Paycheck Calculator</a> or the <a href="uk-salary-calculator">UK Salary Calculator</a>.</p>
+
+      <h2>Hourly vs Salaried: What Changes</h2>
+      <ul>
+        <li><strong>Overtime:</strong> Under the US Fair Labor Standards Act, non-exempt hourly workers earn at least 1.5 times their regular rate for hours over 40 in a workweek. Many salaried roles are exempt from overtime, so extra hours earn nothing extra. Track hours with the <a href="time-card-calculator">Time Card Calculator</a>.</li>
+        <li><strong>Paid holidays and leave:</strong> A salary usually includes paid holidays. Hourly roles may not pay for days you do not work, which is why the unpaid weeks setting matters.</li>
+        <li><strong>UK holiday entitlement:</strong> Most UK workers are entitled to 5.6 weeks of paid holiday a year (28 days for a five-day week), so a UK hourly wage on a permanent contract normally covers 52 paid weeks.</li>
+        <li><strong>Benefits:</strong> Health insurance, retirement matching and bonuses can be worth thousands a year. Compare total compensation, not only the hourly number.</li>
+      </ul>
+
+      <h2>Read the Guide</h2>
+      <p>Moving from hourly pay to a salary often means planning a budget for the first time. <a href="../blog/2026-federal-tax-brackets-usa">2026 Federal Tax Brackets USA</a> explains how your new salary is taxed, and <a href="../blog/uk-take-home-pay-2026-27-guide">UK Take-Home Pay 2026/27</a> covers the UK side.</p>
+      <p>For a full table from $10 to $100 an hour with part-time columns and the 2,080-hour rule explained, read <a href="../blog/hourly-to-salary-table">Hourly to Salary Table 2026: What $10 to $100 an Hour Pays</a>.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="us-paycheck-calculator">US Paycheck Calculator</a> - federal, FICA and state tax on your salary</li>
+        <li><a href="uk-salary-calculator">UK Salary Calculator</a> - tax, NI and student loan for 2026/27</li>
+        <li><a href="time-card-calculator">Time Card Calculator</a> - weekly hours and overtime pay</li>
+        <li><a href="savings-goal-calculator">Savings Goal Calculator</a> - how much to save each month</li>
+        <li><a href="percentage-calculator">Percentage Calculator</a> - work out a pay rise in percent</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How much is $20 an hour a year?</h3>
+      <p>At 40 hours a week for 52 weeks, $20 an hour is $41,600 a year before tax. That is $3,466.67 a month, $1,600 every two weeks and $800 a week. With two unpaid weeks off it drops to $40,000.</p>
+      <h3>How many working hours are in a year?</h3>
+      <p>A standard US full-time year is 2,080 hours: 40 hours a week times 52 weeks. A UK 37.5 hour week gives 1,950 hours. Payroll uses these paid hours, so paid holidays still count toward the total.</p>
+      <h3>How do I convert a salary to an hourly rate?</h3>
+      <p>Divide the annual salary by the paid hours per year. For a 40 hour week that is 2,080 hours, so $52,000 a year is $25 an hour. A quick mental shortcut is to halve the salary and drop the last three digits: $52,000 becomes about $26 an hour.</p>
+      <h3>Why is bi-weekly pay not the same as half a month?</h3>
+      <p>Bi-weekly pay comes every two weeks, which is 26 paychecks a year, while semi-monthly pay is 24 paychecks. Two months each year contain three bi-weekly paydays, so a bi-weekly check is smaller than half of the monthly figure.</p>
+      <h3>Does this include taxes?</h3>
+      <p>No. All results are gross pay before income tax, Social Security, Medicare, National Insurance, pension or other deductions. Use the US Paycheck Calculator or UK Salary Calculator on this site to estimate take-home pay.</p>
+      <h3>What is the minimum wage in 2026?</h3>
+      <p>The US federal minimum wage is $7.25 an hour, although many states and cities set higher rates. In the UK the National Living Wage for workers aged 21 and over is &pound;12.71 an hour from 1 April 2026, with &pound;10.85 for ages 18 to 20.</p>
+      <h3>Should I count overtime in my yearly salary?</h3>
+      <p>Only if it is regular and reliable. Enter your usual hours to get a base salary, then run the calculator again with your average total hours to see the effect of overtime. Remember that US overtime is paid at 1.5 times the regular rate, so the extra hours are worth more than the base rate shown here.</p>
+      <h3>Is my data stored?</h3>
+      <p>No. All calculations run in your browser and nothing you type is sent to a server.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h2>Toolfrnd</h2>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h2>US &amp; UK Finance</h2>
+        <ul>
+          <li><a href="us-paycheck-calculator">US Paycheck</a></li>
+          <li><a href="us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="401k-calculator">401(k) Retirement</a></li>
+          <li><a href="auto-loan-calculator">US Auto Loan</a></li>
+          <li><a href="crypto-tax-calculator">Crypto Tax 2026</a></li>
+          <li><a href="us-sales-tax-calculator">US Sales Tax</a></li>
+          <li><a href="uk-salary-calculator">UK Salary</a></li>
+          <li><a href="uk-stamp-duty-calculator">UK Stamp Duty</a></li>
+          <li><a href="uk-vat-calculator">UK VAT</a></li>
+        </ul>
+        <h2>Health</h2>
+        <ul>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="health-metrics-hub">Health Metrics Hub</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="pregnancy-due-date-calculator">Pregnancy Due Date</a></li>
+          <li><a href="ovulation-calculator">Ovulation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Money &amp; Pay</h2>
+        <ul>
+          <li><a href="hourly-to-salary-calculator">Hourly to Salary</a></li>
+          <li><a href="time-card-calculator">Time Card</a></li>
+          <li><a href="credit-card-payoff-calculator">Credit Card Payoff</a></li>
+          <li><a href="savings-goal-calculator">Savings Goal</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="compound-interest-visual">Compound Interest Visual</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+        <h2>Dates &amp; School</h2>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="days-until">Days Until</a></li>
+          <li><a href="gpa-calculator">GPA Calculator</a></li>
+          <li><a href="grade-calculator">Grade Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developer</h2>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+        <h2>Converters</h2>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PDF &amp; Image</h2>
+        <ul>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+        <h2>Text &amp; Generators</h2>
+        <ul>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code Generator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" role="group" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+let mode = 'hourly';
+  let cur = '$';
+  const $ = id => document.getElementById(id);
+  const fmt = n => cur + n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const fmt0 = n => cur + Math.round(n).toLocaleString('en-US');
+
+  function setActive(ids, on) { ids.forEach(id => $(id).classList.toggle('active', id === on)); }
+  $('modeHourly').addEventListener('click', () => { mode = 'hourly'; setActive(['modeHourly','modeSalary'], 'modeHourly'); $('amountLabel').textContent = 'Hourly wage'; $('amountInput').value = 20; calc(); });
+  $('modeSalary').addEventListener('click', () => { mode = 'salary'; setActive(['modeHourly','modeSalary'], 'modeSalary'); $('amountLabel').textContent = 'Annual salary'; $('amountInput').value = 50000; calc(); });
+  $('curUsd').addEventListener('click', () => { cur = '$'; setActive(['curUsd','curGbp'], 'curUsd'); calc(); });
+  $('curGbp').addEventListener('click', () => { cur = '£'; setActive(['curUsd','curGbp'], 'curGbp'); calc(); });
+
+  function calc() {
+    const amt = parseFloat($('amountInput').value);
+    const hrs = parseFloat($('hoursInput').value);
+    const days = parseInt($('daysInput').value, 10);
+    const weeks = parseInt($('weeksInput').value, 10);
+    const unpaid = parseInt($('unpaidInput').value, 10) || 0;
+    const ids = ['headOut','hourlyOut','monthlyOut','biweeklyOut','weeklyOut','dailyOut','paidHoursOut'];
+    const paidWeeks = weeks - unpaid;
+    if (!(amt > 0) || !(hrs > 0) || !(days >= 1 && days <= 7) || !(weeks >= 1 && weeks <= 52) || unpaid < 0 || paidWeeks < 1) {
+      ids.forEach(id => $(id).textContent = '-');
+      return;
+    }
+    const paidHours = hrs * paidWeeks;
+    const hourly = mode === 'hourly' ? amt : amt / paidHours;
+    const annual = hourly * paidHours;
+    const weekly = hourly * hrs;
+    $('headLabel').textContent = mode === 'hourly' ? 'Annual salary' : 'Hourly rate';
+    $('headOut').textContent = mode === 'hourly' ? fmt(annual) : fmt(hourly);
+    $('hourlyOut').textContent = fmt(hourly);
+    $('monthlyOut').textContent = fmt(annual / 12);
+    $('biweeklyOut').textContent = fmt(annual / 26);
+    $('weeklyOut').textContent = fmt(weekly);
+    $('dailyOut').textContent = fmt(weekly / days);
+    $('paidHoursOut').textContent = paidHours.toLocaleString('en-US');
+
+    const items = [
+      'Mode: ' + (mode === 'hourly' ? 'Hourly to salary' : 'Salary to hourly'),
+      (mode === 'hourly' ? 'Hourly wage: ' : 'Annual salary: ') + fmt(amt),
+      'Hours per week: ' + hrs, 'Days per week: ' + days,
+      'Weeks per year: ' + weeks, 'Unpaid weeks off: ' + unpaid
+    ];
+    $('printInputsList').innerHTML = items.map(i => '<li>' + i + '</li>').join('');
+    $('printCalcDate').textContent = 'Calculated: ' + new Date().toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    buildTable();
+  }
+
+  function buildTable() {
+    const rates = [10, 12, 15, 17, 18, 20, 22, 25, 28, 30, 35, 40, 45, 50, 60, 75, 100];
+    $('rateTable').querySelector('tbody').innerHTML = rates.map(r =>
+      '<tr><td>' + cur + r + '</td><td>' + fmt0(r * 40) + '</td><td>' + fmt0(r * 80) + '</td><td>' + fmt0(r * 2080 / 12) + '</td><td>' + fmt0(r * 2080) + '</td></tr>'
+    ).join('');
+  }
+
+  ['amountInput','hoursInput','daysInput','weeksInput','unpaidInput'].forEach(id => $(id).addEventListener('input', calc));
+  calc();
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

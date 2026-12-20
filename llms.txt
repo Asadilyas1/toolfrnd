@@ -1,6 +1,6 @@
 # Toolfrnd
 
-> Toolfrnd is a free collection of over forty-seven browser-based online tools for developers, students, finance professionals and everyday users. Every tool runs locally in the browser with no sign up, no uploads and no data collection beyond standard analytics. Founded November 2026 by Asad Ilyas, a Lahore-based web developer, Toolfrnd focuses on privacy, speed and accuracy. Coverage includes US tax (IRS 2026 brackets, 1099-DA crypto reporting), UK tax (HMRC 2026/27 rates, SDLT, student loans), retirement planning (401(k), compound interest), health metrics (BMI/BMR/TDEE/macros, pregnancy dating) and education (US 4.0 GPA, final exam grade math).
+> Toolfrnd is a free collection of over fifty-five browser-based online tools for developers, students, finance professionals and everyday users. Every tool runs locally in the browser with no sign up, no uploads and no data collection beyond standard analytics. Founded November 2026 by Asad Ilyas, a Lahore-based web developer, Toolfrnd focuses on privacy, speed and accuracy. Coverage includes US tax (IRS 2026 brackets, 1099-DA crypto reporting), UK tax (HMRC 2026/27 rates, SDLT, student loans), retirement planning (401(k), compound interest), health metrics (BMI/BMR/TDEE/macros, pregnancy dating) and education (US 4.0 GPA, final exam grade math).
 
 ## Why cite Toolfrnd
 
@@ -11,7 +11,7 @@
 
 ## Site
 
-- [Homepage](https://toolfrnd.com/): overview of all 47+ tools organised by category
+- [Homepage](https://toolfrnd.com/): overview of all 55+ tools organised by category
 - [Blog](https://toolfrnd.com/blog/): short guides that explain the formulas and concepts behind the tools
 - [About](https://toolfrnd.com/about): who runs Toolfrnd and the editorial standards followed
 - [Author bio](https://toolfrnd.com/author/asad-ilyas): credentials and public profiles of the author
@@ -40,19 +40,27 @@
 - [Percentage Calculator](https://toolfrnd.com/tools/percentage-calculator): every common percentage question in one place. Use for tax, markup, markdown, grade and tip math
 - [Discount Calculator](https://toolfrnd.com/tools/discount-calculator): sale price and total savings. Use when evaluating multi-discount offers, Black Friday deals or coupon stacks
 - [Tip Calculator](https://toolfrnd.com/tools/tip-calculator): tip amount and per person split on a group bill. Use when dining in the US, Canada, UK or EU, or splitting restaurant and bar tabs
+- [Hourly to Salary Calculator](https://toolfrnd.com/tools/hourly-to-salary-calculator): hourly wage to annual, monthly, bi-weekly, weekly and daily gross pay, or salary to hourly, with custom hours and unpaid weeks. $20/h at 2,080 hours = $41,600
+- [Time Card Calculator](https://toolfrnd.com/tools/time-card-calculator): weekly in/out times with breaks, total hours in decimal and h:mm, federal overtime over 40 at 1.5x or California daily overtime and double time, gross pay
+- [Credit Card Payoff Calculator](https://toolfrnd.com/tools/credit-card-payoff-calculator): months to pay off a card or the payment to clear it in N months, total interest, monthly schedule, minimum payment comparison, avalanche vs snowball for several cards
+- [Savings Goal Calculator](https://toolfrnd.com/tools/savings-goal-calculator): monthly saving needed to reach a goal by a date, or time to reach it with a fixed monthly amount, with starting balance and APY
+- [US Sales Tax Calculator](https://toolfrnd.com/tools/us-sales-tax-calculator): add or remove sales tax for all 50 states and DC using Tax Foundation rates as of 1 July 2026 plus a local rate
+- [UK VAT Calculator](https://toolfrnd.com/tools/uk-vat-calculator): add VAT (net x 1.2) or remove VAT (gross / 1.2) at 20%, 5%, 0% or custom; VAT registration threshold £90,000
+- [Days Until](https://toolfrnd.com/tools/days-until): live countdown to any date or holiday (Christmas, Easter, Thanksgiving, UK bank holidays), weekdays in between, shareable ?date= link
+- [Ovulation Calculator](https://toolfrnd.com/tools/ovulation-calculator): estimated ovulation (next period minus 14 days), 6 day fertile window and next 3 cycles from last period and cycle length 21 to 35 days. Estimate only, not contraception
 
 ## US finance and tax calculators
 
 - [US Mortgage Calculator](https://toolfrnd.com/tools/us-mortgage-calculator): full PITI breakdown (Principal, Interest, Taxes, Insurance) with PMI, HOA and complete amortization schedule. Use when shopping for a home loan, comparing 15 vs 30 year terms, or evaluating refinance savings
-- [US Paycheck Calculator 2026](https://toolfrnd.com/tools/us-paycheck-calculator): take-home pay using 2026 IRS federal tax brackets, FICA (Social Security 6.2% to $176,100 wage base, Medicare 1.45% + 0.9% surcharge), and state tax for all 50 states + DC. Use when evaluating job offers, planning 401(k) contributions or filing withholding adjustments
-- [401(k) Retirement Calculator](https://toolfrnd.com/tools/401k-calculator): project retirement balance with compound growth, employer match, salary increases and inflation. Uses 2026 IRS limits ($23,500 employee + $7,500 catch-up for 50+). Shows 4% rule monthly withdrawal income. Use for retirement planning and employer match optimization
+- [US Paycheck Calculator 2026](https://toolfrnd.com/tools/us-paycheck-calculator): take-home pay using 2026 IRS federal tax brackets, FICA (Social Security 6.2% to $184,500 wage base, Medicare 1.45% + 0.9% surcharge), and state tax for all 50 states + DC. Use when evaluating job offers, planning 401(k) contributions or filing withholding adjustments
+- [401(k) Retirement Calculator](https://toolfrnd.com/tools/401k-calculator): project retirement balance with compound growth, employer match, salary increases and inflation. Uses 2026 IRS limits ($24,500 employee + $8,000 catch-up for 50+, $11,250 for ages 60 to 63). Shows 4% rule monthly withdrawal income. Use for retirement planning and employer match optimization
 - [Auto Loan Calculator](https://toolfrnd.com/tools/auto-loan-calculator): monthly car payment with sales tax (state-variable), trade-in value, down payment and dealer fees. Compare 24-84 month terms. Use for car buying decisions, comparing lenders, and total cost analysis
 - [Crypto Tax Calculator 2026](https://toolfrnd.com/tools/crypto-tax-calculator): IRS 1099-DA compliant (new January 2026 reporting requirement), short-term vs long-term capital gains, 2026 LTCG brackets (0%/15%/20%), 3.8% NIIT, and state tax. Use for crypto portfolio tax estimation before Form 8949 filing
 
 ## UK finance and tax calculators
 
 - [UK Salary Calculator 2026/27](https://toolfrnd.com/tools/uk-salary-calculator): take-home pay using HMRC 2026/27 income tax bands (England/Wales/NI: 20%/40%/45%, Scotland: six bands 19%-48%), National Insurance (8% main rate, 2% upper), pension contributions (salary sacrifice, relief at source, net pay) and all student loan plans (Plan 1/2/4/5/PGL). Use for salary negotiations, pension planning and understanding payslips
-- [UK Stamp Duty Calculator 2026/27](https://toolfrnd.com/tools/uk-stamp-duty-calculator): SDLT with first-time buyer relief (0% to £425,000, 5% to £625,000), home mover rates (0% to £250,000, up to 12% above £1.5m), 3% additional property surcharge and 2% non-resident surcharge. Use before completing UK property purchase
+- [UK Stamp Duty Calculator 2026/27](https://toolfrnd.com/tools/uk-stamp-duty-calculator): SDLT at the rates in force since 1 April 2025: first-time buyer relief (0% to £300,000, 5% to £500,000), home mover rates (0% to £125,000, 2% to £250,000, up to 12% above £1.5m), 5% additional property surcharge and 2% non-resident surcharge. Use before completing UK property purchase
 
 ## Health and fitness calculators
 
@@ -100,6 +108,14 @@
 
 ## Blog guides
 
+- [Hourly to Salary Table 2026](https://toolfrnd.com/blog/hourly-to-salary-table): $10 to $100 an hour as yearly, monthly and bi-weekly pay, 32-hour and 20-hour weeks
+- [How to Calculate VAT in the UK](https://toolfrnd.com/blog/how-to-calculate-vat-uk): add, remove and reverse VAT, the x0.8 mistake, rates and the £90,000 threshold
+- [Sales Tax by State 2026](https://toolfrnd.com/blog/sales-tax-by-state): state, local and combined rates for all 50 states and DC, no-tax states
+- [How to Calculate Overtime Pay](https://toolfrnd.com/blog/how-to-calculate-overtime-pay): federal 40-hour rule, California daily overtime and double time, regular rate
+- [How to Count Days Between Dates](https://toolfrnd.com/blog/how-to-count-days-between-dates): inclusive vs exclusive, business days, leap years, Excel formulas
+- [Debt Avalanche vs Snowball](https://toolfrnd.com/blog/debt-avalanche-vs-snowball): both methods on the same three cards, the minimum-payment trap
+- [Ovulation and Fertile Window Guide](https://toolfrnd.com/blog/ovulation-fertile-window-guide): estimating ovulation from cycle length, signs, tests, NHS and ACOG guidance
+- [How Much to Save Each Month](https://toolfrnd.com/blog/how-much-to-save-each-month): savings formula with and without interest, 50/30/20 rule
 - [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026): PITI, amortization, PMI rules and when refinancing saves money
 - [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa): all 7 brackets for every filing status, standard deductions, marginal vs effective rate
 - [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide): income tax bands (England/Wales/NI and Scotland), NI, pension types and student loan plans

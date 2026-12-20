@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savings Goal Calculator: How Much to Save Each Month (Free)</title>
+<meta name="description" content="How much to save each month to reach a goal by a target date, or when you will reach it. Includes interest, a starting balance and a growth chart.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/savings-goal-calculator">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Savings Goal Calculator: How Much to Save Each Month (Free)">
+<meta property="og:description" content="How much to save each month to reach a goal by a target date, or when you will reach it. Includes interest, a starting balance and a growth chart.">
+<meta property="og:url" content="https://toolfrnd.com/tools/savings-goal-calculator">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Savings Goal Calculator","url":"https://toolfrnd.com/tools/savings-goal-calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","datePublished":"2026-12-20","dateModified":"2026-12-20","softwareVersion":"1.0.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Savings Goal Calculator","item":"https://toolfrnd.com/tools/savings-goal-calculator"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Work Out How Much to Save Each Month","description":"Calculate the monthly saving needed to reach a goal by a date, or the time to reach a goal with a fixed monthly saving.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Choose a mode","text":"Find the monthly saving needed for a deadline, or find out when you reach the goal with a fixed monthly amount."},{"@type":"HowToStep","position":2,"name":"Enter your goal","text":"Type the target amount and pick dollars or pounds."},{"@type":"HowToStep","position":3,"name":"Add what you have","text":"Enter any amount already saved toward the goal."},{"@type":"HowToStep","position":4,"name":"Add the interest rate","text":"Enter the APY of your savings account, or 0 if the money is not earning interest."},{"@type":"HowToStep","position":5,"name":"Set the deadline or monthly amount","text":"Enter the number of months or a target date, or how much you can save each month."},{"@type":"HowToStep","position":6,"name":"Read the plan","text":"See the monthly or weekly saving, the date you reach the goal, your deposits, interest earned and a growth chart."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much should I save each month?","acceptedAnswer":{"@type":"Answer","text":"Divide what you still need by the months until your deadline, then let interest reduce it a little. To save $10,000 in two years with $1,000 already saved, you need $375 a month with no interest or about $358 a month at 4 percent APY."}},{"@type":"Question","name":"How long will it take to reach my savings goal?","acceptedAnswer":{"@type":"Answer","text":"Switch to When will I reach my goal and enter what you can save each month. Saving $400 a month toward $10,000 with $1,000 already saved and 4 percent APY takes 22 months."}},{"@type":"Question","name":"How big should an emergency fund be?","acceptedAnswer":{"@type":"Answer","text":"A common guideline is 3 to 6 months of essential expenses such as rent or mortgage, food, utilities, insurance and minimum debt payments. Self-employed people or single-income households often aim for the higher end."}},{"@type":"Question","name":"What is APY?","acceptedAnswer":{"@type":"Answer","text":"Annual percentage yield is the yearly return including the effect of compounding. A 4 percent APY means $1,000 grows to $1,040 over a year if left alone. In the UK the equivalent is AER, the annual equivalent rate."}},{"@type":"Question","name":"Does the calculator account for tax on interest?","acceptedAnswer":{"@type":"Answer","text":"No. Interest is shown before tax. In the US savings interest is taxed as ordinary income. In the UK the Personal Savings Allowance lets basic-rate taxpayers earn £1,000 of interest a year tax free (£500 for higher-rate taxpayers), and interest inside a cash ISA is tax free."}},{"@type":"Question","name":"What is the 50/30/20 rule?","acceptedAnswer":{"@type":"Answer","text":"A simple budget split: 50 percent of take-home pay for needs, 30 percent for wants and 20 percent for savings and extra debt payments. It is a starting point, not a strict rule."}},{"@type":"Question","name":"Is my data stored?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser and nothing is sent to a server."}}]}
+</script>
+<style>
+  .conv-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .conv-table th, .conv-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  .conv-table th { background: var(--bg); font-weight: 600; }
+  table.schedule { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.schedule th, table.schedule td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.schedule th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; position: sticky; top: 0; z-index: 1; }
+  table.schedule th:first-child, table.schedule td:first-child { text-align: left; }
+  .schedule-wrap { max-height: 400px; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-top: 12px; }
+  .chart-wrap { padding: 16px; background: var(--bg); border-radius: var(--radius-sm); border: 1px solid var(--border); }
+  .btn-row .btn.active { background: var(--primary); color: #fff; }
+</style>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>US &amp; UK Finance</h4>
+            <a href="us-paycheck-calculator">US Paycheck</a>
+            <a href="us-mortgage-calculator">US Mortgage</a>
+            <a href="401k-calculator">401(k) Retirement</a>
+            <a href="auto-loan-calculator">US Auto Loan</a>
+            <a href="crypto-tax-calculator">Crypto Tax 2026</a>
+            <a href="us-sales-tax-calculator">US Sales Tax</a>
+            <a href="uk-salary-calculator">UK Salary</a>
+            <a href="uk-stamp-duty-calculator">UK Stamp Duty</a>
+            <a href="uk-vat-calculator">UK VAT</a>
+            <h4>Health</h4>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="health-metrics-hub">Health Metrics Hub</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+            <a href="pregnancy-due-date-calculator">Pregnancy Due Date</a>
+            <a href="ovulation-calculator">Ovulation</a>
+          </div>
+          <div class="mega-col">
+            <h4>Money &amp; Pay</h4>
+            <a href="hourly-to-salary-calculator">Hourly to Salary</a>
+            <a href="time-card-calculator">Time Card</a>
+            <a href="credit-card-payoff-calculator">Credit Card Payoff</a>
+            <a href="savings-goal-calculator">Savings Goal</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="compound-interest-visual">Compound Interest Visual</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <h4>Dates &amp; School</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="days-until">Days Until</a>
+            <a href="gpa-calculator">GPA Calculator</a>
+            <a href="grade-calculator">Grade Calculator</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+            <h4>Converters</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="unit-converter">Unit Converter</a>
+          </div>
+          <div class="mega-col">
+            <h4>PDF &amp; Image</h4>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+            <h4>Text &amp; Generators</h4>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; Savings Goal Calculator</div>
+
+    <div class="tool-header">
+      <h1>Savings Goal Calculator</h1>
+      <p>Set a goal such as an emergency fund, a house deposit, a car or a holiday, and see how much you need to save each month to get there by your target date. Or enter what you can save and find out when you will reach the goal. Interest on a high-yield savings account is included.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 20 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 6 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Finance</span>
+    </div>
+
+    <div class="tool-body">
+<div class="tool-card-main">
+        <div class="field">
+          <label>What do you want to know?</label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-secondary active" id="modeMonthly">Monthly saving needed</button>
+            <button type="button" class="btn btn-secondary" id="modeTime">When will I reach my goal?</button>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="goalInput">Savings goal</label>
+            <input type="number" id="goalInput" min="0" step="1" inputmode="decimal" value="10000">
+          </div>
+          <div class="field">
+            <label>Currency</label>
+            <div class="btn-row">
+              <button type="button" class="btn btn-secondary active" id="curUsd">USD $</button>
+              <button type="button" class="btn btn-secondary" id="curGbp">GBP &pound;</button>
+            </div>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="startInput">Already saved</label>
+            <input type="number" id="startInput" min="0" step="1" inputmode="decimal" value="1000">
+          </div>
+          <div class="field">
+            <label for="rateInput">Interest rate (APY %)</label>
+            <input type="number" id="rateInput" min="0" max="20" step="0.01" inputmode="decimal" value="4">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field" id="monthsField">
+            <label for="monthsInput">Reach the goal in (months)</label>
+            <input type="number" id="monthsInput" min="1" max="600" step="1" inputmode="numeric" value="24">
+          </div>
+          <div class="field" id="dateField">
+            <label for="dateInput">Or by this date</label>
+            <input type="date" id="dateInput">
+          </div>
+          <div class="field" id="saveField" style="display:none;">
+            <label for="saveInput">I can save each month</label>
+            <input type="number" id="saveInput" min="0" step="1" inputmode="decimal" value="400">
+          </div>
+        </div>
+
+        <div class="btn-row print-hide" style="margin-bottom:12px;">
+          <button class="btn btn-secondary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div class="result print-area">
+          <h3 id="headLabel">Save each month</h3>
+          <div class="value" id="headOut">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Goal reached</div><div class="num" id="whenOut" style="font-size:16px;">-</div></div>
+            <div class="cell"><div class="label">You deposit</div><div class="num" id="depOut">-</div></div>
+            <div class="cell"><div class="label">Interest earned</div><div class="num" id="intOut">-</div></div>
+            <div class="cell"><div class="label">Weekly equivalent</div><div class="num" id="weekOut">-</div></div>
+          </div>
+          <div class="chart-wrap" style="margin-top:16px;">
+            <svg id="chart" width="100%" height="220" viewBox="0 0 600 220" role="img" aria-label="Savings growth chart"></svg>
+            <p style="font-size:12px; color: var(--text-muted); margin:6px 0 0;"><span style="color:var(--primary);">&#9632;</span> Your deposits &nbsp; <span style="color:#f59e0b;">&#9632;</span> Interest</p>
+          </div>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h2>Common Savings Goals</h2>
+          <ul>
+            <li><strong>Emergency fund:</strong> 3 to 6 months of essential spending</li>
+            <li><strong>House deposit:</strong> often 5% to 20% of the price, plus closing costs or stamp duty</li>
+            <li><strong>Car:</strong> a 20% down payment keeps the loan smaller</li>
+            <li><strong>Holiday or gifts:</strong> divide by the months left so it is paid in cash</li>
+            <li><strong>50/30/20 rule:</strong> 50% needs, 30% wants, 20% savings and debt repayment</li>
+          </ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Interest is compounded monthly from the APY you enter, with deposits at the end of each month. Savings rates change; this is an estimate.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+<p>A goal without a monthly number tends to stay a wish. "Save 10,000 for a deposit" feels huge; "save 370 a month for two years" is a standing order you can set up today. This calculator turns any goal into that monthly figure, counts what you have already saved, and shows how much of the final pot comes from interest.</p>
+
+      <h2>How This Calculator Works</h2>
+      <ol class="steps">
+        <li><strong>Choose a mode:</strong> Find the monthly saving needed for a deadline, or find out when you reach the goal with a fixed monthly amount.</li>
+        <li><strong>Enter your goal:</strong> Type the target amount and pick dollars or pounds.</li>
+        <li><strong>Add what you have:</strong> Enter any amount already saved toward the goal.</li>
+        <li><strong>Add the interest rate:</strong> Enter the APY of your savings account, or 0 if the money is not earning interest.</li>
+        <li><strong>Set the deadline or monthly amount:</strong> Enter the number of months or a target date, or how much you can save each month.</li>
+        <li><strong>Read the plan:</strong> See the monthly or weekly saving, the date you reach the goal, your deposits, interest earned and a growth chart.</li>
+      </ol>
+
+      <h2>The Formulas</h2>
+      <ul>
+        <li><strong>Monthly rate</strong> i = (1 + APY)^(1/12) - 1</li>
+        <li><strong>Future value</strong> = S x (1 + i)^n + M x ((1 + i)^n - 1) / i</li>
+        <li><strong>Monthly saving needed</strong> M = (Goal - S x (1 + i)^n) x i / ((1 + i)^n - 1)</li>
+        <li><strong>Without interest</strong> M = (Goal - S) / n</li>
+      </ul>
+      <p>S is the amount already saved, n the number of months and M the monthly deposit.</p>
+      <p>Example: a $10,000 goal in 24 months with $1,000 already saved. With no interest you need ($10,000 - $1,000) / 24 = $375 a month. At 4 percent APY you need about $358 a month, because interest adds roughly $410 over the two years.</p>
+
+      <h2>Monthly Saving Needed (No Starting Balance, 4% APY)</h2>
+      <div style="overflow-x:auto;">
+      <table class="conv-table" id="goalTable">
+        <thead><tr><th>Goal</th><th>12 months</th><th>24 months</th><th>36 months</th><th>60 months</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      </div>
+
+      <h2>Where to Keep the Money</h2>
+      <ul>
+        <li><strong>US:</strong> high-yield savings accounts, money market accounts and short-term CDs or Treasury bills suit goals within a few years. Deposits at FDIC-insured banks are covered up to $250,000 per depositor, per bank, per ownership category.</li>
+        <li><strong>UK:</strong> easy-access savings accounts, fixed-rate bonds and cash ISAs. Savers can put up to &pound;20,000 a year into ISAs, and the FSCS protects up to &pound;120,000 per person per banking group from 1 December 2025.</li>
+        <li><strong>Long-term goals:</strong> for goals more than about five years away, such as retirement, investing may suit better. See the <a href="401k-calculator">401(k) Calculator</a> or the <a href="compound-interest-visual">Compound Interest Visual</a>.</li>
+      </ul>
+
+      <h2>Tips to Hit the Goal</h2>
+      <ul>
+        <li>Set up an automatic transfer on payday so the money moves before you can spend it.</li>
+        <li>Keep goal money in a separate account with a clear name.</li>
+        <li>Pay off high-interest credit card debt first. Saving at 4 percent while paying 22 percent on a card loses money. The <a href="credit-card-payoff-calculator">Credit Card Payoff Calculator</a> helps plan that.</li>
+        <li>Put windfalls such as tax refunds and bonuses straight into the goal, then rerun the calculator to see how much sooner you get there.</li>
+      </ul>
+
+      <h2>Read the Guide</h2>
+      <p>Interest on savings grows the same way investments do, only more slowly. <a href="../blog/compound-interest-8th-wonder-explained">Compound Interest Explained</a> shows the maths, and <a href="../blog/401k-vs-roth-ira-2026-comparison">401(k) vs Roth IRA 2026</a> covers the long-term accounts for retirement goals.</p>
+      <p>For the savings formula with and without interest, worked examples and the 50/30/20 rule, read <a href="../blog/how-much-to-save-each-month">How Much Should You Save Each Month to Reach Your Goal?</a></p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="compound-interest">Compound Interest Calculator</a> - growth with regular contributions</li>
+        <li><a href="compound-interest-visual">Compound Interest Visual</a> - year-by-year growth chart</li>
+        <li><a href="401k-calculator">401(k) Calculator</a> - retirement savings projection</li>
+        <li><a href="credit-card-payoff-calculator">Credit Card Payoff Calculator</a> - clear debt before saving</li>
+        <li><a href="hourly-to-salary-calculator">Hourly to Salary Calculator</a> - what your pay is per month</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How much should I save each month?</h3>
+      <p>Divide what you still need by the months until your deadline, then let interest reduce it a little. To save $10,000 in two years with $1,000 already saved, you need $375 a month with no interest or about $358 a month at 4 percent APY.</p>
+      <h3>How long will it take to reach my savings goal?</h3>
+      <p>Switch to When will I reach my goal and enter what you can save each month. Saving $400 a month toward $10,000 with $1,000 already saved and 4 percent APY takes 22 months.</p>
+      <h3>How big should an emergency fund be?</h3>
+      <p>A common guideline is 3 to 6 months of essential expenses such as rent or mortgage, food, utilities, insurance and minimum debt payments. Self-employed people or single-income households often aim for the higher end.</p>
+      <h3>What is APY?</h3>
+      <p>Annual percentage yield is the yearly return including the effect of compounding. A 4 percent APY means $1,000 grows to $1,040 over a year if left alone. In the UK the equivalent is AER, the annual equivalent rate.</p>
+      <h3>Does the calculator account for tax on interest?</h3>
+      <p>No. Interest is shown before tax. In the US savings interest is taxed as ordinary income. In the UK the Personal Savings Allowance lets basic-rate taxpayers earn &pound;1,000 of interest a year tax free (&pound;500 for higher-rate taxpayers), and interest inside a cash ISA is tax free.</p>
+      <h3>What is the 50/30/20 rule?</h3>
+      <p>A simple budget split: 50 percent of take-home pay for needs, 30 percent for wants and 20 percent for savings and extra debt payments. It is a starting point, not a strict rule.</p>
+      <h3>Is my data stored?</h3>
+      <p>No. Everything runs in your browser and nothing is sent to a server.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h2>Toolfrnd</h2>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h2>US &amp; UK Finance</h2>
+        <ul>
+          <li><a href="us-paycheck-calculator">US Paycheck</a></li>
+          <li><a href="us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="401k-calculator">401(k) Retirement</a></li>
+          <li><a href="auto-loan-calculator">US Auto Loan</a></li>
+          <li><a href="crypto-tax-calculator">Crypto Tax 2026</a></li>
+          <li><a href="us-sales-tax-calculator">US Sales Tax</a></li>
+          <li><a href="uk-salary-calculator">UK Salary</a></li>
+          <li><a href="uk-stamp-duty-calculator">UK Stamp Duty</a></li>
+          <li><a href="uk-vat-calculator">UK VAT</a></li>
+        </ul>
+        <h2>Health</h2>
+        <ul>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="health-metrics-hub">Health Metrics Hub</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="pregnancy-due-date-calculator">Pregnancy Due Date</a></li>
+          <li><a href="ovulation-calculator">Ovulation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Money &amp; Pay</h2>
+        <ul>
+          <li><a href="hourly-to-salary-calculator">Hourly to Salary</a></li>
+          <li><a href="time-card-calculator">Time Card</a></li>
+          <li><a href="credit-card-payoff-calculator">Credit Card Payoff</a></li>
+          <li><a href="savings-goal-calculator">Savings Goal</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="compound-interest-visual">Compound Interest Visual</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+        <h2>Dates &amp; School</h2>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="days-until">Days Until</a></li>
+          <li><a href="gpa-calculator">GPA Calculator</a></li>
+          <li><a href="grade-calculator">Grade Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developer</h2>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+        <h2>Converters</h2>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PDF &amp; Image</h2>
+        <ul>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+        <h2>Text &amp; Generators</h2>
+        <ul>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code Generator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" role="group" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+let mode = 'monthly', cur = '$';
+  const $ = id => document.getElementById(id);
+  const money = n => cur + n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  const money0 = n => cur + Math.round(n).toLocaleString('en-US');
+  const yrs = m => { const y = Math.floor(m / 12), r = m % 12; return ((y ? y + (y === 1 ? ' year ' : ' years ') : '') + (r || !y ? r + (r === 1 ? ' month' : ' months') : '')).trim(); };
+  const monthLabel = n => { const d = new Date(); d.setDate(1); d.setMonth(d.getMonth() + n); return d.toLocaleDateString('en-US', { month: 'long', year: 'numeric' }); };
+  function setActive(ids, on) { ids.forEach(id => $(id).classList.toggle('active', id === on)); }
+  $('modeMonthly').addEventListener('click', () => { mode = 'monthly'; setActive(['modeMonthly','modeTime'], 'modeMonthly'); $('monthsField').style.display = ''; $('dateField').style.display = ''; $('saveField').style.display = 'none'; calc(); });
+  $('modeTime').addEventListener('click', () => { mode = 'time'; setActive(['modeMonthly','modeTime'], 'modeTime'); $('monthsField').style.display = 'none'; $('dateField').style.display = 'none'; $('saveField').style.display = ''; calc(); });
+  $('curUsd').addEventListener('click', () => { cur = '$'; setActive(['curUsd','curGbp'], 'curUsd'); calc(); });
+  $('curGbp').addEventListener('click', () => { cur = '£'; setActive(['curUsd','curGbp'], 'curGbp'); calc(); });
+  $('dateInput').addEventListener('input', () => {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec($('dateInput').value);
+    if (!m) return;
+    const now = new Date();
+    const n = (+m[1] - now.getFullYear()) * 12 + (+m[2] - 1 - now.getMonth()) - (+m[3] < now.getDate() ? 1 : 0);
+    if (n >= 1) $('monthsInput').value = n;
+    calc();
+  });
+
+  const monthlyRate = apy => Math.pow(1 + apy / 100, 1 / 12) - 1;
+  function needed(goal, start, i, n) {
+    const g = Math.pow(1 + i, n);
+    const rest = goal - start * g;
+    if (rest <= 0) return 0;
+    return i === 0 ? rest / n : rest * i / (g - 1);
+  }
+
+  function drawChart(series) {
+    const W = 600, H = 220, L = 50, B = 24, T = 10;
+    const max = Math.max(...series.map(p => p.bal), 1);
+    const n = series.length - 1 || 1;
+    const x = k => L + (W - L - 10) * k / n, y = v => H - B - (H - B - T) * v / max;
+    const area = key => 'M' + x(0) + ',' + y(0) + series.map((p, k) => 'L' + x(k) + ',' + y(p[key])).join('') + 'L' + x(n) + ',' + y(0) + 'Z';
+    let svg = '<path d="' + area('bal') + '" fill="#f59e0b" opacity="0.85"/><path d="' + area('dep') + '" fill="var(--primary)" opacity="0.9"/>';
+    for (let k = 0; k <= 4; k++) { const v = max * k / 4; svg += '<line x1="' + L + '" x2="' + (W - 10) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--border)"/><text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" font-size="11" text-anchor="end" fill="var(--text-muted)">' + money0(v) + '</text>'; }
+    svg += '<text x="' + L + '" y="' + (H - 6) + '" font-size="11" fill="var(--text-muted)">Now</text><text x="' + (W - 10) + '" y="' + (H - 6) + '" font-size="11" text-anchor="end" fill="var(--text-muted)">Month ' + n + '</text>';
+    $('chart').innerHTML = svg;
+  }
+
+  function calc() {
+    const goal = parseFloat($('goalInput').value), start = Math.max(0, parseFloat($('startInput').value) || 0), apy = parseFloat($('rateInput').value) || 0;
+    const i = monthlyRate(Math.max(0, apy));
+    const ids = ['headOut','whenOut','depOut','intOut','weekOut'];
+    $('chart').innerHTML = '';
+    if (!(goal > 0)) { ids.forEach(id => $(id).textContent = '-'); return; }
+    let M, n;
+    if (mode === 'monthly') {
+      n = parseInt($('monthsInput').value, 10);
+      if (!(n >= 1)) { ids.forEach(id => $(id).textContent = '-'); return; }
+      M = needed(goal, start, i, n);
+      $('headLabel').textContent = 'Save each month';
+    } else {
+      M = parseFloat($('saveInput').value);
+      $('headLabel').textContent = 'Time to reach your goal';
+      if (!(M >= 0)) { ids.forEach(id => $(id).textContent = '-'); return; }
+      n = 0; let b = start;
+      while (b < goal - 0.005 && n < 1200) { b = b * (1 + i) + M; n++; }
+      if (b < goal - 0.005) { ids.forEach(id => $(id).textContent = '-'); $('headOut').textContent = 'Not within 100 years'; return; }
+    }
+    const series = [{ bal: start, dep: start }];
+    let bal = start, dep = start;
+    for (let k = 1; k <= n; k++) { bal = bal * (1 + i) + M; dep += M; series.push({ bal, dep }); }
+    $('headOut').textContent = mode === 'monthly' ? money(M) : (n === 0 ? 'Already reached' : yrs(n));
+    $('whenOut').textContent = n === 0 ? 'Now' : monthLabel(n);
+    $('depOut').textContent = money(dep);
+    $('intOut').textContent = money(Math.max(bal - dep, 0));
+    $('weekOut').textContent = money(M * 12 / 52);
+    drawChart(series);
+    const items = ['Mode: ' + (mode === 'monthly' ? 'Monthly saving needed' : 'Time to reach goal'), 'Goal: ' + money(goal), 'Already saved: ' + money(start), 'Interest rate (APY): ' + apy + '%', mode === 'monthly' ? 'Months: ' + n : 'Monthly saving: ' + money(M)];
+    $('printInputsList').innerHTML = items.map(x => '<li>' + x + '</li>').join('');
+    $('printCalcDate').textContent = 'Calculated: ' + new Date().toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+    buildTable();
+  }
+  function buildTable() {
+    const i = monthlyRate(4);
+    $('goalTable').querySelector('tbody').innerHTML = [1000, 5000, 10000, 20000, 50000].map(g => '<tr><td>' + money0(g) + '</td>' + [12, 24, 36, 60].map(n => '<td>' + money0(needed(g, 0, i, n)) + '</td>').join('') + '</tr>').join('');
+  }
+  ['goalInput','startInput','rateInput','monthsInput','saveInput'].forEach(id => $(id).addEventListener('input', calc));
+  calc();
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

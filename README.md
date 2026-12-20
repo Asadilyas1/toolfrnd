@@ -1,4 +1,4 @@
-# Toolfrnd - 47+ Free Browser-Based Online Tools
+# Toolfrnd - 55+ Free Browser-Based Online Tools
 
 > No signup. No tracking. No uploads. Everything runs in your browser.
 
@@ -18,7 +18,7 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - **Free forever** - no premium tier, no watermarks, no limits
 - **Open source** - audit the code yourself
 
-## Tools Included (47+)
+## Tools Included (55+)
 
 ### Calculators
 - [Age Calculator](https://toolfrnd.com/tools/age-calculator) - Exact age in years, months, days, hours
@@ -32,6 +32,15 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - [Discount Calculator](https://toolfrnd.com/tools/discount-calculator)
 - [Date Difference Calculator](https://toolfrnd.com/tools/date-difference)
 - [Tip Calculator](https://toolfrnd.com/tools/tip-calculator) - US, UK, EU standards
+- [Days Until](https://toolfrnd.com/tools/days-until) - Live countdown to any date or holiday, share link
+
+### Pay, Debt & Savings (NEW in v1.3.0)
+- [Hourly to Salary Calculator](https://toolfrnd.com/tools/hourly-to-salary-calculator) - Hourly to yearly, monthly, bi-weekly, and back
+- [Time Card Calculator](https://toolfrnd.com/tools/time-card-calculator) - Weekly hours, federal and California overtime
+- [Credit Card Payoff Calculator](https://toolfrnd.com/tools/credit-card-payoff-calculator) - Months to debt free, avalanche vs snowball
+- [Savings Goal Calculator](https://toolfrnd.com/tools/savings-goal-calculator) - Monthly saving needed for any goal
+- [US Sales Tax Calculator](https://toolfrnd.com/tools/us-sales-tax-calculator) - 2026 rates for all 50 states + DC
+- [UK VAT Calculator](https://toolfrnd.com/tools/uk-vat-calculator) - Add or remove 20%, 5%, 0% VAT
 
 ### US Finance & Tax Tools (NEW)
 - [US Mortgage Calculator](https://toolfrnd.com/tools/us-mortgage-calculator) - PITI with PMI, HOA, amortization
@@ -48,6 +57,7 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 ### Health & Fitness (NEW additions)
 - [Health Metrics Hub](https://toolfrnd.com/tools/health-metrics-hub) - BMI + BMR + TDEE + Macros all-in-one
 - [Pregnancy Due Date Calculator](https://toolfrnd.com/tools/pregnancy-due-date-calculator) - LMP, conception, IVF, ultrasound
+- [Ovulation Calculator](https://toolfrnd.com/tools/ovulation-calculator) - Ovulation day, fertile window, next 3 cycles
 
 ### Education (NEW)
 - [GPA Calculator](https://toolfrnd.com/tools/gpa-calculator) - US 4.0 scale, weighted AP/Honors, cumulative
@@ -84,6 +94,14 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - [YouTube Thumbnail Downloader](https://toolfrnd.com/tools/youtube-thumbnail)
 
 ### Blog
+- [Hourly to Salary Table 2026](https://toolfrnd.com/blog/hourly-to-salary-table) - $10 to $100 an hour (NEW in v1.3.0)
+- [How to Calculate VAT in the UK](https://toolfrnd.com/blog/how-to-calculate-vat-uk) - add, remove, reverse VAT (NEW in v1.3.0)
+- [Sales Tax by State 2026](https://toolfrnd.com/blog/sales-tax-by-state) - all 50 states and DC (NEW in v1.3.0)
+- [How to Calculate Overtime Pay](https://toolfrnd.com/blog/how-to-calculate-overtime-pay) - federal and California rules (NEW in v1.3.0)
+- [How to Count Days Between Dates](https://toolfrnd.com/blog/how-to-count-days-between-dates) - inclusive vs exclusive (NEW in v1.3.0)
+- [Debt Avalanche vs Snowball](https://toolfrnd.com/blog/debt-avalanche-vs-snowball) - same cards, both methods (NEW in v1.3.0)
+- [Ovulation and Fertile Window Guide](https://toolfrnd.com/blog/ovulation-fertile-window-guide) - NHS and ACOG based (NEW in v1.3.0)
+- [How Much to Save Each Month](https://toolfrnd.com/blog/how-much-to-save-each-month) - savings goal math (NEW in v1.3.0)
 - [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026) - PITI, amortization, PMI
 - [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa) - IRS brackets + worked examples
 - [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide) - Income tax, NI, pension, student loans
@@ -133,9 +151,9 @@ toolfrnd/
 │   └── asad-ilyas.html     # Author bio
 ├── blog/
 │   ├── index.html          # Blog index
-│   └── *.html              # 19 blog posts
+│   └── *.html              # 27 blog posts
 ├── tools/
-│   └── *.html              # 47 tool pages
+│   └── *.html              # 55 tool pages
 └── assets/
     ├── css/style.css       # Single stylesheet
     ├── js/consent.js       # GDPR consent management

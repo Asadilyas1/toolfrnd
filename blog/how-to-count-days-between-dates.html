@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Count Days Between Dates (Inclusive or Not)</title>
+<meta name="description" content="How to count days between two dates: inclusive vs exclusive, business days, leap years, Excel DATEDIF and NETWORKDAYS formulas, and a 2027 key dates table.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/blog/how-to-count-days-between-dates">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Count Days Between Dates (Inclusive or Not)">
+<meta property="og:description" content="How to count days between two dates: inclusive vs exclusive, business days, leap years, Excel DATEDIF and NETWORKDAYS formulas, and a 2027 key dates table.">
+<meta property="og:url" content="https://toolfrnd.com/blog/how-to-count-days-between-dates">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Count Days Between Dates: Inclusive, Exclusive and Business Days","description":"How to count days between two dates: inclusive vs exclusive, business days, leap years, Excel DATEDIF and NETWORKDAYS formulas, and a 2027 key dates table.","image":"https://toolfrnd.com/assets/images/og-image.png","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","logo":{"@type":"ImageObject","url":"https://toolfrnd.com/assets/images/logo.svg"}},"datePublished":"2026-12-20T09:00:00+00:00","dateModified":"2026-12-20T09:00:00+00:00","mainEntityOfPage":"https://toolfrnd.com/blog/how-to-count-days-between-dates","articleSection":"Dates","inLanguage":"en-US"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://toolfrnd.com/blog/"},{"@type":"ListItem","position":3,"name":"Count Days Between Dates","item":"https://toolfrnd.com/blog/how-to-count-days-between-dates"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do you count the first day when counting days between dates?","acceptedAnswer":{"@type":"Answer","text":"Usually not. The standard method subtracts the start date from the end date, which counts the end date but not the start date. If you need to include both days, add one to the result."}},{"@type":"Question","name":"How many days are between 1 March and 31 March?","acceptedAnswer":{"@type":"Answer","text":"There are 30 days between them if you do not count the start date, and 31 days if you count both dates. In 2027 the range also contains 23 weekdays."}},{"@type":"Question","name":"How do I count business days between two dates?","acceptedAnswer":{"@type":"Answer","text":"Count the weekdays (Monday to Friday) in the range and subtract any public holidays that fall on a weekday. In Excel or Google Sheets, =NETWORKDAYS(start, end, holidays) does this and counts both end dates."}},{"@type":"Question","name":"Is 2027 a leap year?","acceptedAnswer":{"@type":"Answer","text":"No. 2027 has 365 days. The next leap year is 2028, which will have a 29 February."}},{"@type":"Question","name":"What is the Excel formula for days between dates?","acceptedAnswer":{"@type":"Answer","text":"Subtract the dates: =B1-A1, where A1 is the start date and B1 is the end date. You can also use =DATEDIF(A1,B1,\"d\"). Add 1 if you want to count both dates."}}]}
+</script>
+<style>
+  .conv-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .conv-table th, .conv-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  .conv-table th { background: var(--bg); font-weight: 600; }
+</style>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<meta name="theme-color" content="#6366f1">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'G-3G2Q1L6P9K');</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>US &amp; UK Finance</h4>
+            <a href="../tools/us-paycheck-calculator">US Paycheck</a>
+            <a href="../tools/us-mortgage-calculator">US Mortgage</a>
+            <a href="../tools/401k-calculator">401(k) Retirement</a>
+            <a href="../tools/auto-loan-calculator">US Auto Loan</a>
+            <a href="../tools/crypto-tax-calculator">Crypto Tax 2026</a>
+            <a href="../tools/us-sales-tax-calculator">US Sales Tax</a>
+            <a href="../tools/uk-salary-calculator">UK Salary</a>
+            <a href="../tools/uk-stamp-duty-calculator">UK Stamp Duty</a>
+            <a href="../tools/uk-vat-calculator">UK VAT</a>
+            <h4>Health</h4>
+            <a href="../tools/bmi-calculator">BMI Calculator</a>
+            <a href="../tools/health-metrics-hub">Health Metrics Hub</a>
+            <a href="../tools/calorie-calculator">Calorie Calculator</a>
+            <a href="../tools/water-intake">Water Intake</a>
+            <a href="../tools/pregnancy-due-date-calculator">Pregnancy Due Date</a>
+            <a href="../tools/ovulation-calculator">Ovulation</a>
+          </div>
+          <div class="mega-col">
+            <h4>Money &amp; Pay</h4>
+            <a href="../tools/hourly-to-salary-calculator">Hourly to Salary</a>
+            <a href="../tools/time-card-calculator">Time Card</a>
+            <a href="../tools/credit-card-payoff-calculator">Credit Card Payoff</a>
+            <a href="../tools/savings-goal-calculator">Savings Goal</a>
+            <a href="../tools/loan-calculator">Loan EMI</a>
+            <a href="../tools/sip-calculator">SIP Calculator</a>
+            <a href="../tools/compound-interest">Compound Interest</a>
+            <a href="../tools/compound-interest-visual">Compound Interest Visual</a>
+            <a href="../tools/percentage-calculator">Percentage</a>
+            <a href="../tools/discount-calculator">Discount</a>
+            <a href="../tools/tip-calculator">Tip Calculator</a>
+            <h4>Dates &amp; School</h4>
+            <a href="../tools/age-calculator">Age Calculator</a>
+            <a href="../tools/date-difference">Date Difference</a>
+            <a href="../tools/days-until">Days Until</a>
+            <a href="../tools/gpa-calculator">GPA Calculator</a>
+            <a href="../tools/grade-calculator">Grade Calculator</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer</h4>
+            <a href="../tools/base64-encoder">Base64 Encoder</a>
+            <a href="../tools/jwt-decoder">JWT Decoder</a>
+            <a href="../tools/uuid-generator">UUID Generator</a>
+            <a href="../tools/hash-generator">Hash Generator</a>
+            <a href="../tools/timestamp-converter">Timestamp Converter</a>
+            <a href="../tools/regex-tester">Regex Tester</a>
+            <a href="../tools/json-formatter">JSON Formatter</a>
+            <a href="../tools/css-gradient">CSS Gradient</a>
+            <h4>Converters</h4>
+            <a href="../tools/cm-to-inches">cm to inches</a>
+            <a href="../tools/kg-to-lbs">kg to lbs</a>
+            <a href="../tools/celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="../tools/feet-to-meters">Feet to Meters</a>
+            <a href="../tools/unit-converter">Unit Converter</a>
+          </div>
+          <div class="mega-col">
+            <h4>PDF &amp; Image</h4>
+            <a href="../tools/jpg-to-pdf">JPG to PDF</a>
+            <a href="../tools/pdf-to-jpg">PDF to JPG</a>
+            <a href="../tools/image-compressor">Image Compressor</a>
+            <a href="../tools/image-resizer">Image Resizer</a>
+            <a href="../tools/youtube-thumbnail">YouTube Thumbnail</a>
+            <h4>Text &amp; Generators</h4>
+            <a href="../tools/word-counter">Word Counter</a>
+            <a href="../tools/case-converter">Case Converter</a>
+            <a href="../tools/lorem-ipsum">Lorem Ipsum</a>
+            <a href="../tools/fancy-text-generator">Fancy Text</a>
+            <a href="../tools/password-generator">Password Generator</a>
+            <a href="../tools/qr-generator">QR Code Generator</a>
+          </div>
+        </div>
+      </div>
+      <a href="./">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="./">Blog</a> &rsaquo; Count Days Between Dates</div>
+
+    <div class="tool-header">
+      <h1>How to Count Days Between Dates: Inclusive, Exclusive and Business Days</h1>
+      <p>Why two people can count the same date range and get different answers, and how to get the right number for deadlines, notice periods and countdowns.</p>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Published:</strong> 20 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item"><strong>Updated:</strong> 20 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 6 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Dates</span>
+    </div>
+
+    <div class="author-byline"><div class="avatar">AI</div><div class="meta"><span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span><span class="role">Founder, Toolfrnd</span></div></div>
+
+    <article class="article">
+      <p>How many days are there from 1 March to 31 March? Thirty, or thirty-one? Both answers are correct, depending on whether you count the first day. Date counting causes real problems in contracts, notice periods, visa stays and project plans, so it helps to know exactly which method you are using. This guide covers the three common ways to count, how leap years affect them, and the spreadsheet formulas that do it for you.</p>
+
+      <h2>Exclusive Counting (the Default)</h2>
+      <p>Most calculators, spreadsheets and programming languages subtract one date from the other. That gives the number of days <strong>between</strong> the dates, counting the end date but not the start date.</p>
+      <ul>
+        <li>1 March 2027 to 31 March 2027 = <strong>30 days</strong></li>
+        <li>Today to tomorrow = 1 day</li>
+      </ul>
+      <p>This is the right method for questions like "how many days until my trip?" or "how long ago was that?" It matches how age and elapsed time work: a baby born yesterday is one day old.</p>
+
+      <h2>Inclusive Counting</h2>
+      <p>Inclusive counting includes both the start date and the end date, so it is the exclusive count plus one.</p>
+      <ul>
+        <li>1 March 2027 to 31 March 2027 inclusive = <strong>31 days</strong></li>
+        <li>A hotel booking from Monday to Wednesday covers 3 calendar days but only 2 nights.</li>
+      </ul>
+      <p>Use inclusive counting when every calendar day in the range matters: a 31-day medication course, a "valid for 90 days including today" offer, or counting how many days of a month someone worked. Legal and immigration rules each define their own method, so always read how the specific rule counts.</p>
+
+      <h2>Business Days (Weekdays)</h2>
+      <p>Business days skip Saturdays and Sundays, and often public holidays too. March 2027 starts on a Monday and has 23 weekdays, so 1 to 31 March inclusive is 23 business days. If a public holiday falls on a weekday in the range, subtract it as well.</p>
+      <p>Watch the wording "within 5 business days". It usually means you start counting from the next business day, not the day the clock starts. A notice received on a Friday with 5 business days to respond is usually due the following Friday.</p>
+
+      <h2>Leap Years</h2>
+      <p>A leap year has 366 days, with 29 February added. The rule is:</p>
+      <ul>
+        <li>A year divisible by 4 is a leap year,</li>
+        <li>except a year divisible by 100, which is not,</li>
+        <li>except a year divisible by 400, which is.</li>
+      </ul>
+      <p>So 2000 was a leap year, 2100 will not be, and the next leap year is 2028. Any range that crosses 29 February 2028 has one more day than the same range in 2027. If you count by hand using "30 days hath September", remember February.</p>
+
+      <h2>Counting Months and Years</h2>
+      <p>Months have different lengths, so "3 months" is not a fixed number of days. From 31 January, one month later is usually taken as the last day of February. Most tools count months by calendar date: 15 January to 15 April is 3 months, whatever the number of days. When a contract says "90 days", count days, not months.</p>
+
+      <h2>Spreadsheet Formulas</h2>
+      <p>With the start date in A1 and the end date in B1, these work in Excel and Google Sheets:</p>
+      <ul>
+        <li><strong>Days between (exclusive):</strong> =B1-A1 (format the cell as a number)</li>
+        <li><strong>Days inclusive:</strong> =B1-A1+1</li>
+        <li><strong>Days, months or years:</strong> =DATEDIF(A1,B1,"d"), =DATEDIF(A1,B1,"m"), =DATEDIF(A1,B1,"y")</li>
+        <li><strong>Business days (inclusive of both ends):</strong> =NETWORKDAYS(A1,B1)</li>
+        <li><strong>Business days minus holidays:</strong> =NETWORKDAYS(A1,B1,H1:H10), with your holiday dates in H1:H10</li>
+        <li><strong>Date N business days later:</strong> =WORKDAY(A1,10)</li>
+      </ul>
+      <p>Note that NETWORKDAYS counts both the start and end date if they are weekdays, while =B1-A1 does not count the start date. Mixing the two is a common source of off-by-one errors.</p>
+
+      <h2>Key Dates in 2027</h2>
+      <p>2027 is not a leap year, so it has 365 days and 261 weekdays. Day of year counts 1 January as day 1.</p>
+      <table class="conv-table">
+        <thead><tr><th>Date</th><th>Day</th><th>Day of year</th><th>Days left in 2027 after it</th></tr></thead>
+        <tbody>
+          <tr><td>New Year's Day, 1 Jan</td><td>Friday</td><td>1</td><td>364</td></tr>
+          <tr><td>Valentine's Day, 14 Feb</td><td>Sunday</td><td>45</td><td>320</td></tr>
+          <tr><td>Easter Sunday, 28 Mar</td><td>Sunday</td><td>87</td><td>278</td></tr>
+          <tr><td>Mother's Day (US), 9 May</td><td>Sunday</td><td>129</td><td>236</td></tr>
+          <tr><td>Memorial Day (US), 31 May</td><td>Monday</td><td>151</td><td>214</td></tr>
+          <tr><td>Independence Day (US), 4 Jul</td><td>Sunday</td><td>185</td><td>180</td></tr>
+          <tr><td>Labor Day (US), 6 Sep</td><td>Monday</td><td>249</td><td>116</td></tr>
+          <tr><td>Halloween, 31 Oct</td><td>Sunday</td><td>304</td><td>61</td></tr>
+          <tr><td>Thanksgiving (US), 25 Nov</td><td>Thursday</td><td>329</td><td>36</td></tr>
+          <tr><td>Christmas Day, 25 Dec</td><td>Saturday</td><td>359</td><td>6</td></tr>
+        </tbody>
+      </table>
+      <p>For a live countdown to any of these, or to your own date, use <a href="../tools/days-until">Days Until</a>. It also shows the number of weekdays left and gives you a link you can share.</p>
+
+      <h2>Which Tool to Use</h2>
+      <ul>
+        <li><a href="../tools/days-until">Days Until</a>: a countdown from today to one date, with weekdays.</li>
+        <li><a href="../tools/date-difference">Date Difference Calculator</a>: the gap between any two dates in days, weeks, months and years.</li>
+        <li><a href="../tools/age-calculator">Age Calculator</a>: exact age in years, months and days.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>Do you count the first day when counting days between dates?</h3>
+      <p>Usually not. The standard method subtracts the start date from the end date, which counts the end date but not the start date. If you need to include both days, add one to the result.</p>
+      <h3>How many days are between 1 March and 31 March?</h3>
+      <p>There are 30 days between them if you do not count the start date, and 31 days if you count both dates. In 2027 the range also contains 23 weekdays.</p>
+      <h3>How do I count business days between two dates?</h3>
+      <p>Count the weekdays (Monday to Friday) in the range and subtract any public holidays that fall on a weekday. In Excel or Google Sheets, =NETWORKDAYS(start, end, holidays) does this and counts both end dates.</p>
+      <h3>Is 2027 a leap year?</h3>
+      <p>No. 2027 has 365 days. The next leap year is 2028, which will have a 29 February.</p>
+      <h3>What is the Excel formula for days between dates?</h3>
+      <p>Subtract the dates: =B1-A1, where A1 is the start date and B1 is the end date. You can also use =DATEDIF(A1,B1,"d"). Add 1 if you want to count both dates.</p>
+
+      <h2>Related Reading</h2>
+      <ul>
+        <li><a href="../tools/days-until">Days Until</a> - countdown to any date</li>
+        <li><a href="../tools/date-difference">Date Difference Calculator</a> - days between two dates</li>
+        <li><a href="../tools/age-calculator">Age Calculator</a> - exact age today</li>
+        <li><a href="ovulation-fertile-window-guide">Ovulation and Fertile Window Guide</a> - counting cycle days</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h2>Toolfrnd</h2>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h2>US &amp; UK Finance</h2>
+        <ul>
+          <li><a href="../tools/us-paycheck-calculator">US Paycheck</a></li>
+          <li><a href="../tools/us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="../tools/401k-calculator">401(k) Retirement</a></li>
+          <li><a href="../tools/auto-loan-calculator">US Auto Loan</a></li>
+          <li><a href="../tools/crypto-tax-calculator">Crypto Tax 2026</a></li>
+          <li><a href="../tools/us-sales-tax-calculator">US Sales Tax</a></li>
+          <li><a href="../tools/uk-salary-calculator">UK Salary</a></li>
+          <li><a href="../tools/uk-stamp-duty-calculator">UK Stamp Duty</a></li>
+          <li><a href="../tools/uk-vat-calculator">UK VAT</a></li>
+        </ul>
+        <h2>Health</h2>
+        <ul>
+          <li><a href="../tools/bmi-calculator">BMI Calculator</a></li>
+          <li><a href="../tools/health-metrics-hub">Health Metrics Hub</a></li>
+          <li><a href="../tools/calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="../tools/water-intake">Water Intake</a></li>
+          <li><a href="../tools/pregnancy-due-date-calculator">Pregnancy Due Date</a></li>
+          <li><a href="../tools/ovulation-calculator">Ovulation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Money &amp; Pay</h2>
+        <ul>
+          <li><a href="../tools/hourly-to-salary-calculator">Hourly to Salary</a></li>
+          <li><a href="../tools/time-card-calculator">Time Card</a></li>
+          <li><a href="../tools/credit-card-payoff-calculator">Credit Card Payoff</a></li>
+          <li><a href="../tools/savings-goal-calculator">Savings Goal</a></li>
+          <li><a href="../tools/loan-calculator">Loan EMI</a></li>
+          <li><a href="../tools/sip-calculator">SIP Calculator</a></li>
+          <li><a href="../tools/compound-interest">Compound Interest</a></li>
+          <li><a href="../tools/compound-interest-visual">Compound Interest Visual</a></li>
+          <li><a href="../tools/percentage-calculator">Percentage</a></li>
+          <li><a href="../tools/discount-calculator">Discount</a></li>
+          <li><a href="../tools/tip-calculator">Tip Calculator</a></li>
+        </ul>
+        <h2>Dates &amp; School</h2>
+        <ul>
+          <li><a href="../tools/age-calculator">Age Calculator</a></li>
+          <li><a href="../tools/date-difference">Date Difference</a></li>
+          <li><a href="../tools/days-until">Days Until</a></li>
+          <li><a href="../tools/gpa-calculator">GPA Calculator</a></li>
+          <li><a href="../tools/grade-calculator">Grade Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developer</h2>
+        <ul>
+          <li><a href="../tools/base64-encoder">Base64 Encoder</a></li>
+          <li><a href="../tools/jwt-decoder">JWT Decoder</a></li>
+          <li><a href="../tools/uuid-generator">UUID Generator</a></li>
+          <li><a href="../tools/hash-generator">Hash Generator</a></li>
+          <li><a href="../tools/timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="../tools/regex-tester">Regex Tester</a></li>
+          <li><a href="../tools/json-formatter">JSON Formatter</a></li>
+          <li><a href="../tools/css-gradient">CSS Gradient</a></li>
+        </ul>
+        <h2>Converters</h2>
+        <ul>
+          <li><a href="../tools/cm-to-inches">cm to inches</a></li>
+          <li><a href="../tools/kg-to-lbs">kg to lbs</a></li>
+          <li><a href="../tools/celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="../tools/feet-to-meters">Feet to Meters</a></li>
+          <li><a href="../tools/unit-converter">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PDF &amp; Image</h2>
+        <ul>
+          <li><a href="../tools/jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="../tools/pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="../tools/image-compressor">Image Compressor</a></li>
+          <li><a href="../tools/image-resizer">Image Resizer</a></li>
+          <li><a href="../tools/youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+        <h2>Text &amp; Generators</h2>
+        <ul>
+          <li><a href="../tools/word-counter">Word Counter</a></li>
+          <li><a href="../tools/case-converter">Case Converter</a></li>
+          <li><a href="../tools/lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="../tools/fancy-text-generator">Fancy Text</a></li>
+          <li><a href="../tools/password-generator">Password Generator</a></li>
+          <li><a href="../tools/qr-generator">QR Code Generator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" role="group" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>

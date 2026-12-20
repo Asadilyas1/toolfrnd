@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Days Until Calculator: Countdown to Any Date or Holiday</title>
+<meta name="description" content="How many days until Christmas, New Year, Easter or any date? Live countdown in days, hours and minutes, weekdays left and a share link. Free.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolfrnd.com/tools/days-until">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Days Until Calculator: Countdown to Any Date or Holiday">
+<meta property="og:description" content="How many days until Christmas, New Year, Easter or any date? Live countdown in days, hours and minutes, weekdays left and a share link. Free.">
+<meta property="og:url" content="https://toolfrnd.com/tools/days-until">
+<meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Toolfrnd">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Days Until Countdown Calculator","url":"https://toolfrnd.com/tools/days-until","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","datePublished":"2026-12-20","dateModified":"2026-12-20","softwareVersion":"1.0.0","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Days Until","item":"https://toolfrnd.com/tools/days-until"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HowTo","name":"How to Count the Days Until a Date","description":"Count the days, weeks and weekdays left until any date or holiday.","totalTime":"PT30S","step":[{"@type":"HowToStep","position":1,"name":"Pick an event","text":"Choose a holiday from the list, or pick any date in the date box."},{"@type":"HowToStep","position":2,"name":"Name it","text":"Optionally type a name such as a birthday, exam or trip."},{"@type":"HowToStep","position":3,"name":"Read the countdown","text":"See the days left, a live days, hours, minutes and seconds timer, weeks and days, and the number of weekdays in between."},{"@type":"HowToStep","position":4,"name":"Share it","text":"Click Copy share link to send a link that opens the same countdown."}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":[".tool-header p",".article h2",".article h3",".article p:first-of-type"]}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How many days until Christmas?","acceptedAnswer":{"@type":"Answer","text":"Choose Christmas Day in the list and the calculator shows the exact number of days left from today, with a live countdown. Christmas Day 2027 falls on a Saturday."}},{"@type":"Question","name":"Does the count include today?","acceptedAnswer":{"@type":"Answer","text":"No. The count is the number of days from today to the event, so tomorrow is 1 day away. If you want to include both today and the event day, add 1 to the result."}},{"@type":"Question","name":"When is Easter in 2027?","acceptedAnswer":{"@type":"Answer","text":"Easter Sunday 2027 is on 28 March. Good Friday is 26 March and Easter Monday is 29 March. Easter is the first Sunday after the ecclesiastical full moon that falls on or after 21 March."}},{"@type":"Question","name":"When is Thanksgiving in 2027?","acceptedAnswer":{"@type":"Answer","text":"US Thanksgiving is always the fourth Thursday in November. In 2027 it falls on Thursday 25 November."}},{"@type":"Question","name":"How do I share a countdown?","acceptedAnswer":{"@type":"Answer","text":"Click Copy share link. The link contains the date and name, for example days-until?date=2027-06-12, and opens the same countdown on any device. Nothing is stored on a server."}},{"@type":"Question","name":"Does it count working days?","acceptedAnswer":{"@type":"Answer","text":"Yes, the Weekdays in between figure counts Monday to Friday days after today and before the event. Public holidays are not removed, so subtract any that fall in the period."}},{"@type":"Question","name":"Is my data stored?","acceptedAnswer":{"@type":"Answer","text":"No. The countdown runs in your browser. The share link carries the date in the address only."}}]}
+</script>
+<style>
+  .conv-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .conv-table th, .conv-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  .conv-table th { background: var(--bg); font-weight: 600; }
+  table.schedule { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.schedule th, table.schedule td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  table.schedule th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; position: sticky; top: 0; z-index: 1; }
+  table.schedule th:first-child, table.schedule td:first-child { text-align: left; }
+  .schedule-wrap { max-height: 400px; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); margin-top: 12px; }
+  .chart-wrap { padding: 16px; background: var(--bg); border-radius: var(--radius-sm); border: 1px solid var(--border); }
+  .btn-row .btn.active { background: var(--primary); color: #fff; }
+</style>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+<link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
+<link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.svg">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="theme-color" content="#6366f1">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://www.google-analytics.com">
+<script defer src="/assets/js/consent.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3G2Q1L6P9K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-3G2Q1L6P9K');
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../" class="logo"><span class="logo-mark">T</span>Toolfrnd</a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="this.classList.toggle('open');document.querySelector('.main-nav').classList.toggle('open')"><span></span></button>
+    <nav class="main-nav">
+      <a href="../">Home</a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" aria-label="Tools menu" onclick="event.stopPropagation();this.parentElement.classList.toggle('open')">Tools</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>US &amp; UK Finance</h4>
+            <a href="us-paycheck-calculator">US Paycheck</a>
+            <a href="us-mortgage-calculator">US Mortgage</a>
+            <a href="401k-calculator">401(k) Retirement</a>
+            <a href="auto-loan-calculator">US Auto Loan</a>
+            <a href="crypto-tax-calculator">Crypto Tax 2026</a>
+            <a href="us-sales-tax-calculator">US Sales Tax</a>
+            <a href="uk-salary-calculator">UK Salary</a>
+            <a href="uk-stamp-duty-calculator">UK Stamp Duty</a>
+            <a href="uk-vat-calculator">UK VAT</a>
+            <h4>Health</h4>
+            <a href="bmi-calculator">BMI Calculator</a>
+            <a href="health-metrics-hub">Health Metrics Hub</a>
+            <a href="calorie-calculator">Calorie Calculator</a>
+            <a href="water-intake">Water Intake</a>
+            <a href="pregnancy-due-date-calculator">Pregnancy Due Date</a>
+            <a href="ovulation-calculator">Ovulation</a>
+          </div>
+          <div class="mega-col">
+            <h4>Money &amp; Pay</h4>
+            <a href="hourly-to-salary-calculator">Hourly to Salary</a>
+            <a href="time-card-calculator">Time Card</a>
+            <a href="credit-card-payoff-calculator">Credit Card Payoff</a>
+            <a href="savings-goal-calculator">Savings Goal</a>
+            <a href="loan-calculator">Loan EMI</a>
+            <a href="sip-calculator">SIP Calculator</a>
+            <a href="compound-interest">Compound Interest</a>
+            <a href="compound-interest-visual">Compound Interest Visual</a>
+            <a href="percentage-calculator">Percentage</a>
+            <a href="discount-calculator">Discount</a>
+            <a href="tip-calculator">Tip Calculator</a>
+            <h4>Dates &amp; School</h4>
+            <a href="age-calculator">Age Calculator</a>
+            <a href="date-difference">Date Difference</a>
+            <a href="days-until">Days Until</a>
+            <a href="gpa-calculator">GPA Calculator</a>
+            <a href="grade-calculator">Grade Calculator</a>
+          </div>
+          <div class="mega-col">
+            <h4>Developer</h4>
+            <a href="base64-encoder">Base64 Encoder</a>
+            <a href="jwt-decoder">JWT Decoder</a>
+            <a href="uuid-generator">UUID Generator</a>
+            <a href="hash-generator">Hash Generator</a>
+            <a href="timestamp-converter">Timestamp Converter</a>
+            <a href="regex-tester">Regex Tester</a>
+            <a href="json-formatter">JSON Formatter</a>
+            <a href="css-gradient">CSS Gradient</a>
+            <h4>Converters</h4>
+            <a href="cm-to-inches">cm to inches</a>
+            <a href="kg-to-lbs">kg to lbs</a>
+            <a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a>
+            <a href="feet-to-meters">Feet to Meters</a>
+            <a href="unit-converter">Unit Converter</a>
+          </div>
+          <div class="mega-col">
+            <h4>PDF &amp; Image</h4>
+            <a href="jpg-to-pdf">JPG to PDF</a>
+            <a href="pdf-to-jpg">PDF to JPG</a>
+            <a href="image-compressor">Image Compressor</a>
+            <a href="image-resizer">Image Resizer</a>
+            <a href="youtube-thumbnail">YouTube Thumbnail</a>
+            <h4>Text &amp; Generators</h4>
+            <a href="word-counter">Word Counter</a>
+            <a href="case-converter">Case Converter</a>
+            <a href="lorem-ipsum">Lorem Ipsum</a>
+            <a href="fancy-text-generator">Fancy Text</a>
+            <a href="password-generator">Password Generator</a>
+            <a href="qr-generator">QR Code Generator</a>
+          </div>
+        </div>
+      </div>
+      <a href="../blog/">Blog</a>
+      <a href="../about">About</a>
+      <a href="../contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container tool-page">
+    <div class="print-brand" aria-hidden="true">
+      <span class="logo-mark">T</span>
+      <span class="brand-name">Toolfrnd</span>
+      <span class="brand-url">toolfrnd.com</span>
+    </div>
+    <div class="breadcrumb"><a href="../">Home</a> &rsaquo; <a href="../#tools">Tools</a> &rsaquo; Days Until</div>
+
+    <div class="tool-header">
+      <h1>Days Until: Countdown to Any Date</h1>
+      <p>Find out how many days are left until any date, birthday, deadline or holiday. Pick a preset such as Christmas, New Year, Easter, Thanksgiving or a UK bank holiday, or choose your own date. The countdown updates live and you can share it with a link.</p>
+    </div>
+
+    <div class="author-byline">
+      <div class="avatar">AI</div>
+      <div class="meta">
+        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="role">Founder, Toolfrnd</span>
+      </div>
+    </div>
+
+    <div class="tool-meta">
+      <span class="meta-item"><strong>Last updated:</strong> 20 Dec 2026</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Read time: 4 min</span>
+      <span class="meta-dot"></span>
+      <span class="meta-item">Category: Date and Time</span>
+    </div>
+
+    <div class="tool-body">
+<div class="tool-card-main">
+        <div class="field">
+          <label for="presetSelect">Holiday or event</label>
+          <select id="presetSelect"></select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="dateInput">Or pick a date</label>
+            <input type="date" id="dateInput">
+          </div>
+          <div class="field">
+            <label for="nameInput">Event name (optional)</label>
+            <input type="text" id="nameInput" maxlength="60" placeholder="e.g. My birthday">
+          </div>
+        </div>
+
+        <div class="btn-row print-hide" style="margin-bottom:12px;">
+          <button class="btn btn-secondary" id="copyBtn">Copy share link</button>
+          <button class="btn btn-secondary" onclick="window.print()">Print / Save PDF</button>
+        </div>
+
+        <div class="result print-area">
+          <h3 id="headLabel">Days until</h3>
+          <div class="value" id="daysOut">-</div>
+          <div class="result-grid">
+            <div class="cell"><div class="label">Live countdown</div><div class="num" id="liveOut" style="font-size:16px;">-</div></div>
+            <div class="cell"><div class="label">Weeks and days</div><div class="num" id="weeksOut">-</div></div>
+            <div class="cell"><div class="label">Weekdays in between (Mon to Fri)</div><div class="num" id="wdOut">-</div></div>
+            <div class="cell"><div class="label">Date</div><div class="num" id="dateOut" style="font-size:15px;">-</div></div>
+          </div>
+          <p id="copyMsg" style="font-size:13px; color: var(--text-muted); margin-top:10px;"></p>
+          <div class="print-meta" aria-hidden="true">
+            <div class="print-meta-title">You entered</div>
+            <ul id="printInputsList"></ul>
+            <div class="print-calc-date" id="printCalcDate"></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="tool-side">
+        <div class="side-card">
+          <h2>Upcoming Dates</h2>
+          <ul id="upcomingList"></ul>
+          <p style="font-size:13px; color: var(--text-muted); margin-top:8px;">Counted from today in your device's time zone. Moving holidays such as Easter and Thanksgiving are calculated for each year.</p>
+        </div>
+      </aside>
+    </div>
+
+    <article class="article">
+<p>"How many sleeps until Christmas?" is a question I get at home every December. The answer changes every day, and for holidays like Easter or Thanksgiving the date itself moves each year. This page works out the next date for each holiday, counts down to it live, and gives you a link that opens the same countdown for anyone you send it to.</p>
+
+      <h2>How This Calculator Works</h2>
+      <ol class="steps">
+        <li><strong>Pick an event:</strong> Choose a holiday from the list, or pick any date in the date box.</li>
+        <li><strong>Name it:</strong> Optionally type a name such as a birthday, exam or trip.</li>
+        <li><strong>Read the countdown:</strong> See the days left, a live days, hours, minutes and seconds timer, weeks and days, and the number of weekdays in between.</li>
+        <li><strong>Share it:</strong> Click Copy share link to send a link that opens the same countdown.</li>
+      </ol>
+
+      <h2>How the Days Are Counted</h2>
+      <p>The day count is the number of calendar days from today to the event, not counting today. If today is 20 December, Christmas Day is 5 days away. The live timer counts down to midnight at the start of the event day in your own time zone.</p>
+      <p>Weekdays in between counts Monday to Friday days after today and before the event day. Public holidays are not removed, so for a work deadline subtract any bank or federal holidays that fall in the period.</p>
+      <p>For the gap between two dates in the past or future, use the <a href="date-difference">Date Difference calculator</a>, which can include or exclude the end date.</p>
+
+      <h2>Holiday Dates for 2027</h2>
+      <div style="overflow-x:auto;">
+      <table class="conv-table">
+        <thead><tr><th>Event</th><th>2027 date</th><th>Rule</th></tr></thead>
+        <tbody>
+          <tr><td>New Year's Day</td><td>Friday 1 January</td><td>Fixed</td></tr>
+          <tr><td>Valentine's Day</td><td>Sunday 14 February</td><td>Fixed</td></tr>
+          <tr><td>Mothering Sunday (UK)</td><td>Sunday 7 March</td><td>3 weeks before Easter Sunday</td></tr>
+          <tr><td>Good Friday</td><td>Friday 26 March</td><td>2 days before Easter</td></tr>
+          <tr><td>Easter Sunday</td><td>Sunday 28 March</td><td>First Sunday after the church full moon on or after 21 March</td></tr>
+          <tr><td>US Tax Day</td><td>Thursday 15 April</td><td>15 April, moved if it falls on a weekend or holiday</td></tr>
+          <tr><td>UK Early May bank holiday</td><td>Monday 3 May</td><td>First Monday in May</td></tr>
+          <tr><td>Mother's Day (US)</td><td>Sunday 9 May</td><td>Second Sunday in May</td></tr>
+          <tr><td>Memorial Day (US) and UK Spring bank holiday</td><td>Monday 31 May</td><td>Last Monday in May</td></tr>
+          <tr><td>Independence Day (US)</td><td>Sunday 4 July</td><td>Fixed (observed Monday 5 July)</td></tr>
+          <tr><td>UK Summer bank holiday (England and Wales)</td><td>Monday 30 August</td><td>Last Monday in August</td></tr>
+          <tr><td>Halloween</td><td>Sunday 31 October</td><td>Fixed</td></tr>
+          <tr><td>Thanksgiving (US)</td><td>Thursday 25 November</td><td>Fourth Thursday in November</td></tr>
+          <tr><td>Christmas Day</td><td>Saturday 25 December</td><td>Fixed</td></tr>
+        </tbody>
+      </table>
+      </div>
+
+      <h2>Ideas for Countdowns</h2>
+      <ul>
+        <li>Birthdays and anniversaries. To see how old someone will be, use the <a href="age-calculator">Age Calculator</a>.</li>
+        <li>Exams, project deadlines and the end of term.</li>
+        <li>Due dates. For pregnancy, the <a href="pregnancy-due-date-calculator">Pregnancy Due Date Calculator</a> shows the weeks and trimesters.</li>
+        <li>Holidays, weddings, trips and payday.</li>
+      </ul>
+
+      <h2>Read the Guide</h2>
+      <p>For inclusive vs exclusive counting, business days, leap years and spreadsheet formulas, read <a href="../blog/how-to-count-days-between-dates">How to Count Days Between Dates: Inclusive, Exclusive and Business Days</a>.</p>
+
+      <h2>Related Tools</h2>
+      <p>If this was useful, you might also like:</p>
+      <ul>
+        <li><a href="date-difference">Date Difference</a> - days, weeks and months between two dates</li>
+        <li><a href="age-calculator">Age Calculator</a> - exact age in years, months and days</li>
+        <li><a href="timestamp-converter">Timestamp Converter</a> - Unix time to a readable date</li>
+        <li><a href="pregnancy-due-date-calculator">Pregnancy Due Date</a> - weeks until your due date</li>
+        <li><a href="savings-goal-calculator">Savings Goal Calculator</a> - save for the big day</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <h3>How many days until Christmas?</h3>
+      <p>Choose Christmas Day in the list and the calculator shows the exact number of days left from today, with a live countdown. Christmas Day 2027 falls on a Saturday.</p>
+      <h3>Does the count include today?</h3>
+      <p>No. The count is the number of days from today to the event, so tomorrow is 1 day away. If you want to include both today and the event day, add 1 to the result.</p>
+      <h3>When is Easter in 2027?</h3>
+      <p>Easter Sunday 2027 is on 28 March. Good Friday is 26 March and Easter Monday is 29 March. Easter is the first Sunday after the ecclesiastical full moon that falls on or after 21 March.</p>
+      <h3>When is Thanksgiving in 2027?</h3>
+      <p>US Thanksgiving is always the fourth Thursday in November. In 2027 it falls on Thursday 25 November.</p>
+      <h3>How do I share a countdown?</h3>
+      <p>Click Copy share link. The link contains the date and name, for example days-until?date=2027-06-12, and opens the same countdown on any device. Nothing is stored on a server.</p>
+      <h3>Does it count working days?</h3>
+      <p>Yes, the Weekdays in between figure counts Monday to Friday days after today and before the event. Public holidays are not removed, so subtract any that fall in the period.</p>
+      <h3>Is my data stored?</h3>
+      <p>No. The countdown runs in your browser. The share link carries the date in the address only.</p>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#6366f1"/>
+            <path d="M18 24 L46 24 M32 18 L32 44" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+            <circle cx="46" cy="18" r="5" fill="#f59e0b"/>
+          </svg>
+          <h2>Toolfrnd</h2>
+        </div>
+        <p style="color:#94a3b8; font-size:14px;">Free online tools for everyday work. Built for speed, privacy and simplicity.</p>
+      </div>
+      <div>
+        <h2>US &amp; UK Finance</h2>
+        <ul>
+          <li><a href="us-paycheck-calculator">US Paycheck</a></li>
+          <li><a href="us-mortgage-calculator">US Mortgage</a></li>
+          <li><a href="401k-calculator">401(k) Retirement</a></li>
+          <li><a href="auto-loan-calculator">US Auto Loan</a></li>
+          <li><a href="crypto-tax-calculator">Crypto Tax 2026</a></li>
+          <li><a href="us-sales-tax-calculator">US Sales Tax</a></li>
+          <li><a href="uk-salary-calculator">UK Salary</a></li>
+          <li><a href="uk-stamp-duty-calculator">UK Stamp Duty</a></li>
+          <li><a href="uk-vat-calculator">UK VAT</a></li>
+        </ul>
+        <h2>Health</h2>
+        <ul>
+          <li><a href="bmi-calculator">BMI Calculator</a></li>
+          <li><a href="health-metrics-hub">Health Metrics Hub</a></li>
+          <li><a href="calorie-calculator">Calorie Calculator</a></li>
+          <li><a href="water-intake">Water Intake</a></li>
+          <li><a href="pregnancy-due-date-calculator">Pregnancy Due Date</a></li>
+          <li><a href="ovulation-calculator">Ovulation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Money &amp; Pay</h2>
+        <ul>
+          <li><a href="hourly-to-salary-calculator">Hourly to Salary</a></li>
+          <li><a href="time-card-calculator">Time Card</a></li>
+          <li><a href="credit-card-payoff-calculator">Credit Card Payoff</a></li>
+          <li><a href="savings-goal-calculator">Savings Goal</a></li>
+          <li><a href="loan-calculator">Loan EMI</a></li>
+          <li><a href="sip-calculator">SIP Calculator</a></li>
+          <li><a href="compound-interest">Compound Interest</a></li>
+          <li><a href="compound-interest-visual">Compound Interest Visual</a></li>
+          <li><a href="percentage-calculator">Percentage</a></li>
+          <li><a href="discount-calculator">Discount</a></li>
+          <li><a href="tip-calculator">Tip Calculator</a></li>
+        </ul>
+        <h2>Dates &amp; School</h2>
+        <ul>
+          <li><a href="age-calculator">Age Calculator</a></li>
+          <li><a href="date-difference">Date Difference</a></li>
+          <li><a href="days-until">Days Until</a></li>
+          <li><a href="gpa-calculator">GPA Calculator</a></li>
+          <li><a href="grade-calculator">Grade Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developer</h2>
+        <ul>
+          <li><a href="base64-encoder">Base64 Encoder</a></li>
+          <li><a href="jwt-decoder">JWT Decoder</a></li>
+          <li><a href="uuid-generator">UUID Generator</a></li>
+          <li><a href="hash-generator">Hash Generator</a></li>
+          <li><a href="timestamp-converter">Timestamp Converter</a></li>
+          <li><a href="regex-tester">Regex Tester</a></li>
+          <li><a href="json-formatter">JSON Formatter</a></li>
+          <li><a href="css-gradient">CSS Gradient</a></li>
+        </ul>
+        <h2>Converters</h2>
+        <ul>
+          <li><a href="cm-to-inches">cm to inches</a></li>
+          <li><a href="kg-to-lbs">kg to lbs</a></li>
+          <li><a href="celsius-to-fahrenheit">Celsius to Fahrenheit</a></li>
+          <li><a href="feet-to-meters">Feet to Meters</a></li>
+          <li><a href="unit-converter">Unit Converter</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>PDF &amp; Image</h2>
+        <ul>
+          <li><a href="jpg-to-pdf">JPG to PDF</a></li>
+          <li><a href="pdf-to-jpg">PDF to JPG</a></li>
+          <li><a href="image-compressor">Image Compressor</a></li>
+          <li><a href="image-resizer">Image Resizer</a></li>
+          <li><a href="youtube-thumbnail">YouTube Thumbnail</a></li>
+        </ul>
+        <h2>Text &amp; Generators</h2>
+        <ul>
+          <li><a href="word-counter">Word Counter</a></li>
+          <li><a href="case-converter">Case Converter</a></li>
+          <li><a href="lorem-ipsum">Lorem Ipsum</a></li>
+          <li><a href="fancy-text-generator">Fancy Text</a></li>
+          <li><a href="password-generator">Password Generator</a></li>
+          <li><a href="qr-generator">QR Code Generator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="../about">About</a></li>
+          <li><a href="../author/asad-ilyas">Author</a></li>
+          <li><a href="../contact">Contact</a></li>
+          <li><a href="../blog/">Blog</a></li>
+          <li><a href="../privacy">Privacy Policy</a></li>
+          <li><a href="../terms">Terms of Service</a></li>
+          <li><a href="../disclaimer">Disclaimer</a></li>
+          <li><a href="#" onclick="window.showCookieBanner&&window.showCookieBanner();return false;">Cookie Preferences</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-social" role="group" aria-label="Social media">
+      <a href="https://x.com/ToolFrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X</span>
+      </a>
+      <a href="https://www.instagram.com/toolfrnd.official/" target="_blank" rel="noopener" aria-label="Toolfrnd on Instagram">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>Instagram</span>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=61596708337285" target="_blank" rel="noopener" aria-label="Toolfrnd on Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <span>Facebook</span>
+      </a>
+      <a href="https://www.linkedin.com/in/tool-frnd-100655450/" target="_blank" rel="noopener" aria-label="Toolfrnd on LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45zM5.34 7.43A2.06 2.06 0 013.27 5.37a2.06 2.06 0 114.12 0 2.06 2.06 0 01-2.05 2.06zm1.78 13.02H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.reddit.com/user/ToolFrnd/" target="_blank" rel="noopener" aria-label="Toolfrnd on Reddit">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm6.17 10.1c.02.19.03.37.03.56 0 2.86-3.33 5.18-7.45 5.18s-7.45-2.32-7.45-5.18c0-.19.01-.37.03-.56-.72-.32-1.22-1.04-1.22-1.88 0-1.13.92-2.05 2.05-2.05.55 0 1.04.22 1.41.57 1.37-.99 3.26-1.62 5.36-1.69l1.02-4.8c.02-.12.14-.2.26-.17l3.34.71c.23-.48.72-.81 1.29-.81.79 0 1.43.64 1.43 1.43s-.64 1.43-1.43 1.43c-.77 0-1.4-.61-1.43-1.37l-2.99-.64-.91 4.28c2.07.08 3.93.72 5.29 1.69.37-.36.87-.58 1.42-.58 1.13 0 2.05.92 2.05 2.05 0 .84-.5 1.56-1.22 1.88z"/></svg>
+        <span>Reddit</span>
+      </a>
+      <a href="https://hashnode.com/@asadilyas" target="_blank" rel="noopener" aria-label="Toolfrnd on Hashnode">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.35 8.02l-6.37-6.37a5.63 5.63 0 00-7.96 0L1.65 8.02a5.63 5.63 0 000 7.96l6.37 6.37a5.63 5.63 0 007.96 0l6.37-6.37a5.63 5.63 0 000-7.96zM12 15.95a3.95 3.95 0 110-7.9 3.95 3.95 0 010 7.9z"/></svg>
+        <span>Hashnode</span>
+      </a>
+      <a href="https://www.producthunt.com/@toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Product Hunt">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 12.2h-3.2V8.6h3.2c1 0 1.8.8 1.8 1.8s-.8 1.8-1.8 1.8M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.6 0 12 0m1.6 14.2h-3.2V18H7.6V6h6c2.3 0 4.2 1.9 4.2 4.1 0 2.2-1.9 4.1-4.2 4.1"/></svg>
+        <span>Product Hunt</span>
+      </a>
+      <a href="https://news.ycombinator.com/user?id=toolfrnd" target="_blank" rel="noopener" aria-label="Toolfrnd on Hacker News">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M0 24V0h24v24zM6.95 5.9l4.11 7.71v5.06h1.58v-4.97l4.15-7.8h-1.75l-2.46 4.88c-.37.74-.69 1.43-.69 1.43s-.3-.71-.65-1.43L8.83 5.9z"/></svg>
+        <span>Hacker News</span>
+      </a>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="year"></span> Toolfrnd. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+const $ = id => document.getElementById(id);
+  const pad = n => String(n).padStart(2, '0');
+  const iso = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  const parseIso = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); if (!m) return null; const d = new Date(+m[1], +m[2] - 1, +m[3]); return d.getMonth() === +m[2] - 1 ? d : null; };
+  const nthDow = (y, mo, dow, n) => { const d = new Date(y, mo, 1); d.setDate(1 + (dow - d.getDay() + 7) % 7 + (n - 1) * 7); return d; };
+  const lastDow = (y, mo, dow) => { const d = new Date(y, mo + 1, 0); d.setDate(d.getDate() - (d.getDay() - dow + 7) % 7); return d; };
+  function easter(y) {
+    const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3);
+    const h = (19 * a + b - d - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451);
+    const month = Math.floor((h + l - 7 * m + 114) / 31), day = ((h + l - 7 * m + 114) % 31) + 1;
+    return new Date(y, month - 1, day);
+  }
+  const addDays = (d, n) => { const r = new Date(d); r.setDate(r.getDate() + n); return r; };
+  const PRESETS = [
+    ['New Year\'s Day', y => new Date(y, 0, 1)],
+    ['Valentine\'s Day', y => new Date(y, 1, 14)],
+    ['Mothering Sunday (UK)', y => addDays(easter(y), -21)],
+    ['Good Friday', y => addDays(easter(y), -2)],
+    ['Easter Sunday', y => easter(y)],
+    ['Easter Monday', y => addDays(easter(y), 1)],
+    ['US Tax Day (15 April)', y => new Date(y, 3, 15)],
+    ['UK Early May bank holiday', y => nthDow(y, 4, 1, 1)],
+    ['Mother\'s Day (US)', y => nthDow(y, 4, 0, 2)],
+    ['Memorial Day (US)', y => lastDow(y, 4, 1)],
+    ['UK Spring bank holiday', y => lastDow(y, 4, 1)],
+    ['Independence Day (4 July)', y => new Date(y, 6, 4)],
+    ['UK Summer bank holiday', y => lastDow(y, 7, 1)],
+    ['Halloween', y => new Date(y, 9, 31)],
+    ['Thanksgiving (US)', y => nthDow(y, 10, 4, 4)],
+    ['Christmas Day', y => new Date(y, 11, 25)],
+    ['Boxing Day', y => new Date(y, 11, 26)],
+    ['New Year\'s Eve', y => new Date(y, 11, 31)]
+  ];
+  const today0 = () => { const n = new Date(); return new Date(n.getFullYear(), n.getMonth(), n.getDate()); };
+  function nextOf(fn) { const t = today0(); let d = fn(t.getFullYear()); if (d < t) d = fn(t.getFullYear() + 1); return d; }
+  const dayDiff = (a, b) => Math.round((Date.UTC(b.getFullYear(), b.getMonth(), b.getDate()) - Date.UTC(a.getFullYear(), a.getMonth(), a.getDate())) / 86400000);
+  const longDate = d => d.toLocaleDateString('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+
+  $('presetSelect').innerHTML = '<option value="">Custom date</option>' + PRESETS.map((p, i) => '<option value="' + i + '">' + p[0] + '</option>').join('');
+  $('upcomingList').innerHTML = PRESETS.map(p => ({ n: p[0], d: nextOf(p[1]) })).sort((a, b) => a.d - b.d).slice(0, 7)
+    .map(x => { const n = dayDiff(today0(), x.d); return '<li><strong>' + x.n + ':</strong> ' + (n === 0 ? 'today' : n + (n === 1 ? ' day' : ' days')) + '</li>'; }).join('');
+
+  let target = null, label = '';
+  function weekdaysBetween(a, b) { let c = 0; for (let d = addDays(a, 1); d < b; d = addDays(d, 1)) { const w = d.getDay(); if (w > 0 && w < 6) c++; } return c; }
+
+  function render() {
+    const name = $('nameInput').value.trim();
+    const idx = $('presetSelect').value;
+    label = name || (idx !== '' ? PRESETS[idx][0] : 'your date');
+    target = parseIso($('dateInput').value);
+    if (!target) { ['daysOut','liveOut','weeksOut','wdOut','dateOut'].forEach(id => $(id).textContent = '-'); $('headLabel').textContent = 'Days until'; return; }
+    const t = today0();
+    const n = dayDiff(t, target);
+    $('headLabel').textContent = (n < 0 ? 'Days since ' : 'Days until ') + label;
+    $('daysOut').textContent = n === 0 ? 'Today!' : Math.abs(n).toLocaleString('en-US') + (Math.abs(n) === 1 ? ' day' : ' days');
+    $('weeksOut').textContent = Math.floor(Math.abs(n) / 7) + ' w ' + (Math.abs(n) % 7) + ' d';
+    $('wdOut').textContent = n > 0 ? weekdaysBetween(t, target).toLocaleString('en-US') : '-';
+    $('dateOut').textContent = longDate(target);
+    tick();
+    const params = new URLSearchParams();
+    params.set('date', iso(target));
+    if (name) params.set('name', name);
+    history.replaceState(null, '', location.pathname + '?' + params.toString());
+    $('printInputsList').innerHTML = ['Event: ' + label, 'Date: ' + longDate(target)].map(i => '<li>' + i.replace(/</g, '&lt;') + '</li>').join('');
+    $('printCalcDate').textContent = 'Calculated: ' + new Date().toLocaleString('en-US', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  }
+  function tick() {
+    if (!target) return;
+    let ms = target - new Date();
+    if (ms <= 0) { $('liveOut').textContent = ms > -86400000 ? 'It is the day!' : 'Date has passed'; return; }
+    const s = Math.floor(ms / 1000);
+    $('liveOut').textContent = Math.floor(s / 86400) + 'd ' + pad(Math.floor(s % 86400 / 3600)) + 'h ' + pad(Math.floor(s % 3600 / 60)) + 'm ' + pad(s % 60) + 's';
+  }
+  setInterval(tick, 1000);
+
+  $('presetSelect').addEventListener('change', () => { const i = $('presetSelect').value; if (i !== '') { $('dateInput').value = iso(nextOf(PRESETS[i][1])); $('nameInput').value = ''; } render(); });
+  $('dateInput').addEventListener('input', () => { $('presetSelect').value = ''; render(); });
+  $('nameInput').addEventListener('input', render);
+  $('copyBtn').addEventListener('click', () => {
+    const url = location.href;
+    const done = () => { $('copyMsg').textContent = 'Link copied: ' + url; };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, () => { $('copyMsg').textContent = url; });
+    else $('copyMsg').textContent = url;
+  });
+
+  const qp = new URLSearchParams(location.search);
+  const qd = parseIso(qp.get('date'));
+  if (qd) { $('dateInput').value = iso(qd); $('nameInput').value = (qp.get('name') || '').slice(0, 60); }
+  else { $('presetSelect').value = '15'; $('dateInput').value = iso(nextOf(PRESETS[15][1])); }
+  render();
+</script>
+<script>document.addEventListener('click',function(e){var d=document.querySelector('.nav-dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});</script>
+</body>
+</html>
