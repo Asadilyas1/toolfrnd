@@ -118,6 +118,7 @@
 - [How Much to Save Each Month](https://toolfrnd.com/blog/how-much-to-save-each-month): savings formula with and without interest, 50/30/20 rule
 - [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026): PITI, amortization, PMI rules and when refinancing saves money
 - [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa): all 7 brackets for every filing status, standard deductions, marginal vs effective rate
+- [2027 Federal Tax Brackets and Standard Deduction](https://toolfrnd.com/blog/2027-federal-tax-brackets-usa): official IRS Rev. Proc. 2026-35 brackets for every filing status next to 2026, 2027 standard deduction ($16,600 single, $33,200 MFJ, $24,925 HoH), LTCG brackets, 2027 401(k) limit $25,500
 - [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide): income tax bands (England/Wales/NI and Scotland), NI, pension types and student loan plans
 - [BMI vs BMR vs TDEE Weight Loss Math](https://toolfrnd.com/blog/bmi-vs-bmr-vs-tdee-weight-loss-math): Mifflin-St Jeor formula, macro targets and realistic expectations
 - [Pregnancy Week by Week Guide 2026](https://toolfrnd.com/blog/pregnancy-week-by-week-guide-2026): trimester milestones, ACOG prenatal schedule, when to call your provider

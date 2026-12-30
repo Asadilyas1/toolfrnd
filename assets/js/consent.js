@@ -33,7 +33,7 @@
     if (document.querySelector('.cookie-banner')) return;
     var b = document.createElement('div');
     b.className = 'cookie-banner';
-    b.innerHTML = '<p>We use cookies for basic site functionality and anonymous analytics via Google Analytics. By continuing to browse you accept this use. See our <a href="/privacy">Privacy Policy</a>.</p><div class="cookie-actions"><button type="button" class="btn btn-secondary" data-choice="reject">Reject</button><button type="button" class="btn" data-choice="accept">Accept</button></div>';
+    b.innerHTML = '<p>We would like to use Google Analytics cookies to see which tools are used. They are only set if you click Accept. Your tool inputs never leave your browser. See our <a href="/privacy">Privacy Policy</a>.</p><div class="cookie-actions"><button type="button" class="btn btn-secondary" data-choice="reject">Reject</button><button type="button" class="btn" data-choice="accept">Accept</button></div>';
     document.body.appendChild(b);
     b.addEventListener('click', function(e) {
       var choice = e.target.dataset && e.target.dataset.choice;

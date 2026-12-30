@@ -104,6 +104,7 @@ Every "free" online tool site today wants your email, uploads your files to unkn
 - [How Much to Save Each Month](https://toolfrnd.com/blog/how-much-to-save-each-month) - savings goal math (NEW in v1.3.0)
 - [Mortgage Calculator Guide 2026](https://toolfrnd.com/blog/mortgage-calculator-guide-2026) - PITI, amortization, PMI
 - [2026 Federal Tax Brackets USA](https://toolfrnd.com/blog/2026-federal-tax-brackets-usa) - IRS brackets + worked examples
+- [2027 Federal Tax Brackets and Standard Deduction](https://toolfrnd.com/blog/2027-federal-tax-brackets-usa) - official 2027 IRS numbers vs 2026
 - [UK Take-Home Pay 2026/27](https://toolfrnd.com/blog/uk-take-home-pay-2026-27-guide) - Income tax, NI, pension, student loans
 - [BMI vs BMR vs TDEE Weight Loss Math](https://toolfrnd.com/blog/bmi-vs-bmr-vs-tdee-weight-loss-math)
 - [Pregnancy Week by Week Guide 2026](https://toolfrnd.com/blog/pregnancy-week-by-week-guide-2026)
@@ -151,7 +152,7 @@ toolfrnd/
 │   └── asad-ilyas.html     # Author bio
 ├── blog/
 │   ├── index.html          # Blog index
-│   └── *.html              # 27 blog posts
+│   └── *.html              # 28 blog posts
 ├── tools/
 │   └── *.html              # 55 tool pages
 └── assets/

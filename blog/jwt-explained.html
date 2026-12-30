@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>What Is a JWT? JSON Web Tokens Explained in Plain English (2026)</title>
-<meta name="description" content="What is a JWT? Simple guide to JSON Web Tokens: how they work, the 3 parts explained, signing algorithms (HS256, RS256), real examples and common pitfalls. Beginner-friendly, no jargon.">
+<title>What Is a JWT? JSON Web Tokens Explained Simply (2026)</title>
+<meta name="description" content="What is a JWT? A signed token that proves who you are to an API. Learn the 3 parts, HS256 vs RS256, real examples and the mistakes to avoid.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolfrnd.com/blog/jwt-explained">
 <meta property="og:type" content="article">
-<meta property="og:title" content="What Is a JWT? JSON Web Tokens Explained in Plain English (2026)">
-<meta property="og:description" content="What is a JWT? Simple guide: how JSON Web Tokens work, the 3 parts, signing algorithms, real examples and common pitfalls. Beginner-friendly.">
+<meta property="og:title" content="What Is a JWT? JSON Web Tokens Explained Simply (2026)">
+<meta property="og:description" content="What is a JWT? A signed token that proves who you are to an API. Learn the 3 parts, HS256 vs RS256, real examples and the mistakes to avoid.">
 <meta property="og:url" content="https://toolfrnd.com/blog/jwt-explained">
 <meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
 <meta property="og:locale" content="en_US">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"What Is a JWT? JSON Web Tokens Explained in Plain English","description":"Simple guide to JSON Web Tokens: what JWTs are, how they work, the 3 parts, signing algorithms, examples and common pitfalls.","image":"https://toolfrnd.com/assets/images/og-image.png","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","logo":{"@type":"ImageObject","url":"https://toolfrnd.com/assets/images/logo.svg"}},"datePublished":"2026-11-11T09:00:00+05:00","dateModified":"2026-12-15T12:00:00+05:00","mainEntityOfPage":"https://toolfrnd.com/blog/jwt-explained"}
+{"@context":"https://schema.org","@type":"Article","headline":"What Is a JWT? JSON Web Tokens Explained in Plain English","description":"Simple guide to JSON Web Tokens: what JWTs are, how they work, the 3 parts, signing algorithms, examples and common pitfalls.","image":"https://toolfrnd.com/assets/images/og-image.png","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asad_ilyas_1be51af4b361df"]},"publisher":{"@type":"Organization","name":"Toolfrnd","logo":{"@type":"ImageObject","url":"https://toolfrnd.com/assets/images/logo.svg"}},"datePublished":"2026-11-11T09:00:00+05:00","dateModified":"2026-12-30T12:00:00+05:00","mainEntityOfPage":"https://toolfrnd.com/blog/jwt-explained"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","speakable":{"@type":"SpeakableSpecification","cssSelector":["h1","article h2","article h3","article p:first-of-type"]}}
@@ -149,7 +149,7 @@
     <div class="tool-meta">
       <span class="meta-item"><strong>Published:</strong> 11 Nov 2026</span>
       <span class="meta-dot"></span>
-      <span class="meta-item"><strong>Updated:</strong> 15 Dec 2026</span>
+      <span class="meta-item"><strong>Updated:</strong> 30 Dec 2026</span>
       <span class="meta-dot"></span>
       <span class="meta-item">Read time: 8 min</span>
       <span class="meta-dot"></span>
@@ -165,6 +165,11 @@
     </div>
 
     <article class="article">
+      <div class="callout good">
+        <strong>What is a JWT?</strong>
+        A JWT (JSON Web Token) is a compact, signed string that a server gives you after you log in. It carries claims such as your user id and an expiry time, in three Base64URL parts separated by dots: header, payload and signature. The signature stops anyone from changing the claims, but the payload is readable by anyone, so a JWT must never hold secrets. The standard is defined in <a href="https://www.rfc-editor.org/rfc/rfc7519" target="_blank" rel="noopener">RFC 7519</a>.
+      </div>
+
       <p>I shipped my first JWT-based API in 2019. It worked. It also had a hidden bug for about four months: the token expiry was set to 30 days because I misread the "exp" field as seconds-since-last-login instead of absolute Unix seconds. Nobody noticed until a security audit flagged it. This post is partly me making peace with that mistake, and partly the explainer I wish someone had sent me before I wrote that code.</p>
 
       <h2>The Problem JWTs Solve</h2>

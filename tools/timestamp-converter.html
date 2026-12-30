@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Timestamp to Date Converter: Unix Epoch to Date and Back (Free)</title>
-<meta name="description" content="Convert timestamp to date instantly. Free Unix epoch timestamp converter that turns epoch time to date and dates back to epoch. Supports seconds, milliseconds, UTC and local time zones.">
+<title>Timestamp to Date Converter: Unix Epoch to Date (Free)</title>
+<meta name="description" content="Convert a Unix timestamp to a date, or a date back to epoch time. Auto-detects seconds and milliseconds. Shows UTC, local time and ISO 8601.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://toolfrnd.com/tools/timestamp-converter">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Timestamp to Date Converter: Unix Epoch to Date and Back (Free)">
-<meta property="og:description" content="Convert timestamp to date instantly. Free Unix epoch timestamp converter that turns epoch time to date and dates back to epoch. Supports seconds, milliseconds, UTC and local time zones.">
+<meta property="og:title" content="Timestamp to Date Converter: Unix Epoch to Date (Free)">
+<meta property="og:description" content="Convert a Unix timestamp to a date, or a date back to epoch time. Auto-detects seconds and milliseconds. Shows UTC, local time and ISO 8601.">
 <meta property="og:url" content="https://toolfrnd.com/tools/timestamp-converter">
 <meta property="og:image" content="https://toolfrnd.com/assets/images/og-image.png">
 <meta property="og:locale" content="en_US">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://toolfrnd.com/assets/images/og-image.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"Timestamp to Date Converter","url":"https://toolfrnd.com/tools/timestamp-converter","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-09","softwareVersion":"1.0.1","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asadilyas"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"Timestamp to Date Converter","url":"https://toolfrnd.com/tools/timestamp-converter","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isAccessibleForFree":true,"inLanguage":"en-US","dateModified":"2026-12-30","softwareVersion":"1.0.1","author":{"@type":"Person","name":"Asad Ilyas","url":"https://toolfrnd.com/author/asad-ilyas","sameAs":["https://asadilyas1.github.io/","https://x.com/ToolFrnd","https://www.linkedin.com/in/tool-frnd-100655450/","https://hashnode.com/@asadilyas","https://www.producthunt.com/@toolfrnd","https://dev.to/asad_ilyas_1be51af4b361df"]},"publisher":{"@type":"Organization","name":"Toolfrnd","url":"https://toolfrnd.com/"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://toolfrnd.com/"},{"@type":"ListItem","position":2,"name":"Timestamp Converter","item":"https://toolfrnd.com/tools/timestamp-converter"}]}
@@ -36,9 +36,15 @@
 {"@type":"Question","name":"Does the timestamp account for time zones?","acceptedAnswer":{"@type":"Answer","text":"The timestamp itself is always UTC. The human-readable date on screen depends on which time zone you display it in. This tool shows both your local time and UTC side by side."}},
 {"@type":"Question","name":"What is ISO 8601?","acceptedAnswer":{"@type":"Answer","text":"ISO 8601 is the international standard for writing dates and times as text. The classic form is YYYY-MM-DDTHH:MM:SSZ. It is the preferred format for logs, APIs and databases because it sorts alphabetically in the correct order."}},
 {"@type":"Question","name":"Can I convert a date to a timestamp?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use the second tab, pick a date and time, and the tool returns the Unix timestamp in both seconds and milliseconds."}},
+{"@type":"Question","name":"How do I convert a Unix timestamp to a date in code?","acceptedAnswer":{"@type":"Answer","text":"In JavaScript use new Date(seconds * 1000). In Python use datetime.fromtimestamp(seconds, tz=timezone.utc). On Linux run date -u -d @seconds. In MySQL use FROM_UNIXTIME(seconds) and in PostgreSQL use to_timestamp(seconds). In Excel use =A1/86400 + DATE(1970,1,1) and format the cell as a date."}},
 {"@type":"Question","name":"Does this work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. After the first load the page is cached and all conversions happen in your browser."}}
 ]}
 </script>
+<style>
+  .conv-table { width: 100%; border-collapse: collapse; margin: 16px 0; }
+  .conv-table th, .conv-table td { padding: 10px; text-align: left; border-bottom: 1px solid var(--border); }
+  .conv-table th { background: var(--bg); font-weight: 600; }
+</style>
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
 <link rel="icon" type="image/svg+xml" sizes="any" href="../assets/images/favicon.svg">
@@ -160,13 +166,13 @@
     <div class="author-byline">
       <div class="avatar">AI</div>
       <div class="meta">
-        <span class="name"><a href="../about" style="color:inherit;">Asad Ilyas</a></span>
+        <span class="name"><a href="../author/asad-ilyas" style="color:inherit;">Asad Ilyas</a></span>
         <span class="role">Founder, Toolfrnd</span>
       </div>
     </div>
 
     <div class="tool-meta">
-      <span class="meta-item"><strong>Last updated:</strong> 09 Dec 2026</span>
+      <span class="meta-item"><strong>Last updated:</strong> 30 Dec 2026</span>
       <span class="meta-dot"></span>
       <span class="meta-item">Read time: 4 min</span>
       <span class="meta-dot"></span>
@@ -248,7 +254,7 @@
       <p>Handles 10, 13, 16 and 19 digit epoch formats (seconds through nanoseconds). At least once a week I use it to read JWT exp claims or cross-reference log timestamps between services that use different time units.</p>
 
       <h2>What is Unix Time</h2>
-      <p>Unix time is the number of seconds that have passed since midnight on 1 January 1970 Coordinated Universal Time. This moment is called the epoch. Every modern operating system, database, programming language and network protocol represents time this way under the hood because an integer is trivial to store, trivial to compare and does not depend on any local calendar. When you see <code>1762800000</code> in a log file or an API response, that is a point in time roughly in November 2026.</p>
+      <p>Unix time is the number of seconds that have passed since midnight on 1 January 1970 Coordinated Universal Time. This moment is called the epoch. Every modern operating system, database, programming language and network protocol represents time this way under the hood because an integer is trivial to store, trivial to compare and does not depend on any local calendar. When you see <code>1762800000</code> in a log file or an API response, that is a point in time 10 November 2025 at 18:40 UTC.</p>
 
       <h2>Seconds vs Milliseconds</h2>
       <p>Classical Unix time counts seconds. JavaScript, Java and most web APIs count milliseconds instead because sub-second precision matters for events. A rough rule: if the number is 10 digits long it is seconds, 13 digits is milliseconds, 16 digits is microseconds and 19 digits is nanoseconds. This converter detects the unit from the digit count so you do not have to divide or multiply by hand.</p>
@@ -260,6 +266,55 @@
         <li>Switch to the second tab to go the other direction: pick a date and time and get the matching epoch value.</li>
         <li>The live Unix time ticker in the header updates every second.</li>
       </ol>
+
+      <h2>Convert a Unix Timestamp to a Date in Code</h2>
+      <p>Every example below converts <code>1767225600</code>, which is 1 January 2026 at 00:00:00 UTC.</p>
+      <h3>JavaScript</h3>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;font-size:13px;">new Date(1767225600 * 1000).toISOString();
+// "2026-01-01T00:00:00.000Z"
+
+// Date back to epoch seconds
+Math.floor(Date.parse("2026-01-01T00:00:00Z") / 1000);
+// 1767225600</pre>
+      <h3>Python</h3>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;font-size:13px;">from datetime import datetime, timezone
+
+datetime.fromtimestamp(1767225600, tz=timezone.utc)
+# datetime.datetime(2026, 1, 1, 0, 0, tzinfo=datetime.timezone.utc)
+
+# Date back to epoch seconds
+int(datetime(2026, 1, 1, tzinfo=timezone.utc).timestamp())
+# 1767225600</pre>
+      <h3>Linux and macOS terminal</h3>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;font-size:13px;"># Linux (GNU date)
+date -u -d @1767225600
+date -u -d "2026-01-01 00:00:00" +%s
+
+# macOS (BSD date)
+date -u -r 1767225600</pre>
+      <h3>SQL</h3>
+      <pre style="background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow:auto;font-size:13px;">-- MySQL (result uses the session time zone)
+SELECT FROM_UNIXTIME(1767225600);
+
+-- PostgreSQL (returns timestamp with time zone)
+SELECT to_timestamp(1767225600);</pre>
+      <h3>Excel and Google Sheets</h3>
+      <p>With the timestamp in cell A1, use <code>=A1/86400 + DATE(1970,1,1)</code> and format the cell as Date Time. The result is in UTC. For milliseconds, divide by 86400000 instead.</p>
+
+      <h2>Well-Known Unix Timestamps</h2>
+      <div style="overflow-x:auto;">
+      <table class="conv-table">
+        <thead><tr><th>Timestamp (seconds)</th><th>Date and time (UTC)</th><th>Why it matters</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>1 Jan 1970, 00:00:00</td><td>The Unix epoch</td></tr>
+          <tr><td>1000000000</td><td>9 Sep 2001, 01:46:40</td><td>First 10-digit timestamp</td></tr>
+          <tr><td>1700000000</td><td>14 Nov 2023, 22:13:20</td><td>Round-number milestone</td></tr>
+          <tr><td>1767225600</td><td>1 Jan 2026, 00:00:00</td><td>Start of 2026</td></tr>
+          <tr><td>1798761600</td><td>1 Jan 2027, 00:00:00</td><td>Start of 2027</td></tr>
+          <tr><td>2147483647</td><td>19 Jan 2038, 03:14:07</td><td>Largest signed 32-bit value (Year 2038 problem)</td></tr>
+        </tbody>
+      </table>
+      </div>
 
       <h2>The Year 2038 Problem</h2>
       <p>Older systems store Unix time in a signed 32 bit integer. The largest value fits roughly 2.1 billion, which translates to 03:14:07 UTC on 19 January 2038. One second later the counter overflows and wraps to a negative number, which most code interprets as December 1901. Embedded devices, legacy servers and old file systems still exposed to this limit are being quietly audited across the industry. New code should use 64 bit integers which push the overflow date 292 billion years into the future. More than enough.</p>
@@ -282,7 +337,9 @@
       <h3>What is ISO 8601?</h3>
       <p>The international text format YYYY-MM-DDTHH:MM:SSZ, preferred for logs and APIs.</p>
       <h3>Can I convert a date back to an epoch?</h3>
-      <p>Yes, with the second tab.</p>
+      <p>Yes, with the second tab. Pick a date and time and you get the timestamp in seconds and milliseconds.</p>
+      <h3>How do I convert a Unix timestamp to a date in code?</h3>
+      <p>JavaScript: <code>new Date(seconds * 1000)</code>. Python: <code>datetime.fromtimestamp(seconds, tz=timezone.utc)</code>. Linux: <code>date -u -d @seconds</code>. MySQL: <code>FROM_UNIXTIME(seconds)</code>. PostgreSQL: <code>to_timestamp(seconds)</code>. Excel: <code>=A1/86400 + DATE(1970,1,1)</code>.</p>
       <h3>Does this work offline?</h3>
       <p>Yes, once the page has loaded.</p>
 
