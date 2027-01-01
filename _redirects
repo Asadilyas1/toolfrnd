@@ -2,6 +2,10 @@
 # Forces .html URLs to permanently (301) redirect to clean URLs.
 # Fixes GSC "Redirect error" caused by default 307 Temporary redirect.
 
+# Blog index: permanent redirect to the trailing-slash URL used in the sitemap
+# (Pages' default for this is a 307 temporary redirect).
+/blog                 /blog/            301
+
 # Nested directories
 /blog/:page.html      /blog/:page       301
 /tools/:tool.html     /tools/:tool      301
